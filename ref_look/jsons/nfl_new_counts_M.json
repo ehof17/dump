@@ -1,0 +1,3522 @@
+{
+  "TE": {
+    "pos": "TE",
+    "players": [
+      {
+        "name": "Tyler Mabry",
+        "yearsActive": "2021-2024",
+        "url": "https://www.pro-football-reference.com/players/M/MabrTy00.htm"
+      },
+      {
+        "name": "Ken MacAfee",
+        "yearsActive": "1978-1979",
+        "url": "https://www.pro-football-reference.com/players/M/MacAKe21.htm"
+      },
+      {
+        "name": "John Mackey",
+        "yearsActive": "1963-1972",
+        "url": "https://www.pro-football-reference.com/players/M/MackJo00.htm"
+      },
+      {
+        "name": "Calvin Magee",
+        "yearsActive": "1985-1988",
+        "url": "https://www.pro-football-reference.com/players/M/MageCa00.htm"
+      },
+      {
+        "name": "Ryan Malleck",
+        "yearsActive": "2017-2017",
+        "url": "https://www.pro-football-reference.com/players/M/MallRy02.htm"
+      },
+      {
+        "name": "Will Mallory",
+        "yearsActive": "2023-2025",
+        "url": "https://www.pro-football-reference.com/players/M/MallWi00.htm"
+      },
+      {
+        "name": "Jim Mandich",
+        "yearsActive": "1970-1978",
+        "url": "https://www.pro-football-reference.com/players/M/MandJi00.htm"
+      },
+      {
+        "name": "Kris Mangum",
+        "yearsActive": "1997-2006",
+        "url": "https://www.pro-football-reference.com/players/M/MangKr00.htm"
+      },
+      {
+        "name": "Chris Manhertz",
+        "yearsActive": "2016-2025",
+        "url": "https://www.pro-football-reference.com/players/M/ManhCh00.htm"
+      },
+      {
+        "name": "Sean Manuel",
+        "yearsActive": "1996-1996",
+        "url": "https://www.pro-football-reference.com/players/M/ManuSe20.htm"
+      },
+      {
+        "name": "Brandon Manumaleuna",
+        "yearsActive": "2001-2010",
+        "url": "https://www.pro-football-reference.com/players/M/ManuBr00.htm"
+      },
+      {
+        "name": "Jeff Markland",
+        "yearsActive": "1988-1988",
+        "url": "https://www.pro-football-reference.com/players/M/MarkJe20.htm"
+      },
+      {
+        "name": "Vince Marrow",
+        "yearsActive": "1994-1994",
+        "url": "https://www.pro-football-reference.com/players/M/MarrVi20.htm"
+      },
+      {
+        "name": "Doug Marsh",
+        "yearsActive": "1980-1986",
+        "url": "https://www.pro-football-reference.com/players/M/MarsDo00.htm"
+      },
+      {
+        "name": "Bill Martin",
+        "yearsActive": "1964-1968",
+        "url": "https://www.pro-football-reference.com/players/M/MartBi00.htm"
+      },
+      {
+        "name": "David Martin",
+        "yearsActive": "2001-2011",
+        "url": "https://www.pro-football-reference.com/players/M/MartDa00.htm"
+      },
+      {
+        "name": "David Martin-Robinson",
+        "yearsActive": "2024-2025",
+        "url": "https://www.pro-football-reference.com/players/M/MartDa01.htm"
+      },
+      {
+        "name": "Tim Massaquoi",
+        "yearsActive": "2006-2007",
+        "url": "https://www.pro-football-reference.com/players/M/MassTi20.htm"
+      },
+      {
+        "name": "Jeron Mastrud",
+        "yearsActive": "2010-2013",
+        "url": "https://www.pro-football-reference.com/players/M/MastJe20.htm"
+      },
+      {
+        "name": "Moliki Matavao",
+        "yearsActive": "2025-2025",
+        "url": "https://www.pro-football-reference.com/players/M/MataMo00.htm"
+      },
+      {
+        "name": "Michael Matthews",
+        "yearsActive": "2007-2009",
+        "url": "https://www.pro-football-reference.com/players/M/MattMi00.htm"
+      },
+      {
+        "name": "Deems May",
+        "yearsActive": "1992-1999",
+        "url": "https://www.pro-football-reference.com/players/M/MayxDe00.htm"
+      },
+      {
+        "name": "Marc May",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/M/MayxMa20.htm"
+      },
+      {
+        "name": "Michael Mayer",
+        "yearsActive": "2023-2025",
+        "url": "https://www.pro-football-reference.com/players/M/MayeMi00.htm"
+      },
+      {
+        "name": "Alonzo Mayes",
+        "yearsActive": "1998-2000",
+        "url": "https://www.pro-football-reference.com/players/M/MayeAl00.htm"
+      },
+      {
+        "name": "Ron Mayo",
+        "yearsActive": "1973-1974",
+        "url": "https://www.pro-football-reference.com/players/M/MayoRo20.htm"
+      },
+      {
+        "name": "Oscar McBride",
+        "yearsActive": "1995-1996",
+        "url": "https://www.pro-football-reference.com/players/M/McBrOs00.htm"
+      },
+      {
+        "name": "Trey McBride",
+        "yearsActive": "2022-2025",
+        "url": "https://www.pro-football-reference.com/players/M/McBrTr01.htm"
+      },
+      {
+        "name": "Reese McCall",
+        "yearsActive": "1978-1985",
+        "url": "https://www.pro-football-reference.com/players/M/McCaRe00.htm"
+      },
+      {
+        "name": "Mickey McCarty",
+        "yearsActive": "1969-1969",
+        "url": "https://www.pro-football-reference.com/players/M/McCaMi21.htm"
+      },
+      {
+        "name": "Mike McCloskey",
+        "yearsActive": "1983-1987",
+        "url": "https://www.pro-football-reference.com/players/M/McClMi00.htm"
+      },
+      {
+        "name": "Anthony McCoy",
+        "yearsActive": "2010-2015",
+        "url": "https://www.pro-football-reference.com/players/M/McCoAn00.htm"
+      },
+      {
+        "name": "Jamie McCoy",
+        "yearsActive": "2012-2012",
+        "url": "https://www.pro-football-reference.com/players/M/McCoJa00.htm"
+      },
+      {
+        "name": "Greg McCrary",
+        "yearsActive": "1975-1981",
+        "url": "https://www.pro-football-reference.com/players/M/McCrGr00.htm"
+      },
+      {
+        "name": "Sean McDermott",
+        "yearsActive": "2001-2003",
+        "url": "https://www.pro-football-reference.com/players/M/McDeSe20.htm"
+      },
+      {
+        "name": "James McDonald",
+        "yearsActive": "1983-1987",
+        "url": "https://www.pro-football-reference.com/players/M/McDoJa00.htm"
+      },
+      {
+        "name": "Vance McDonald",
+        "yearsActive": "2013-2020",
+        "url": "https://www.pro-football-reference.com/players/M/McDoVa00.htm"
+      },
+      {
+        "name": "Brady McDonnell",
+        "yearsActive": "2002-2002",
+        "url": "https://www.pro-football-reference.com/players/M/McDoBr20.htm"
+      },
+      {
+        "name": "Jim McFarland",
+        "yearsActive": "1970-1975",
+        "url": "https://www.pro-football-reference.com/players/M/McFaJi00.htm"
+      },
+      {
+        "name": "Tony McGee",
+        "yearsActive": "1993-2003",
+        "url": "https://www.pro-football-reference.com/players/M/McGeTo00.htm"
+      },
+      {
+        "name": "Rich McGeorge",
+        "yearsActive": "1970-1978",
+        "url": "https://www.pro-football-reference.com/players/M/McGeRi00.htm"
+      },
+      {
+        "name": "Eddie McGill",
+        "yearsActive": "1982-1983",
+        "url": "https://www.pro-football-reference.com/players/M/McGiEd20.htm"
+      },
+      {
+        "name": "Bruce McGonnigal",
+        "yearsActive": "1991-1991",
+        "url": "https://www.pro-football-reference.com/players/M/McGoBr20.htm"
+      },
+      {
+        "name": "Sean McGrath",
+        "yearsActive": "2012-2017",
+        "url": "https://www.pro-football-reference.com/players/M/McGrSe00.htm"
+      },
+      {
+        "name": "Keli McGregor",
+        "yearsActive": "1985-1985",
+        "url": "https://www.pro-football-reference.com/players/M/McGrKe20.htm"
+      },
+      {
+        "name": "Hugh McInnis",
+        "yearsActive": "1960-1964",
+        "url": "https://www.pro-football-reference.com/players/M/McInHu00.htm"
+      },
+      {
+        "name": "James McKeehan",
+        "yearsActive": "1996-1997",
+        "url": "https://www.pro-football-reference.com/players/M/McKeJa20.htm"
+      },
+      {
+        "name": "Sean McKeon",
+        "yearsActive": "2020-2025",
+        "url": "https://www.pro-football-reference.com/players/M/McKeSe01.htm"
+      },
+      {
+        "name": "Tre' McKitty",
+        "yearsActive": "2021-2023",
+        "url": "https://www.pro-football-reference.com/players/M/McKiTr00.htm"
+      },
+      {
+        "name": "Tanner McLachlan",
+        "yearsActive": "2024-2024",
+        "url": "https://www.pro-football-reference.com/players/M/McLaTa00.htm"
+      },
+      {
+        "name": "Thomas McLemore",
+        "yearsActive": "1992-1995",
+        "url": "https://www.pro-football-reference.com/players/M/McLeTh20.htm"
+      },
+      {
+        "name": "Bob McLeod",
+        "yearsActive": "1961-1966",
+        "url": "https://www.pro-football-reference.com/players/M/McLeBo00.htm"
+      },
+      {
+        "name": "John McMakin",
+        "yearsActive": "1972-1976",
+        "url": "https://www.pro-football-reference.com/players/M/McMaJo00.htm"
+      },
+      {
+        "name": "Randy McMichael",
+        "yearsActive": "2002-2012",
+        "url": "https://www.pro-football-reference.com/players/M/McMiRa01.htm"
+      },
+      {
+        "name": "Kirk McMullen",
+        "yearsActive": "2001-2001",
+        "url": "https://www.pro-football-reference.com/players/M/McMuKi00.htm"
+      },
+      {
+        "name": "Travis McNeal",
+        "yearsActive": "1989-1993",
+        "url": "https://www.pro-football-reference.com/players/M/McNeTr00.htm"
+      },
+      {
+        "name": "Mike McNeill",
+        "yearsActive": "2011-2013",
+        "url": "https://www.pro-football-reference.com/players/M/McNeMi00.htm"
+      },
+      {
+        "name": "Johnny McWilliams",
+        "yearsActive": "1996-2000",
+        "url": "https://www.pro-football-reference.com/players/M/McWiJo00.htm"
+      },
+      {
+        "name": "Carson Meier",
+        "yearsActive": "2019-2019",
+        "url": "https://www.pro-football-reference.com/players/M/MeieCa00.htm"
+      },
+      {
+        "name": "Shad Meier",
+        "yearsActive": "2001-2005",
+        "url": "https://www.pro-football-reference.com/players/M/MeieSh00.htm"
+      },
+      {
+        "name": "Jim Mertens",
+        "yearsActive": "1969-1969",
+        "url": "https://www.pro-football-reference.com/players/M/MertJi00.htm"
+      },
+      {
+        "name": "Pete Metzelaars",
+        "yearsActive": "1982-1997",
+        "url": "https://www.pro-football-reference.com/players/M/MetzPe00.htm"
+      },
+      {
+        "name": "Larry Mialik",
+        "yearsActive": "1972-1976",
+        "url": "https://www.pro-football-reference.com/players/M/MialLa00.htm"
+      },
+      {
+        "name": "Joey Mickey",
+        "yearsActive": "1993-1993",
+        "url": "https://www.pro-football-reference.com/players/M/MickJo20.htm"
+      },
+      {
+        "name": "Ron Middleton",
+        "yearsActive": "1986-1995",
+        "url": "https://www.pro-football-reference.com/players/M/MiddRo00.htm"
+      },
+      {
+        "name": "Russ Mikeska",
+        "yearsActive": "1979-1982",
+        "url": "https://www.pro-football-reference.com/players/M/MikeRu20.htm"
+      },
+      {
+        "name": "Itula Mili",
+        "yearsActive": "1998-2006",
+        "url": "https://www.pro-football-reference.com/players/M/MiliIt00.htm"
+      },
+      {
+        "name": "Billy Miller",
+        "yearsActive": "1999-2008",
+        "url": "https://www.pro-football-reference.com/players/M/MillBi00.htm"
+      },
+      {
+        "name": "Heath Miller",
+        "yearsActive": "2005-2015",
+        "url": "https://www.pro-football-reference.com/players/M/MillHe00.htm"
+      },
+      {
+        "name": "Junior Miller",
+        "yearsActive": "1980-1984",
+        "url": "https://www.pro-football-reference.com/players/M/MillJu00.htm"
+      },
+      {
+        "name": "Kyle Miller",
+        "yearsActive": "2012-2015",
+        "url": "https://www.pro-football-reference.com/players/M/MillKy00.htm"
+      },
+      {
+        "name": "Zach Miller",
+        "yearsActive": "2007-2014",
+        "url": "https://www.pro-football-reference.com/players/M/MillZa01.htm"
+      },
+      {
+        "name": "Zach Miller",
+        "yearsActive": "2009-2017",
+        "url": "https://www.pro-football-reference.com/players/M/MillZa02.htm"
+      },
+      {
+        "name": "Martrez Milner",
+        "yearsActive": "2007-2007",
+        "url": "https://www.pro-football-reference.com/players/M/MilnMa00.htm"
+      },
+      {
+        "name": "Keavon Milton",
+        "yearsActive": "2013-2014",
+        "url": "https://www.pro-football-reference.com/players/M/MiltKe00.htm"
+      },
+      {
+        "name": "James Mitchell",
+        "yearsActive": "2022-2025",
+        "url": "https://www.pro-football-reference.com/players/M/MitcJa00.htm"
+      },
+      {
+        "name": "Jim Mitchell",
+        "yearsActive": "1969-1979",
+        "url": "https://www.pro-football-reference.com/players/M/MitcJi00.htm"
+      },
+      {
+        "name": "Johnny Mitchell",
+        "yearsActive": "1992-1996",
+        "url": "https://www.pro-football-reference.com/players/M/MitcJo00.htm"
+      },
+      {
+        "name": "Pete Mitchell",
+        "yearsActive": "1995-2002",
+        "url": "https://www.pro-football-reference.com/players/M/MitcPe00.htm"
+      },
+      {
+        "name": "Shannon Mitchell",
+        "yearsActive": "1994-1997",
+        "url": "https://www.pro-football-reference.com/players/M/MitcSh00.htm"
+      },
+      {
+        "name": "Zaire Mitchell-Paden",
+        "yearsActive": "2025-2025",
+        "url": "https://www.pro-football-reference.com/players/M/MitcZa00.htm"
+      },
+      {
+        "name": "Orson Mobley",
+        "yearsActive": "1986-1990",
+        "url": "https://www.pro-football-reference.com/players/M/MoblOr00.htm"
+      },
+      {
+        "name": "Jeff Modesitt",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/M/ModeJe20.htm"
+      },
+      {
+        "name": "Tony Moeaki",
+        "yearsActive": "2010-2015",
+        "url": "https://www.pro-football-reference.com/players/M/MoeaTo00.htm"
+      },
+      {
+        "name": "Mike Moffitt",
+        "yearsActive": "1986-1986",
+        "url": "https://www.pro-football-reference.com/players/M/MoffMi20.htm"
+      },
+      {
+        "name": "Rodrick Monroe",
+        "yearsActive": "1999-2001",
+        "url": "https://www.pro-football-reference.com/players/M/MonrRo00.htm"
+      },
+      {
+        "name": "Bob Moore",
+        "yearsActive": "1971-1978",
+        "url": "https://www.pro-football-reference.com/players/M/MoorBo01.htm"
+      },
+      {
+        "name": "Dave Moore",
+        "yearsActive": "1992-2006",
+        "url": "https://www.pro-football-reference.com/players/M/MoorDa00.htm"
+      },
+      {
+        "name": "Ken Moore",
+        "yearsActive": "1978-1978",
+        "url": "https://www.pro-football-reference.com/players/M/MoorKe22.htm"
+      },
+      {
+        "name": "Foster Moreau",
+        "yearsActive": "2019-2025",
+        "url": "https://www.pro-football-reference.com/players/M/MoreFo00.htm"
+      },
+      {
+        "name": "David Morgan",
+        "yearsActive": "2016-2018",
+        "url": "https://www.pro-football-reference.com/players/M/MorgDa01.htm"
+      },
+      {
+        "name": "Milt Morin",
+        "yearsActive": "1966-1975",
+        "url": "https://www.pro-football-reference.com/players/M/MoriMi00.htm"
+      },
+      {
+        "name": "Cameron Morrah",
+        "yearsActive": "2009-2011",
+        "url": "https://www.pro-football-reference.com/players/M/MorrCa00.htm"
+      },
+      {
+        "name": "Quintin Morris",
+        "yearsActive": "2022-2025",
+        "url": "https://www.pro-football-reference.com/players/M/MorrQu00.htm"
+      },
+      {
+        "name": "John Mosier",
+        "yearsActive": "1971-1972",
+        "url": "https://www.pro-football-reference.com/players/M/MosiJo00.htm"
+      },
+      {
+        "name": "Roland Moss",
+        "yearsActive": "1969-1971",
+        "url": "https://www.pro-football-reference.com/players/M/MossRo00.htm"
+      },
+      {
+        "name": "Zeke Mowatt",
+        "yearsActive": "1983-1991",
+        "url": "https://www.pro-football-reference.com/players/M/MowaZe00.htm"
+      },
+      {
+        "name": "Bob Mrosko",
+        "yearsActive": "1989-1991",
+        "url": "https://www.pro-football-reference.com/players/M/MrosBo00.htm"
+      },
+      {
+        "name": "Mike Mularkey",
+        "yearsActive": "1983-1991",
+        "url": "https://www.pro-football-reference.com/players/M/MulaMi00.htm"
+      },
+      {
+        "name": "Matthew Mulligan",
+        "yearsActive": "2009-2016",
+        "url": "https://www.pro-football-reference.com/players/M/MullMa00.htm"
+      },
+      {
+        "name": "Johnny Mundt",
+        "yearsActive": "2017-2025",
+        "url": "https://www.pro-football-reference.com/players/M/MundJo00.htm"
+      },
+      {
+        "name": "Matt Murphy",
+        "yearsActive": "2002-2007",
+        "url": "https://www.pro-football-reference.com/players/M/MurpMa00.htm"
+      },
+      {
+        "name": "Bill Murrell",
+        "yearsActive": "1979-1979",
+        "url": "https://www.pro-football-reference.com/players/M/MurrBi21.htm"
+      },
+      {
+        "name": "Nick Muse",
+        "yearsActive": "2022-2024",
+        "url": "https://www.pro-football-reference.com/players/M/MuseNi00.htm"
+      },
+      {
+        "name": "Luke Musgrave",
+        "yearsActive": "2023-2025",
+        "url": "https://www.pro-football-reference.com/players/M/MusgLu00.htm"
+      },
+      {
+        "name": "Chad Mustard",
+        "yearsActive": "2003-2008",
+        "url": "https://www.pro-football-reference.com/players/M/MustCh00.htm"
+      },
+      {
+        "name": "Chris Myarick",
+        "yearsActive": "2020-2022",
+        "url": "https://www.pro-football-reference.com/players/M/MyarCh00.htm"
+      },
+      {
+        "name": "Brandon Myers",
+        "yearsActive": "2009-2016",
+        "url": "https://www.pro-football-reference.com/players/M/MyerBr00.htm"
+      },
+      {
+        "name": "Rob Myers",
+        "yearsActive": "2011-2011",
+        "url": "https://www.pro-football-reference.com/players/M/MyerRo00.htm"
+      }
+    ]
+  },
+  "QB": {
+    "pos": "QB",
+    "players": [
+      {
+        "name": "Mike Machurek",
+        "yearsActive": "1984-1984",
+        "url": "https://www.pro-football-reference.com/players/M/MachMi00.htm"
+      },
+      {
+        "name": "Kyle Mackey",
+        "yearsActive": "1987-1989",
+        "url": "https://www.pro-football-reference.com/players/M/MackKy00.htm"
+      },
+      {
+        "name": "Bill Mackrides",
+        "yearsActive": "1947-1953",
+        "url": "https://www.pro-football-reference.com/players/M/MackBi20.htm"
+      },
+      {
+        "name": "Tommy Maddox",
+        "yearsActive": "1992-2005",
+        "url": "https://www.pro-football-reference.com/players/M/MaddTo00.htm"
+      },
+      {
+        "name": "Patrick Mahomes",
+        "yearsActive": "2017-2025",
+        "url": "https://www.pro-football-reference.com/players/M/MahoPa00.htm"
+      },
+      {
+        "name": "Lou Mahrt",
+        "yearsActive": "1926-1927",
+        "url": "https://www.pro-football-reference.com/players/M/MahrLo20.htm"
+      },
+      {
+        "name": "Don Majkowski",
+        "yearsActive": "1987-1996",
+        "url": "https://www.pro-football-reference.com/players/M/MajkDo00.htm"
+      },
+      {
+        "name": "Ryan Mallett",
+        "yearsActive": "2012-2017",
+        "url": "https://www.pro-football-reference.com/players/M/MallRy00.htm"
+      },
+      {
+        "name": "Mark Manges",
+        "yearsActive": "1978-1978",
+        "url": "https://www.pro-football-reference.com/players/M/MangMa20.htm"
+      },
+      {
+        "name": "Archie Manning",
+        "yearsActive": "1971-1984",
+        "url": "https://www.pro-football-reference.com/players/M/MannAr00.htm"
+      },
+      {
+        "name": "Eli Manning",
+        "yearsActive": "2004-2019",
+        "url": "https://www.pro-football-reference.com/players/M/MannEl00.htm"
+      },
+      {
+        "name": "Peyton Manning",
+        "yearsActive": "1998-2015",
+        "url": "https://www.pro-football-reference.com/players/M/MannPe00.htm"
+      },
+      {
+        "name": "Sean Mannion",
+        "yearsActive": "2015-2021",
+        "url": "https://www.pro-football-reference.com/players/M/MannSe00.htm"
+      },
+      {
+        "name": "Dan Manucci",
+        "yearsActive": "1979-1987",
+        "url": "https://www.pro-football-reference.com/players/M/ManuDa20.htm"
+      },
+      {
+        "name": "EJ Manuel",
+        "yearsActive": "2013-2017",
+        "url": "https://www.pro-football-reference.com/players/M/ManuEJ00.htm"
+      },
+      {
+        "name": "Johnny Manziel",
+        "yearsActive": "2014-2015",
+        "url": "https://www.pro-football-reference.com/players/M/ManzJo00.htm"
+      },
+      {
+        "name": "Gary Marangi",
+        "yearsActive": "1974-1976",
+        "url": "https://www.pro-football-reference.com/players/M/MaraGa00.htm"
+      },
+      {
+        "name": "Ted Marchibroda",
+        "yearsActive": "1953-1957",
+        "url": "https://www.pro-football-reference.com/players/M/MarcTe20.htm"
+      },
+      {
+        "name": "Dan Marino",
+        "yearsActive": "1983-1999",
+        "url": "https://www.pro-football-reference.com/players/M/MariDa00.htm"
+      },
+      {
+        "name": "Todd Marinovich",
+        "yearsActive": "1991-1992",
+        "url": "https://www.pro-football-reference.com/players/M/MariTo00.htm"
+      },
+      {
+        "name": "Marcus Mariota",
+        "yearsActive": "2015-2025",
+        "url": "https://www.pro-football-reference.com/players/M/MariMa01.htm"
+      },
+      {
+        "name": "Ralph Marston",
+        "yearsActive": "1929-1929",
+        "url": "https://www.pro-football-reference.com/players/M/MarsRa21.htm"
+      },
+      {
+        "name": "Ingle Martin",
+        "yearsActive": "2006-2006",
+        "url": "https://www.pro-football-reference.com/players/M/MartIn00.htm"
+      },
+      {
+        "name": "Jamie Martin",
+        "yearsActive": "1996-2007",
+        "url": "https://www.pro-football-reference.com/players/M/MartJa00.htm"
+      },
+      {
+        "name": "Tee Martin",
+        "yearsActive": "2001-2003",
+        "url": "https://www.pro-football-reference.com/players/M/MartTe00.htm"
+      },
+      {
+        "name": "Adrian Martinez",
+        "yearsActive": "2025-2025",
+        "url": "https://www.pro-football-reference.com/players/M/MartAd00.htm"
+      },
+      {
+        "name": "Bernie Masterson",
+        "yearsActive": "1934-1940",
+        "url": "https://www.pro-football-reference.com/players/M/MastBe20.htm"
+      },
+      {
+        "name": "Bruce Mathison",
+        "yearsActive": "1983-1987",
+        "url": "https://www.pro-football-reference.com/players/M/MathBr00.htm"
+      },
+      {
+        "name": "Shane Matthews",
+        "yearsActive": "1996-2004",
+        "url": "https://www.pro-football-reference.com/players/M/MattSh00.htm"
+      },
+      {
+        "name": "Steve Matthews",
+        "yearsActive": "1997-1998",
+        "url": "https://www.pro-football-reference.com/players/M/MattSt00.htm"
+      },
+      {
+        "name": "Matt Mauck",
+        "yearsActive": "2005-2005",
+        "url": "https://www.pro-football-reference.com/players/M/MaucMa00.htm"
+      },
+      {
+        "name": "Dean May",
+        "yearsActive": "1984-1987",
+        "url": "https://www.pro-football-reference.com/players/M/MayxDe20.htm"
+      },
+      {
+        "name": "Drake Maye",
+        "yearsActive": "2024-2025",
+        "url": "https://www.pro-football-reference.com/players/M/MayeDr00.htm"
+      },
+      {
+        "name": "Baker Mayfield",
+        "yearsActive": "2018-2025",
+        "url": "https://www.pro-football-reference.com/players/M/MayfBa00.htm"
+      },
+      {
+        "name": "Dave Mays",
+        "yearsActive": "1976-1978",
+        "url": "https://www.pro-football-reference.com/players/M/MaysDa00.htm"
+      },
+      {
+        "name": "A.J. McCarron",
+        "yearsActive": "2015-2023",
+        "url": "https://www.pro-football-reference.com/players/M/McCaA.00.htm"
+      },
+      {
+        "name": "J.J. McCarthy",
+        "yearsActive": "2025-2025",
+        "url": "https://www.pro-football-reference.com/players/M/McCaJJ00.htm"
+      },
+      {
+        "name": "John McCarthy",
+        "yearsActive": "1944-1944",
+        "url": "https://www.pro-football-reference.com/players/M/McCaJo23.htm"
+      },
+      {
+        "name": "Brian McClure",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/M/McClBr20.htm"
+      },
+      {
+        "name": "John McCormick",
+        "yearsActive": "1962-1968",
+        "url": "https://www.pro-football-reference.com/players/M/McCoJo00.htm"
+      },
+      {
+        "name": "Josh McCown",
+        "yearsActive": "2002-2019",
+        "url": "https://www.pro-football-reference.com/players/M/McCoJo01.htm"
+      },
+      {
+        "name": "Luke McCown",
+        "yearsActive": "2004-2015",
+        "url": "https://www.pro-football-reference.com/players/M/McCoLu00.htm"
+      },
+      {
+        "name": "Colt McCoy",
+        "yearsActive": "2010-2022",
+        "url": "https://www.pro-football-reference.com/players/M/McCoCo00.htm"
+      },
+      {
+        "name": "Paul McDonald",
+        "yearsActive": "1980-1986",
+        "url": "https://www.pro-football-reference.com/players/M/McDoPa00.htm"
+      },
+      {
+        "name": "Greg McElroy",
+        "yearsActive": "2012-2012",
+        "url": "https://www.pro-football-reference.com/players/M/McElGr00.htm"
+      },
+      {
+        "name": "Stephen McGee",
+        "yearsActive": "2010-2011",
+        "url": "https://www.pro-football-reference.com/players/M/McGeSt00.htm"
+      },
+      {
+        "name": "Matt McGloin",
+        "yearsActive": "2013-2016",
+        "url": "https://www.pro-football-reference.com/players/M/McGlMa01.htm"
+      },
+      {
+        "name": "Monte McGuire",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/M/McGuMo20.htm"
+      },
+      {
+        "name": "Dan McGwire",
+        "yearsActive": "1991-1995",
+        "url": "https://www.pro-football-reference.com/players/M/McGwDa00.htm"
+      },
+      {
+        "name": "Lamar McHan",
+        "yearsActive": "1954-1963",
+        "url": "https://www.pro-football-reference.com/players/M/McHaLa00.htm"
+      },
+      {
+        "name": "Rick McIvor",
+        "yearsActive": "1984-1985",
+        "url": "https://www.pro-football-reference.com/players/M/McIvRi20.htm"
+      },
+      {
+        "name": "Tanner McKee",
+        "yearsActive": "2024-2025",
+        "url": "https://www.pro-football-reference.com/players/M/McKeTa01.htm"
+      },
+      {
+        "name": "Jim McMahon",
+        "yearsActive": "1982-1996",
+        "url": "https://www.pro-football-reference.com/players/M/McMaJi00.htm"
+      },
+      {
+        "name": "Mike McMahon",
+        "yearsActive": "2001-2005",
+        "url": "https://www.pro-football-reference.com/players/M/McMaMi00.htm"
+      },
+      {
+        "name": "Donovan McNabb",
+        "yearsActive": "1999-2011",
+        "url": "https://www.pro-football-reference.com/players/M/McNaDo00.htm"
+      },
+      {
+        "name": "Steve McNair",
+        "yearsActive": "1995-2007",
+        "url": "https://www.pro-football-reference.com/players/M/McNaSt00.htm"
+      },
+      {
+        "name": "Reggie McNeal",
+        "yearsActive": "2006-2006",
+        "url": "https://www.pro-football-reference.com/players/M/McNeRe00.htm"
+      },
+      {
+        "name": "Cade McNown",
+        "yearsActive": "1999-2000",
+        "url": "https://www.pro-football-reference.com/players/M/McNoCa00.htm"
+      },
+      {
+        "name": "Kim McQuilken",
+        "yearsActive": "1974-1979",
+        "url": "https://www.pro-football-reference.com/players/M/McQuKi00.htm"
+      },
+      {
+        "name": "Trace McSorley",
+        "yearsActive": "2019-2022",
+        "url": "https://www.pro-football-reference.com/players/M/McSoTr00.htm"
+      },
+      {
+        "name": "Don Meredith",
+        "yearsActive": "1960-1968",
+        "url": "https://www.pro-football-reference.com/players/M/MereDo00.htm"
+      },
+      {
+        "name": "Zach Mettenberger",
+        "yearsActive": "2014-2015",
+        "url": "https://www.pro-football-reference.com/players/M/MettZa00.htm"
+      },
+      {
+        "name": "Ron Meyer",
+        "yearsActive": "1966-1966",
+        "url": "https://www.pro-football-reference.com/players/M/MeyeRo00.htm"
+      },
+      {
+        "name": "Pete Mikolajewski",
+        "yearsActive": "1969-1969",
+        "url": "https://www.pro-football-reference.com/players/M/MikoPe20.htm"
+      },
+      {
+        "name": "Don Milan",
+        "yearsActive": "1975-1975",
+        "url": "https://www.pro-football-reference.com/players/M/MilaDo00.htm"
+      },
+      {
+        "name": "Scott Milanovich",
+        "yearsActive": "1996-1996",
+        "url": "https://www.pro-football-reference.com/players/M/MilaSc00.htm"
+      },
+      {
+        "name": "Hugh Millen",
+        "yearsActive": "1987-1995",
+        "url": "https://www.pro-football-reference.com/players/M/MillHu00.htm"
+      },
+      {
+        "name": "Chris Miller",
+        "yearsActive": "1987-1999",
+        "url": "https://www.pro-football-reference.com/players/M/MillCh00.htm"
+      },
+      {
+        "name": "Jim Miller",
+        "yearsActive": "1995-2002",
+        "url": "https://www.pro-football-reference.com/players/M/MillJi00.htm"
+      },
+      {
+        "name": "Larry Miller",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/M/MillLa20.htm"
+      },
+      {
+        "name": "Mark Miller",
+        "yearsActive": "1978-1979",
+        "url": "https://www.pro-football-reference.com/players/M/MillMa00.htm"
+      },
+      {
+        "name": "Mark Miller",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/M/MillMa20.htm"
+      },
+      {
+        "name": "Ron Miller",
+        "yearsActive": "1962-1962",
+        "url": "https://www.pro-football-reference.com/players/M/MillRo01.htm"
+      },
+      {
+        "name": "Davis Mills",
+        "yearsActive": "2021-2025",
+        "url": "https://www.pro-football-reference.com/players/M/MillDa02.htm"
+      },
+      {
+        "name": "Jalen Milroe",
+        "yearsActive": "2025-2025",
+        "url": "https://www.pro-football-reference.com/players/M/MilrJa00.htm"
+      },
+      {
+        "name": "Joe Milton",
+        "yearsActive": "2024-2025",
+        "url": "https://www.pro-football-reference.com/players/M/MiltJo00.htm"
+      },
+      {
+        "name": "Gardner Minshew II",
+        "yearsActive": "2019-2025",
+        "url": "https://www.pro-football-reference.com/players/M/MinsGa00.htm"
+      },
+      {
+        "name": "George Mira",
+        "yearsActive": "1964-1971",
+        "url": "https://www.pro-football-reference.com/players/M/MiraGe00.htm"
+      },
+      {
+        "name": "Rick Mirer",
+        "yearsActive": "1993-2003",
+        "url": "https://www.pro-football-reference.com/players/M/MireRi00.htm"
+      },
+      {
+        "name": "Scott Mitchell",
+        "yearsActive": "1991-2001",
+        "url": "https://www.pro-football-reference.com/players/M/MitcSc00.htm"
+      },
+      {
+        "name": "Kellen Mond",
+        "yearsActive": "2021-2021",
+        "url": "https://www.pro-football-reference.com/players/M/MondKe00.htm"
+      },
+      {
+        "name": "Joe Montana",
+        "yearsActive": "1979-1994",
+        "url": "https://www.pro-football-reference.com/players/M/MontJo01.htm"
+      },
+      {
+        "name": "Warren Moon",
+        "yearsActive": "1984-2000",
+        "url": "https://www.pro-football-reference.com/players/M/MoonWa00.htm"
+      },
+      {
+        "name": "Kellen Moore",
+        "yearsActive": "2015-2015",
+        "url": "https://www.pro-football-reference.com/players/M/MoorKe02.htm"
+      },
+      {
+        "name": "Matt Moore",
+        "yearsActive": "2007-2019",
+        "url": "https://www.pro-football-reference.com/players/M/MoorMa01.htm"
+      },
+      {
+        "name": "Shawn Moore",
+        "yearsActive": "1992-1992",
+        "url": "https://www.pro-football-reference.com/players/M/MoorSh00.htm"
+      },
+      {
+        "name": "Moses Moreno",
+        "yearsActive": "1998-2000",
+        "url": "https://www.pro-football-reference.com/players/M/MoreMo00.htm"
+      },
+      {
+        "name": "Mike Moroski",
+        "yearsActive": "1979-1986",
+        "url": "https://www.pro-football-reference.com/players/M/MoroMi00.htm"
+      },
+      {
+        "name": "Earl Morrall",
+        "yearsActive": "1956-1976",
+        "url": "https://www.pro-football-reference.com/players/M/MorrEa00.htm"
+      },
+      {
+        "name": "Dennis Morrison",
+        "yearsActive": "1974-1974",
+        "url": "https://www.pro-football-reference.com/players/M/MorrDe00.htm"
+      },
+      {
+        "name": "Craig Morton",
+        "yearsActive": "1965-1982",
+        "url": "https://www.pro-football-reference.com/players/M/MortCr00.htm"
+      },
+      {
+        "name": "Perry Moss",
+        "yearsActive": "1948-1948",
+        "url": "https://www.pro-football-reference.com/players/M/MossPe20.htm"
+      },
+      {
+        "name": "Nick Mullens",
+        "yearsActive": "2018-2025",
+        "url": "https://www.pro-football-reference.com/players/M/MullNi00.htm"
+      },
+      {
+        "name": "Bill Munson",
+        "yearsActive": "1964-1979",
+        "url": "https://www.pro-football-reference.com/players/M/MunsBi00.htm"
+      },
+      {
+        "name": "Kyler Murray",
+        "yearsActive": "2019-2025",
+        "url": "https://www.pro-football-reference.com/players/M/MurrKy00.htm"
+      },
+      {
+        "name": "Bill Musgrave",
+        "yearsActive": "1991-1996",
+        "url": "https://www.pro-football-reference.com/players/M/MusgBi00.htm"
+      },
+      {
+        "name": "Steve Myer",
+        "yearsActive": "1977-1979",
+        "url": "https://www.pro-football-reference.com/players/M/MyerSt00.htm"
+      },
+      {
+        "name": "Tom Myers",
+        "yearsActive": "1965-1966",
+        "url": "https://www.pro-football-reference.com/players/M/MyerTo00.htm"
+      }
+    ]
+  },
+  "FB": {
+    "pos": "FB",
+    "players": [
+      {
+        "name": "Art Macioszczyk",
+        "yearsActive": "1944-1948",
+        "url": "https://www.pro-football-reference.com/players/M/MaciAr20.htm"
+      },
+      {
+        "name": "Malaefou MacKenzie",
+        "yearsActive": "2003-2003",
+        "url": "https://www.pro-football-reference.com/players/M/MacKMa20.htm"
+      },
+      {
+        "name": "Kyle MacWherter",
+        "yearsActive": "1920-1920",
+        "url": "https://www.pro-football-reference.com/players/M/MacWKy20.htm"
+      },
+      {
+        "name": "Ryan Mahaffey",
+        "yearsActive": "2011-2011",
+        "url": "https://www.pro-football-reference.com/players/M/MahaRy00.htm"
+      },
+      {
+        "name": "Joel Makovicka",
+        "yearsActive": "1999-2002",
+        "url": "https://www.pro-football-reference.com/players/M/MakoJo00.htm"
+      },
+      {
+        "name": "Joe Marconi",
+        "yearsActive": "1956-1966",
+        "url": "https://www.pro-football-reference.com/players/M/MarcJo00.htm"
+      },
+      {
+        "name": "Jodie Marek",
+        "yearsActive": "1943-1943",
+        "url": "https://www.pro-football-reference.com/players/M/MareJo20.htm"
+      },
+      {
+        "name": "Dutch Marion",
+        "yearsActive": "1925-1926",
+        "url": "https://www.pro-football-reference.com/players/M/MariDu20.htm"
+      },
+      {
+        "name": "Blanche Martin",
+        "yearsActive": "1960-1960",
+        "url": "https://www.pro-football-reference.com/players/M/MartBl00.htm"
+      },
+      {
+        "name": "Cecil Martin",
+        "yearsActive": "1999-2003",
+        "url": "https://www.pro-football-reference.com/players/M/MartCe00.htm"
+      },
+      {
+        "name": "Jamar Martin",
+        "yearsActive": "2003-2006",
+        "url": "https://www.pro-football-reference.com/players/M/MartJa01.htm"
+      },
+      {
+        "name": "Ben Mason",
+        "yearsActive": "2023-2023",
+        "url": "https://www.pro-football-reference.com/players/M/MasoBe00.htm"
+      },
+      {
+        "name": "Sam Mason",
+        "yearsActive": "1922-1925",
+        "url": "https://www.pro-football-reference.com/players/M/MasoSa20.htm"
+      },
+      {
+        "name": "Tuffy Maul",
+        "yearsActive": "1926-1926",
+        "url": "https://www.pro-football-reference.com/players/M/MaulTu20.htm"
+      },
+      {
+        "name": "Doug Mayberry",
+        "yearsActive": "1961-1963",
+        "url": "https://www.pro-football-reference.com/players/M/MaybDo00.htm"
+      },
+      {
+        "name": "Fred McCrary",
+        "yearsActive": "1995-2007",
+        "url": "https://www.pro-football-reference.com/players/M/McCrFr00.htm"
+      },
+      {
+        "name": "Bob McDougal",
+        "yearsActive": "1947-1947",
+        "url": "https://www.pro-football-reference.com/players/M/McDoBo22.htm"
+      },
+      {
+        "name": "Gerry McDougall",
+        "yearsActive": "1962-1964",
+        "url": "https://www.pro-football-reference.com/players/M/McDoGe00.htm"
+      },
+      {
+        "name": "Sean McHugh",
+        "yearsActive": "2004-2008",
+        "url": "https://www.pro-football-reference.com/players/M/McHuSe00.htm"
+      },
+      {
+        "name": "Corey McIntyre",
+        "yearsActive": "2005-2012",
+        "url": "https://www.pro-football-reference.com/players/M/McInCo00.htm"
+      },
+      {
+        "name": "Jason McKie",
+        "yearsActive": "2002-2009",
+        "url": "https://www.pro-football-reference.com/players/M/McKiJa00.htm"
+      },
+      {
+        "name": "Dennis McKinley",
+        "yearsActive": "1999-2002",
+        "url": "https://www.pro-football-reference.com/players/M/McKiDe00.htm"
+      },
+      {
+        "name": "Tom McLaughlin",
+        "yearsActive": "1921-1921",
+        "url": "https://www.pro-football-reference.com/players/M/McLaTo20.htm"
+      },
+      {
+        "name": "Kevin McLeod",
+        "yearsActive": "1999-2003",
+        "url": "https://www.pro-football-reference.com/players/M/McLeKe00.htm"
+      },
+      {
+        "name": "Dexter McNabb",
+        "yearsActive": "1992-1995",
+        "url": "https://www.pro-football-reference.com/players/M/McNaDe20.htm"
+      },
+      {
+        "name": "Hal McPhail",
+        "yearsActive": "1934-1935",
+        "url": "https://www.pro-football-reference.com/players/M/McPhHa20.htm"
+      },
+      {
+        "name": "Bill McWatters",
+        "yearsActive": "1964-1964",
+        "url": "https://www.pro-football-reference.com/players/M/McWaBi00.htm"
+      },
+      {
+        "name": "Frank Mestnik",
+        "yearsActive": "1960-1963",
+        "url": "https://www.pro-football-reference.com/players/M/MestFr00.htm"
+      },
+      {
+        "name": "Buck Miles",
+        "yearsActive": "1920-1920",
+        "url": "https://www.pro-football-reference.com/players/M/MileBu20.htm"
+      },
+      {
+        "name": "Alan Miller",
+        "yearsActive": "1960-1965",
+        "url": "https://www.pro-football-reference.com/players/M/MillAl00.htm"
+      },
+      {
+        "name": "Bruce Miller",
+        "yearsActive": "2011-2020",
+        "url": "https://www.pro-football-reference.com/players/M/MillBr02.htm"
+      },
+      {
+        "name": "John Miller",
+        "yearsActive": "1921-1921",
+        "url": "https://www.pro-football-reference.com/players/M/MillJo20.htm"
+      },
+      {
+        "name": "Garrett Mills",
+        "yearsActive": "2007-2010",
+        "url": "https://www.pro-football-reference.com/players/M/MillGa01.htm"
+      },
+      {
+        "name": "Ed Modzelewski",
+        "yearsActive": "1952-1959",
+        "url": "https://www.pro-football-reference.com/players/M/ModzEd20.htm"
+      },
+      {
+        "name": "Lou Molinet",
+        "yearsActive": "1927-1927",
+        "url": "https://www.pro-football-reference.com/players/M/MoliLo20.htm"
+      },
+      {
+        "name": "Frank Morris",
+        "yearsActive": "1942-1942",
+        "url": "https://www.pro-football-reference.com/players/M/MorrFr20.htm"
+      },
+      {
+        "name": "Harold Morrow",
+        "yearsActive": "1996-2005",
+        "url": "https://www.pro-football-reference.com/players/M/MorrHa00.htm"
+      },
+      {
+        "name": "Ovie Mughelli",
+        "yearsActive": "2003-2011",
+        "url": "https://www.pro-football-reference.com/players/M/MughOv00.htm"
+      },
+      {
+        "name": "Jim Musick",
+        "yearsActive": "1932-1936",
+        "url": "https://www.pro-football-reference.com/players/M/MusiJi20.htm"
+      }
+    ]
+  },
+  "WR": {
+    "pos": "WR",
+    "players": [
+      {
+        "name": "Austin Mack",
+        "yearsActive": "2020-2020",
+        "url": "https://www.pro-football-reference.com/players/M/MackAu01.htm"
+      },
+      {
+        "name": "Jeremy Maclin",
+        "yearsActive": "2009-2017",
+        "url": "https://www.pro-football-reference.com/players/M/MaclJe00.htm"
+      },
+      {
+        "name": "Adrian Madise",
+        "yearsActive": "2003-2003",
+        "url": "https://www.pro-football-reference.com/players/M/MadiAd00.htm"
+      },
+      {
+        "name": "John Madsen",
+        "yearsActive": "2006-2008",
+        "url": "https://www.pro-football-reference.com/players/M/MadsJo00.htm"
+      },
+      {
+        "name": "Jeff Maehl",
+        "yearsActive": "2011-2014",
+        "url": "https://www.pro-football-reference.com/players/M/MaehJe00.htm"
+      },
+      {
+        "name": "Josh Malone",
+        "yearsActive": "2017-2020",
+        "url": "https://www.pro-football-reference.com/players/M/MaloJo00.htm"
+      },
+      {
+        "name": "Pete Mandley",
+        "yearsActive": "1984-1990",
+        "url": "https://www.pro-football-reference.com/players/M/MandPe00.htm"
+      },
+      {
+        "name": "James Maness",
+        "yearsActive": "1985-1985",
+        "url": "https://www.pro-football-reference.com/players/M/ManeJa20.htm"
+      },
+      {
+        "name": "Maurice Mann",
+        "yearsActive": "2006-2006",
+        "url": "https://www.pro-football-reference.com/players/M/MannMa00.htm"
+      },
+      {
+        "name": "Brian Manning",
+        "yearsActive": "1997-1998",
+        "url": "https://www.pro-football-reference.com/players/M/MannBr00.htm"
+      },
+      {
+        "name": "Mario Manningham",
+        "yearsActive": "2008-2013",
+        "url": "https://www.pro-football-reference.com/players/M/MannMa01.htm"
+      },
+      {
+        "name": "Lionel Manuel",
+        "yearsActive": "1984-1990",
+        "url": "https://www.pro-football-reference.com/players/M/ManuLi00.htm"
+      },
+      {
+        "name": "Ken Margerum",
+        "yearsActive": "1981-1987",
+        "url": "https://www.pro-football-reference.com/players/M/MargKe00.htm"
+      },
+      {
+        "name": "Marc Mariani",
+        "yearsActive": "2010-2016",
+        "url": "https://www.pro-football-reference.com/players/M/MariMa00.htm"
+      },
+      {
+        "name": "Jerry Marion",
+        "yearsActive": "1967-1967",
+        "url": "https://www.pro-football-reference.com/players/M/MariJe00.htm"
+      },
+      {
+        "name": "Bradley Marquez",
+        "yearsActive": "2015-2018",
+        "url": "https://www.pro-football-reference.com/players/M/MarqBr00.htm"
+      },
+      {
+        "name": "Aaron Marsh",
+        "yearsActive": "1968-1969",
+        "url": "https://www.pro-football-reference.com/players/M/MarsAa00.htm"
+      },
+      {
+        "name": "Curtis Marsh",
+        "yearsActive": "1995-1997",
+        "url": "https://www.pro-football-reference.com/players/M/MarsCu00.htm"
+      },
+      {
+        "name": "Al Marshall",
+        "yearsActive": "1974-1974",
+        "url": "https://www.pro-football-reference.com/players/M/MarsAl00.htm"
+      },
+      {
+        "name": "Arthur Marshall",
+        "yearsActive": "1992-1996",
+        "url": "https://www.pro-football-reference.com/players/M/MarsAr00.htm"
+      },
+      {
+        "name": "Brandon Marshall",
+        "yearsActive": "2006-2018",
+        "url": "https://www.pro-football-reference.com/players/M/MarsBr00.htm"
+      },
+      {
+        "name": "Ed Marshall",
+        "yearsActive": "1971-1977",
+        "url": "https://www.pro-football-reference.com/players/M/MarsEd00.htm"
+      },
+      {
+        "name": "Henry Marshall",
+        "yearsActive": "1976-1987",
+        "url": "https://www.pro-football-reference.com/players/M/MarsHe00.htm"
+      },
+      {
+        "name": "Jalin Marshall",
+        "yearsActive": "2016-2016",
+        "url": "https://www.pro-football-reference.com/players/M/MarsJa01.htm"
+      },
+      {
+        "name": "Marvin Marshall",
+        "yearsActive": "1996-1996",
+        "url": "https://www.pro-football-reference.com/players/M/MarsMa20.htm"
+      },
+      {
+        "name": "Rasheed Marshall",
+        "yearsActive": "2005-2005",
+        "url": "https://www.pro-football-reference.com/players/M/MarsRa00.htm"
+      },
+      {
+        "name": "Terrace Marshall Jr.",
+        "yearsActive": "2021-2024",
+        "url": "https://www.pro-football-reference.com/players/M/MarsTe00.htm"
+      },
+      {
+        "name": "Charly Martin",
+        "yearsActive": "2009-2012",
+        "url": "https://www.pro-football-reference.com/players/M/MartCh00.htm"
+      },
+      {
+        "name": "Eric Martin",
+        "yearsActive": "1985-1994",
+        "url": "https://www.pro-football-reference.com/players/M/MartEr00.htm"
+      },
+      {
+        "name": "Kelvin Martin",
+        "yearsActive": "1987-1996",
+        "url": "https://www.pro-football-reference.com/players/M/MartKe00.htm"
+      },
+      {
+        "name": "Keshawn Martin",
+        "yearsActive": "2012-2016",
+        "url": "https://www.pro-football-reference.com/players/M/MartKe01.htm"
+      },
+      {
+        "name": "Mike Martin",
+        "yearsActive": "1983-1989",
+        "url": "https://www.pro-football-reference.com/players/M/MartMi00.htm"
+      },
+      {
+        "name": "Robbie Martin",
+        "yearsActive": "1981-1986",
+        "url": "https://www.pro-football-reference.com/players/M/MartRo20.htm"
+      },
+      {
+        "name": "Ruvell Martin",
+        "yearsActive": "2006-2012",
+        "url": "https://www.pro-football-reference.com/players/M/MartRu00.htm"
+      },
+      {
+        "name": "Sammy Martin",
+        "yearsActive": "1988-1991",
+        "url": "https://www.pro-football-reference.com/players/M/MartSa00.htm"
+      },
+      {
+        "name": "Tay Martin",
+        "yearsActive": "2022-2025",
+        "url": "https://www.pro-football-reference.com/players/M/MartTa00.htm"
+      },
+      {
+        "name": "Tony Martin",
+        "yearsActive": "1990-2001",
+        "url": "https://www.pro-football-reference.com/players/M/MartTo00.htm"
+      },
+      {
+        "name": "Tracy Martin",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/M/MartTr20.htm"
+      },
+      {
+        "name": "Glenn Martinez",
+        "yearsActive": "2005-2009",
+        "url": "https://www.pro-football-reference.com/players/M/MartGl00.htm"
+      },
+      {
+        "name": "Rich Martini",
+        "yearsActive": "1979-1981",
+        "url": "https://www.pro-football-reference.com/players/M/MartRi00.htm"
+      },
+      {
+        "name": "Freddie Martino",
+        "yearsActive": "2014-2018",
+        "url": "https://www.pro-football-reference.com/players/M/MartFr00.htm"
+      },
+      {
+        "name": "Matt Maslowski",
+        "yearsActive": "1971-1972",
+        "url": "https://www.pro-football-reference.com/players/M/MaslMa00.htm"
+      },
+      {
+        "name": "Derrick Mason",
+        "yearsActive": "1997-2011",
+        "url": "https://www.pro-football-reference.com/players/M/MasoDe00.htm"
+      },
+      {
+        "name": "Mohamed Massaquoi",
+        "yearsActive": "2009-2012",
+        "url": "https://www.pro-football-reference.com/players/M/MassMo00.htm"
+      },
+      {
+        "name": "Rick Massie",
+        "yearsActive": "1987-1988",
+        "url": "https://www.pro-football-reference.com/players/M/MassRi20.htm"
+      },
+      {
+        "name": "Jerome Mathis",
+        "yearsActive": "2005-2007",
+        "url": "https://www.pro-football-reference.com/players/M/MathJe00.htm"
+      },
+      {
+        "name": "Terance Mathis",
+        "yearsActive": "1990-2002",
+        "url": "https://www.pro-football-reference.com/players/M/MathTe00.htm"
+      },
+      {
+        "name": "Aubrey Matthews",
+        "yearsActive": "1986-1996",
+        "url": "https://www.pro-football-reference.com/players/M/MattAu00.htm"
+      },
+      {
+        "name": "Chris Matthews",
+        "yearsActive": "2014-2017",
+        "url": "https://www.pro-football-reference.com/players/M/MattCh00.htm"
+      },
+      {
+        "name": "John Matthews",
+        "yearsActive": "2010-2010",
+        "url": "https://www.pro-football-reference.com/players/M/MattJo22.htm"
+      },
+      {
+        "name": "Jordan Matthews",
+        "yearsActive": "2014-2024",
+        "url": "https://www.pro-football-reference.com/players/M/MattJo00.htm"
+      },
+      {
+        "name": "Rishard Matthews",
+        "yearsActive": "2012-2018",
+        "url": "https://www.pro-football-reference.com/players/M/MattRi00.htm"
+      },
+      {
+        "name": "Wes Matthews",
+        "yearsActive": "1966-1966",
+        "url": "https://www.pro-football-reference.com/players/M/MattWe00.htm"
+      },
+      {
+        "name": "Grant Mattos",
+        "yearsActive": "2003-2003",
+        "url": "https://www.pro-football-reference.com/players/M/MattGr20.htm"
+      },
+      {
+        "name": "Rich Mauti",
+        "yearsActive": "1977-1984",
+        "url": "https://www.pro-football-reference.com/players/M/MautRi00.htm"
+      },
+      {
+        "name": "Marcus Maxwell",
+        "yearsActive": "2005-2007",
+        "url": "https://www.pro-football-reference.com/players/M/MaxwMa00.htm"
+      },
+      {
+        "name": "Derrick Mayes",
+        "yearsActive": "1996-2000",
+        "url": "https://www.pro-football-reference.com/players/M/MayeDe00.htm"
+      },
+      {
+        "name": "Vince Mayle",
+        "yearsActive": "2015-2017",
+        "url": "https://www.pro-football-reference.com/players/M/MaylVi00.htm"
+      },
+      {
+        "name": "Damon Mays",
+        "yearsActive": "1992-1993",
+        "url": "https://www.pro-football-reference.com/players/M/MaysDa20.htm"
+      },
+      {
+        "name": "Lee Mays",
+        "yearsActive": "2002-2006",
+        "url": "https://www.pro-football-reference.com/players/M/MaysLe00.htm"
+      },
+      {
+        "name": "Fred Mazurek",
+        "yearsActive": "1965-1966",
+        "url": "https://www.pro-football-reference.com/players/M/MazuFr00.htm"
+      },
+      {
+        "name": "Jason McAddley",
+        "yearsActive": "2002-2005",
+        "url": "https://www.pro-football-reference.com/players/M/McAdJa00.htm"
+      },
+      {
+        "name": "Adrian McBride",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/M/McBrAd20.htm"
+      },
+      {
+        "name": "Tre McBride",
+        "yearsActive": "2015-2017",
+        "url": "https://www.pro-football-reference.com/players/M/McBrTr00.htm"
+      },
+      {
+        "name": "Ed McCaffrey",
+        "yearsActive": "1991-2003",
+        "url": "https://www.pro-football-reference.com/players/M/McCaEd00.htm"
+      },
+      {
+        "name": "Luke McCaffrey",
+        "yearsActive": "2024-2025",
+        "url": "https://www.pro-football-reference.com/players/M/McCaLu00.htm"
+      },
+      {
+        "name": "Max McCaffrey",
+        "yearsActive": "2017-2018",
+        "url": "https://www.pro-football-reference.com/players/M/McCaMa01.htm"
+      },
+      {
+        "name": "Ed McCall",
+        "yearsActive": "1968-1968",
+        "url": "https://www.pro-football-reference.com/players/M/McCaEd20.htm"
+      },
+      {
+        "name": "Darnerien McCants",
+        "yearsActive": "2002-2005",
+        "url": "https://www.pro-football-reference.com/players/M/McCaDa00.htm"
+      },
+      {
+        "name": "Keenan McCardell",
+        "yearsActive": "1992-2007",
+        "url": "https://www.pro-football-reference.com/players/M/McCaKe00.htm"
+      },
+      {
+        "name": "Justin McCareins",
+        "yearsActive": "2001-2008",
+        "url": "https://www.pro-football-reference.com/players/M/McCaJu00.htm"
+      },
+      {
+        "name": "Riley McCarron",
+        "yearsActive": "2018-2018",
+        "url": "https://www.pro-football-reference.com/players/M/McCaRi00.htm"
+      },
+      {
+        "name": "Ray-Ray McCloud",
+        "yearsActive": "2018-2025",
+        "url": "https://www.pro-football-reference.com/players/M/McClRa00.htm"
+      },
+      {
+        "name": "Dexter McCluster",
+        "yearsActive": "2010-2016",
+        "url": "https://www.pro-football-reference.com/players/M/McClDe00.htm"
+      },
+      {
+        "name": "Ladd McConkey",
+        "yearsActive": "2024-2025",
+        "url": "https://www.pro-football-reference.com/players/M/McCoLa00.htm"
+      },
+      {
+        "name": "Phil McConkey",
+        "yearsActive": "1984-1989",
+        "url": "https://www.pro-football-reference.com/players/M/McCoPh00.htm"
+      },
+      {
+        "name": "Quentin McCord",
+        "yearsActive": "2001-2003",
+        "url": "https://www.pro-football-reference.com/players/M/McCoQu00.htm"
+      },
+      {
+        "name": "Kez McCorvey",
+        "yearsActive": "1995-1997",
+        "url": "https://www.pro-football-reference.com/players/M/McCoKe20.htm"
+      },
+      {
+        "name": "LeRon McCoy",
+        "yearsActive": "2005-2005",
+        "url": "https://www.pro-football-reference.com/players/M/McCoLe00.htm"
+      },
+      {
+        "name": "Andy McCullough",
+        "yearsActive": "1999-1999",
+        "url": "https://www.pro-football-reference.com/players/M/McCuAn00.htm"
+      },
+      {
+        "name": "Sam McCullum",
+        "yearsActive": "1974-1983",
+        "url": "https://www.pro-football-reference.com/players/M/McCuSa00.htm"
+      },
+      {
+        "name": "Lance McCutcheon",
+        "yearsActive": "2022-2022",
+        "url": "https://www.pro-football-reference.com/players/M/McCuLa01.htm"
+      },
+      {
+        "name": "Jeremy McDaniel",
+        "yearsActive": "1999-2001",
+        "url": "https://www.pro-football-reference.com/players/M/McDaJe00.htm"
+      },
+      {
+        "name": "John McDaniel",
+        "yearsActive": "1974-1980",
+        "url": "https://www.pro-football-reference.com/players/M/McDaJo00.htm"
+      },
+      {
+        "name": "Orlando McDaniel",
+        "yearsActive": "1982-1982",
+        "url": "https://www.pro-football-reference.com/players/M/McDaOr20.htm"
+      },
+      {
+        "name": "Dave McDaniels",
+        "yearsActive": "1968-1968",
+        "url": "https://www.pro-football-reference.com/players/M/McDaDa20.htm"
+      },
+      {
+        "name": "Mardye McDole",
+        "yearsActive": "1981-1983",
+        "url": "https://www.pro-football-reference.com/players/M/McDoMa20.htm"
+      },
+      {
+        "name": "Darnell McDonald",
+        "yearsActive": "1999-1999",
+        "url": "https://www.pro-football-reference.com/players/M/McDoDa00.htm"
+      },
+      {
+        "name": "Dwight McDonald",
+        "yearsActive": "1975-1978",
+        "url": "https://www.pro-football-reference.com/players/M/McDoDw00.htm"
+      },
+      {
+        "name": "Keith McDonald",
+        "yearsActive": "1987-1989",
+        "url": "https://www.pro-football-reference.com/players/M/McDoKe00.htm"
+      },
+      {
+        "name": "Shaun McDonald",
+        "yearsActive": "2003-2009",
+        "url": "https://www.pro-football-reference.com/players/M/McDoSh00.htm"
+      },
+      {
+        "name": "O.J. McDuffie",
+        "yearsActive": "1993-2000",
+        "url": "https://www.pro-football-reference.com/players/M/McDuO.00.htm"
+      },
+      {
+        "name": "Codey McElroy",
+        "yearsActive": "2019-2021",
+        "url": "https://www.pro-football-reference.com/players/M/McElCo00.htm"
+      },
+      {
+        "name": "Tanner McEvoy",
+        "yearsActive": "2016-2018",
+        "url": "https://www.pro-football-reference.com/players/M/McEvTa01.htm"
+      },
+      {
+        "name": "Thad McFadden",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/M/McFaTh20.htm"
+      },
+      {
+        "name": "Kay McFarland",
+        "yearsActive": "1962-1968",
+        "url": "https://www.pro-football-reference.com/players/M/McFaKa00.htm"
+      },
+      {
+        "name": "Chris McFoy",
+        "yearsActive": "2007-2007",
+        "url": "https://www.pro-football-reference.com/players/M/McFoCh00.htm"
+      },
+      {
+        "name": "Wane McGarity",
+        "yearsActive": "1999-2001",
+        "url": "https://www.pro-football-reference.com/players/M/McGaWa00.htm"
+      },
+      {
+        "name": "Tim McGee",
+        "yearsActive": "1986-1994",
+        "url": "https://www.pro-football-reference.com/players/M/McGeTi00.htm"
+      },
+      {
+        "name": "Willie McGee",
+        "yearsActive": "1973-1978",
+        "url": "https://www.pro-football-reference.com/players/M/McGeWi00.htm"
+      },
+      {
+        "name": "Phil McGeoghan",
+        "yearsActive": "2001-2001",
+        "url": "https://www.pro-football-reference.com/players/M/McGePh20.htm"
+      },
+      {
+        "name": "Kyric McGowan",
+        "yearsActive": "2022-2022",
+        "url": "https://www.pro-football-reference.com/players/M/McGoKy00.htm"
+      },
+      {
+        "name": "Reggie McGowan",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/M/McGoRe20.htm"
+      },
+      {
+        "name": "Mark McGrath",
+        "yearsActive": "1981-1985",
+        "url": "https://www.pro-football-reference.com/players/M/McGrMa00.htm"
+      },
+      {
+        "name": "Lee McGriff",
+        "yearsActive": "1976-1976",
+        "url": "https://www.pro-football-reference.com/players/M/McGrLe20.htm"
+      },
+      {
+        "name": "Travis McGriff",
+        "yearsActive": "1999-2001",
+        "url": "https://www.pro-football-reference.com/players/M/McGrTr00.htm"
+      },
+      {
+        "name": "Kaipo McGuire",
+        "yearsActive": "1997-1998",
+        "url": "https://www.pro-football-reference.com/players/M/McGuKa00.htm"
+      },
+      {
+        "name": "John McKay",
+        "yearsActive": "1976-1978",
+        "url": "https://www.pro-football-reference.com/players/M/McKaJo00.htm"
+      },
+      {
+        "name": "Isaiah McKenzie",
+        "yearsActive": "2017-2023",
+        "url": "https://www.pro-football-reference.com/players/M/McKeIs00.htm"
+      },
+      {
+        "name": "Kevin McKenzie",
+        "yearsActive": "1999-1999",
+        "url": "https://www.pro-football-reference.com/players/M/McKeKe00.htm"
+      },
+      {
+        "name": "Kenny McKinley",
+        "yearsActive": "2009-2009",
+        "url": "https://www.pro-football-reference.com/players/M/McKiKe00.htm"
+      },
+      {
+        "name": "Zion McKinney",
+        "yearsActive": "1980-1980",
+        "url": "https://www.pro-football-reference.com/players/M/McKiZi20.htm"
+      },
+      {
+        "name": "Dennis McKinnon",
+        "yearsActive": "1983-1990",
+        "url": "https://www.pro-football-reference.com/players/M/McKiDe01.htm"
+      },
+      {
+        "name": "J.D. McKissic",
+        "yearsActive": "2016-2022",
+        "url": "https://www.pro-football-reference.com/players/M/McKiJ.00.htm"
+      },
+      {
+        "name": "James McKnight",
+        "yearsActive": "1994-2003",
+        "url": "https://www.pro-football-reference.com/players/M/McKnJa00.htm"
+      },
+      {
+        "name": "Terry McLaurin",
+        "yearsActive": "2019-2025",
+        "url": "https://www.pro-football-reference.com/players/M/McLaTe00.htm"
+      },
+      {
+        "name": "Racey McMath",
+        "yearsActive": "2021-2022",
+        "url": "https://www.pro-football-reference.com/players/M/McMaRa00.htm"
+      },
+      {
+        "name": "Jalen McMillan",
+        "yearsActive": "2024-2025",
+        "url": "https://www.pro-football-reference.com/players/M/McMiJa01.htm"
+      },
+      {
+        "name": "Tetairoa McMillan",
+        "yearsActive": "2025-2025",
+        "url": "https://www.pro-football-reference.com/players/M/McMiTe00.htm"
+      },
+      {
+        "name": "Billy McMullen",
+        "yearsActive": "2003-2008",
+        "url": "https://www.pro-football-reference.com/players/M/McMuBi00.htm"
+      },
+      {
+        "name": "Greg McMurtry",
+        "yearsActive": "1990-1994",
+        "url": "https://www.pro-football-reference.com/players/M/McMuGr00.htm"
+      },
+      {
+        "name": "Gerald McNeil",
+        "yearsActive": "1986-1990",
+        "url": "https://www.pro-football-reference.com/players/M/McNeGe00.htm"
+      },
+      {
+        "name": "Marvin McNutt",
+        "yearsActive": "2012-2013",
+        "url": "https://www.pro-football-reference.com/players/M/McNuMa00.htm"
+      },
+      {
+        "name": "Jerrold McRae",
+        "yearsActive": "1978-1979",
+        "url": "https://www.pro-football-reference.com/players/M/McRaJe20.htm"
+      },
+      {
+        "name": "Paul McRoberts",
+        "yearsActive": "2016-2016",
+        "url": "https://www.pro-football-reference.com/players/M/McRoPa00.htm"
+      },
+      {
+        "name": "Robert Meachem",
+        "yearsActive": "2008-2014",
+        "url": "https://www.pro-football-reference.com/players/M/MeacRo00.htm"
+      },
+      {
+        "name": "Bub Means",
+        "yearsActive": "2024-2024",
+        "url": "https://www.pro-football-reference.com/players/M/MeanBu00.htm"
+      },
+      {
+        "name": "Greg Meehan",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/M/MeehGr20.htm"
+      },
+      {
+        "name": "Jackson Meeks",
+        "yearsActive": "2025-2025",
+        "url": "https://www.pro-football-reference.com/players/M/MeekJa00.htm"
+      },
+      {
+        "name": "Kerry Meier",
+        "yearsActive": "2011-2011",
+        "url": "https://www.pro-football-reference.com/players/M/MeieKe00.htm"
+      },
+      {
+        "name": "Bo Melton",
+        "yearsActive": "2023-2025",
+        "url": "https://www.pro-football-reference.com/players/M/MeltBo00.htm"
+      },
+      {
+        "name": "Pep Menefee",
+        "yearsActive": "1966-1966",
+        "url": "https://www.pro-football-reference.com/players/M/MenePe00.htm"
+      },
+      {
+        "name": "Cameron Meredith",
+        "yearsActive": "2015-2018",
+        "url": "https://www.pro-football-reference.com/players/M/MereCa00.htm"
+      },
+      {
+        "name": "Ahmad Merritt",
+        "yearsActive": "2001-2003",
+        "url": "https://www.pro-football-reference.com/players/M/MerrAh00.htm"
+      },
+      {
+        "name": "Kirk Merritt",
+        "yearsActive": "2020-2023",
+        "url": "https://www.pro-football-reference.com/players/M/MerrKi00.htm"
+      },
+      {
+        "name": "D.K. Metcalf",
+        "yearsActive": "2019-2025",
+        "url": "https://www.pro-football-reference.com/players/M/MetcDK00.htm"
+      },
+      {
+        "name": "John Metchie",
+        "yearsActive": "2023-2025",
+        "url": "https://www.pro-football-reference.com/players/M/MetcJo00.htm"
+      },
+      {
+        "name": "Jakobi Meyers",
+        "yearsActive": "2019-2025",
+        "url": "https://www.pro-football-reference.com/players/M/MeyeJa01.htm"
+      },
+      {
+        "name": "Marken Michel",
+        "yearsActive": "2020-2020",
+        "url": "https://www.pro-football-reference.com/players/M/MichMa00.htm"
+      },
+      {
+        "name": "Jaydon Mickens",
+        "yearsActive": "2017-2021",
+        "url": "https://www.pro-football-reference.com/players/M/MickJa01.htm"
+      },
+      {
+        "name": "Terry Mickens",
+        "yearsActive": "1994-1999",
+        "url": "https://www.pro-football-reference.com/players/M/MickTe00.htm"
+      },
+      {
+        "name": "Oren Middlebrook",
+        "yearsActive": "1978-1978",
+        "url": "https://www.pro-football-reference.com/players/M/MiddOr20.htm"
+      },
+      {
+        "name": "Brandon Middleton",
+        "yearsActive": "2007-2008",
+        "url": "https://www.pro-football-reference.com/players/M/MiddBr00.htm"
+      },
+      {
+        "name": "Anthony Miller",
+        "yearsActive": "1988-1997",
+        "url": "https://www.pro-football-reference.com/players/M/MillAn00.htm"
+      },
+      {
+        "name": "Anthony Miller",
+        "yearsActive": "2018-2024",
+        "url": "https://www.pro-football-reference.com/players/M/MillAn02.htm"
+      },
+      {
+        "name": "Braxton Miller",
+        "yearsActive": "2016-2017",
+        "url": "https://www.pro-football-reference.com/players/M/MillBr03.htm"
+      },
+      {
+        "name": "Eddie Miller",
+        "yearsActive": "1992-1993",
+        "url": "https://www.pro-football-reference.com/players/M/MillEd21.htm"
+      },
+      {
+        "name": "Kevin Miller",
+        "yearsActive": "1978-1980",
+        "url": "https://www.pro-football-reference.com/players/M/MillKe21.htm"
+      },
+      {
+        "name": "Mike Miller",
+        "yearsActive": "1983-1985",
+        "url": "https://www.pro-football-reference.com/players/M/MillMi20.htm"
+      },
+      {
+        "name": "Nick Miller",
+        "yearsActive": "2010-2011",
+        "url": "https://www.pro-football-reference.com/players/M/MillNi00.htm"
+      },
+      {
+        "name": "Ryan Miller",
+        "yearsActive": "2023-2025",
+        "url": "https://www.pro-football-reference.com/players/M/MillRy01.htm"
+      },
+      {
+        "name": "Scott Miller",
+        "yearsActive": "1991-1996",
+        "url": "https://www.pro-football-reference.com/players/M/MillSc00.htm"
+      },
+      {
+        "name": "Scott Miller",
+        "yearsActive": "2019-2025",
+        "url": "https://www.pro-football-reference.com/players/M/MillSc01.htm"
+      },
+      {
+        "name": "Solomon Miller",
+        "yearsActive": "1986-1987",
+        "url": "https://www.pro-football-reference.com/players/M/MillSo00.htm"
+      },
+      {
+        "name": "Willie Miller",
+        "yearsActive": "1975-1982",
+        "url": "https://www.pro-football-reference.com/players/M/MillWi00.htm"
+      },
+      {
+        "name": "James Milling",
+        "yearsActive": "1988-1992",
+        "url": "https://www.pro-football-reference.com/players/M/MillJa00.htm"
+      },
+      {
+        "name": "Ernie Mills",
+        "yearsActive": "1991-1999",
+        "url": "https://www.pro-football-reference.com/players/M/MillEr00.htm"
+      },
+      {
+        "name": "Pete Mills",
+        "yearsActive": "1965-1966",
+        "url": "https://www.pro-football-reference.com/players/M/MillPe00.htm"
+      },
+      {
+        "name": "Dax Milne",
+        "yearsActive": "2021-2022",
+        "url": "https://www.pro-football-reference.com/players/M/MilnDa00.htm"
+      },
+      {
+        "name": "Gene Milton",
+        "yearsActive": "1968-1969",
+        "url": "https://www.pro-football-reference.com/players/M/MiltGe00.htm"
+      },
+      {
+        "name": "David Mims",
+        "yearsActive": "1993-1994",
+        "url": "https://www.pro-football-reference.com/players/M/MimsDa00.htm"
+      },
+      {
+        "name": "Denzel Mims",
+        "yearsActive": "2020-2022",
+        "url": "https://www.pro-football-reference.com/players/M/MimsDe00.htm"
+      },
+      {
+        "name": "Marvin Mims",
+        "yearsActive": "2023-2025",
+        "url": "https://www.pro-football-reference.com/players/M/MimsMa00.htm"
+      },
+      {
+        "name": "Jonathan Mingo",
+        "yearsActive": "2023-2025",
+        "url": "https://www.pro-football-reference.com/players/M/MingJo00.htm"
+      },
+      {
+        "name": "Snoop Minnis",
+        "yearsActive": "2001-2002",
+        "url": "https://www.pro-football-reference.com/players/M/MinnMa00.htm"
+      },
+      {
+        "name": "Frank Miotke",
+        "yearsActive": "1991-1991",
+        "url": "https://www.pro-football-reference.com/players/M/MiotFr20.htm"
+      },
+      {
+        "name": "John Mistler",
+        "yearsActive": "1981-1984",
+        "url": "https://www.pro-football-reference.com/players/M/MistJo00.htm"
+      },
+      {
+        "name": "Adonai Mitchell",
+        "yearsActive": "2024-2025",
+        "url": "https://www.pro-football-reference.com/players/M/MitcAd00.htm"
+      },
+      {
+        "name": "Carlton Mitchell",
+        "yearsActive": "2010-2011",
+        "url": "https://www.pro-football-reference.com/players/M/MitcCa00.htm"
+      },
+      {
+        "name": "Derrell Mitchell",
+        "yearsActive": "1994-1994",
+        "url": "https://www.pro-football-reference.com/players/M/MitcDe00.htm"
+      },
+      {
+        "name": "Freddie Mitchell",
+        "yearsActive": "2001-2004",
+        "url": "https://www.pro-football-reference.com/players/M/MitcFr00.htm"
+      },
+      {
+        "name": "Malcolm Mitchell",
+        "yearsActive": "2016-2016",
+        "url": "https://www.pro-football-reference.com/players/M/MitcMa01.htm"
+      },
+      {
+        "name": "Marko Mitchell",
+        "yearsActive": "2009-2009",
+        "url": "https://www.pro-football-reference.com/players/M/MitcMa00.htm"
+      },
+      {
+        "name": "Myron Mitchell",
+        "yearsActive": "2021-2021",
+        "url": "https://www.pro-football-reference.com/players/M/MitcMy00.htm"
+      },
+      {
+        "name": "Steven Mitchell",
+        "yearsActive": "2018-2020",
+        "url": "https://www.pro-football-reference.com/players/M/MitcSt02.htm"
+      },
+      {
+        "name": "Tywan Mitchell",
+        "yearsActive": "2000-2001",
+        "url": "https://www.pro-football-reference.com/players/M/MitcTy00.htm"
+      },
+      {
+        "name": "Anthony Mix",
+        "yearsActive": "2007-2007",
+        "url": "https://www.pro-football-reference.com/players/M/MixxAn00.htm"
+      },
+      {
+        "name": "Stacey Mobley",
+        "yearsActive": "1987-1989",
+        "url": "https://www.pro-football-reference.com/players/M/MoblSt00.htm"
+      },
+      {
+        "name": "Tim Moffett",
+        "yearsActive": "1985-1987",
+        "url": "https://www.pro-football-reference.com/players/M/MoffTi00.htm"
+      },
+      {
+        "name": "Ifeanyi Momah",
+        "yearsActive": "2016-2017",
+        "url": "https://www.pro-football-reference.com/players/M/MomaIf00.htm"
+      },
+      {
+        "name": "Donte Moncrief",
+        "yearsActive": "2014-2020",
+        "url": "https://www.pro-football-reference.com/players/M/MoncDo00.htm"
+      },
+      {
+        "name": "Art Monk",
+        "yearsActive": "1980-1995",
+        "url": "https://www.pro-football-reference.com/players/M/MonkAr00.htm"
+      },
+      {
+        "name": "Dave Montagne",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/M/MontDa20.htm"
+      },
+      {
+        "name": "Cleo Montgomery",
+        "yearsActive": "1980-1985",
+        "url": "https://www.pro-football-reference.com/players/M/MontCl20.htm"
+      },
+      {
+        "name": "D.J. Montgomery",
+        "yearsActive": "2021-2023",
+        "url": "https://www.pro-football-reference.com/players/M/MontDJ01.htm"
+      },
+      {
+        "name": "Scottie Montgomery",
+        "yearsActive": "2000-2002",
+        "url": "https://www.pro-football-reference.com/players/M/MontSc00.htm"
+      },
+      {
+        "name": "Darnell Mooney",
+        "yearsActive": "2020-2025",
+        "url": "https://www.pro-football-reference.com/players/M/MoonDa00.htm"
+      },
+      {
+        "name": "Chris Moore",
+        "yearsActive": "2016-2025",
+        "url": "https://www.pro-football-reference.com/players/M/MoorCh00.htm"
+      },
+      {
+        "name": "Clarence Moore",
+        "yearsActive": "2004-2006",
+        "url": "https://www.pro-football-reference.com/players/M/MoorCl00.htm"
+      },
+      {
+        "name": "D.J. Moore",
+        "yearsActive": "2018-2025",
+        "url": "https://www.pro-football-reference.com/players/M/MoorD.00.htm"
+      },
+      {
+        "name": "David Moore",
+        "yearsActive": "2017-2025",
+        "url": "https://www.pro-football-reference.com/players/M/MoorDa03.htm"
+      },
+      {
+        "name": "Denarius Moore",
+        "yearsActive": "2011-2015",
+        "url": "https://www.pro-football-reference.com/players/M/MoorDe02.htm"
+      },
+      {
+        "name": "Elijah Moore",
+        "yearsActive": "2021-2025",
+        "url": "https://www.pro-football-reference.com/players/M/MoorEl00.htm"
+      },
+      {
+        "name": "Evan Moore",
+        "yearsActive": "2009-2012",
+        "url": "https://www.pro-football-reference.com/players/M/MoorEv00.htm"
+      },
+      {
+        "name": "Herman Moore",
+        "yearsActive": "1991-2002",
+        "url": "https://www.pro-football-reference.com/players/M/MoorHe00.htm"
+      },
+      {
+        "name": "J'Mon Moore",
+        "yearsActive": "2018-2018",
+        "url": "https://www.pro-football-reference.com/players/M/MoorJM00.htm"
+      },
+      {
+        "name": "Jason Moore",
+        "yearsActive": "2019-2022",
+        "url": "https://www.pro-football-reference.com/players/M/MoorJa02.htm"
+      },
+      {
+        "name": "Jeff Moore",
+        "yearsActive": "1980-1981",
+        "url": "https://www.pro-football-reference.com/players/M/MoorJe20.htm"
+      },
+      {
+        "name": "Kenny Moore",
+        "yearsActive": "2009-2010",
+        "url": "https://www.pro-football-reference.com/players/M/MoorKe00.htm"
+      },
+      {
+        "name": "Lance Moore",
+        "yearsActive": "2006-2015",
+        "url": "https://www.pro-football-reference.com/players/M/MoorLa00.htm"
+      },
+      {
+        "name": "Malcolm Moore",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/M/MoorMa21.htm"
+      },
+      {
+        "name": "Marlon Moore",
+        "yearsActive": "2010-2015",
+        "url": "https://www.pro-football-reference.com/players/M/MoorMa02.htm"
+      },
+      {
+        "name": "Rob Moore",
+        "yearsActive": "1990-1999",
+        "url": "https://www.pro-football-reference.com/players/M/MoorRo00.htm"
+      },
+      {
+        "name": "Rondale Moore",
+        "yearsActive": "2021-2023",
+        "url": "https://www.pro-football-reference.com/players/M/MoorRo02.htm"
+      },
+      {
+        "name": "Skyy Moore",
+        "yearsActive": "2022-2025",
+        "url": "https://www.pro-football-reference.com/players/M/MoorSk01.htm"
+      },
+      {
+        "name": "Will Moore",
+        "yearsActive": "1995-1998",
+        "url": "https://www.pro-football-reference.com/players/M/MoorWi00.htm"
+      },
+      {
+        "name": "Aaron Moorehead",
+        "yearsActive": "2003-2007",
+        "url": "https://www.pro-football-reference.com/players/M/MoorAa00.htm"
+      },
+      {
+        "name": "Johnnie Morant",
+        "yearsActive": "2004-2006",
+        "url": "https://www.pro-football-reference.com/players/M/MoraJo00.htm"
+      },
+      {
+        "name": "Jalen Moreno-Cropper",
+        "yearsActive": "2024-2025",
+        "url": "https://www.pro-football-reference.com/players/M/MoreJa01.htm"
+      },
+      {
+        "name": "Sean Morey",
+        "yearsActive": "1999-2009",
+        "url": "https://www.pro-football-reference.com/players/M/MoreSe00.htm"
+      },
+      {
+        "name": "Anthony Morgan",
+        "yearsActive": "1991-1996",
+        "url": "https://www.pro-football-reference.com/players/M/MorgAn00.htm"
+      },
+      {
+        "name": "Donovan Morgan",
+        "yearsActive": "2005-2005",
+        "url": "https://www.pro-football-reference.com/players/M/MorgDo00.htm"
+      },
+      {
+        "name": "Joe Morgan",
+        "yearsActive": "2012-2015",
+        "url": "https://www.pro-football-reference.com/players/M/MorgJo01.htm"
+      },
+      {
+        "name": "Josh Morgan",
+        "yearsActive": "2008-2014",
+        "url": "https://www.pro-football-reference.com/players/M/MorgJo00.htm"
+      },
+      {
+        "name": "Quincy Morgan",
+        "yearsActive": "2001-2006",
+        "url": "https://www.pro-football-reference.com/players/M/MorgQu00.htm"
+      },
+      {
+        "name": "Stanley Morgan",
+        "yearsActive": "1977-1990",
+        "url": "https://www.pro-football-reference.com/players/M/MorgSt00.htm"
+      },
+      {
+        "name": "Stanley Morgan Jr.",
+        "yearsActive": "2019-2023",
+        "url": "https://www.pro-football-reference.com/players/M/MorgSt02.htm"
+      },
+      {
+        "name": "Lee Morris",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/M/MorrLe20.htm"
+      },
+      {
+        "name": "Ron Morris",
+        "yearsActive": "1987-1992",
+        "url": "https://www.pro-football-reference.com/players/M/MorrRo00.htm"
+      },
+      {
+        "name": "Sylvester Morris",
+        "yearsActive": "2000-2000",
+        "url": "https://www.pro-football-reference.com/players/M/MorrSy00.htm"
+      },
+      {
+        "name": "Johnnie Morton",
+        "yearsActive": "1994-2005",
+        "url": "https://www.pro-football-reference.com/players/M/MortJo00.htm"
+      },
+      {
+        "name": "J.J. Moses",
+        "yearsActive": "2002-2005",
+        "url": "https://www.pro-football-reference.com/players/M/MoseJ.00.htm"
+      },
+      {
+        "name": "Kendrick Mosley",
+        "yearsActive": "2006-2006",
+        "url": "https://www.pro-football-reference.com/players/M/MoslKe00.htm"
+      },
+      {
+        "name": "Mike Mosley",
+        "yearsActive": "1982-1984",
+        "url": "https://www.pro-football-reference.com/players/M/MoslMi00.htm"
+      },
+      {
+        "name": "Randy Moss",
+        "yearsActive": "1998-2012",
+        "url": "https://www.pro-football-reference.com/players/M/MossRa00.htm"
+      },
+      {
+        "name": "Santana Moss",
+        "yearsActive": "2001-2014",
+        "url": "https://www.pro-football-reference.com/players/M/MossSa00.htm"
+      },
+      {
+        "name": "Sinorice Moss",
+        "yearsActive": "2006-2009",
+        "url": "https://www.pro-football-reference.com/players/M/MossSi00.htm"
+      },
+      {
+        "name": "Bobby Moten",
+        "yearsActive": "1968-1968",
+        "url": "https://www.pro-football-reference.com/players/M/MoteBo20.htm"
+      },
+      {
+        "name": "Eric Moulds",
+        "yearsActive": "1996-2007",
+        "url": "https://www.pro-football-reference.com/players/M/MoulEr00.htm"
+      },
+      {
+        "name": "Derek Moye",
+        "yearsActive": "2013-2013",
+        "url": "https://www.pro-football-reference.com/players/M/MoyeDe00.htm"
+      },
+      {
+        "name": "Larry Mucker",
+        "yearsActive": "1977-1980",
+        "url": "https://www.pro-football-reference.com/players/M/MuckLa00.htm"
+      },
+      {
+        "name": "Calvin Muhammad",
+        "yearsActive": "1982-1987",
+        "url": "https://www.pro-football-reference.com/players/M/MuhaCa00.htm"
+      },
+      {
+        "name": "Muhsin Muhammad",
+        "yearsActive": "1996-2009",
+        "url": "https://www.pro-football-reference.com/players/M/MuhaMu00.htm"
+      },
+      {
+        "name": "Gary Mullen",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/M/MullGa20.htm"
+      },
+      {
+        "name": "Eric Mullins",
+        "yearsActive": "1984-1984",
+        "url": "https://www.pro-football-reference.com/players/M/MullEr20.htm"
+      },
+      {
+        "name": "Konata Mumpfield",
+        "yearsActive": "2025-2025",
+        "url": "https://www.pro-football-reference.com/players/M/MumpKo00.htm"
+      },
+      {
+        "name": "Keith Mumphery",
+        "yearsActive": "2015-2016",
+        "url": "https://www.pro-football-reference.com/players/M/MumpKe00.htm"
+      },
+      {
+        "name": "Lee Murchison",
+        "yearsActive": "1961-1961",
+        "url": "https://www.pro-football-reference.com/players/M/MurcLe20.htm"
+      },
+      {
+        "name": "Bill Murphy",
+        "yearsActive": "1968-1968",
+        "url": "https://www.pro-football-reference.com/players/M/MurpBi00.htm"
+      },
+      {
+        "name": "Frank Murphy",
+        "yearsActive": "2000-2004",
+        "url": "https://www.pro-football-reference.com/players/M/MurpFr00.htm"
+      },
+      {
+        "name": "James Murphy",
+        "yearsActive": "1981-1981",
+        "url": "https://www.pro-football-reference.com/players/M/MurpJa20.htm"
+      },
+      {
+        "name": "Louis Murphy",
+        "yearsActive": "2009-2017",
+        "url": "https://www.pro-football-reference.com/players/M/MurpLo00.htm"
+      },
+      {
+        "name": "Terrence Murphy",
+        "yearsActive": "2005-2005",
+        "url": "https://www.pro-football-reference.com/players/M/MurpTe00.htm"
+      },
+      {
+        "name": "Tyler Murphy",
+        "yearsActive": "2015-2015",
+        "url": "https://www.pro-football-reference.com/players/M/MurpTy00.htm"
+      },
+      {
+        "name": "Yo Murphy",
+        "yearsActive": "1999-2002",
+        "url": "https://www.pro-football-reference.com/players/M/MurpYo00.htm"
+      },
+      {
+        "name": "Walter Murray",
+        "yearsActive": "1986-1987",
+        "url": "https://www.pro-football-reference.com/players/M/MurrWa00.htm"
+      },
+      {
+        "name": "Chip Myers",
+        "yearsActive": "1967-1976",
+        "url": "https://www.pro-football-reference.com/players/M/MyerCh00.htm"
+      }
+    ]
+  },
+  "RB": {
+    "pos": "RB",
+    "players": [
+      {
+        "name": "Kevin Mack",
+        "yearsActive": "1985-1993",
+        "url": "https://www.pro-football-reference.com/players/M/MackKe00.htm"
+      },
+      {
+        "name": "Marlon Mack",
+        "yearsActive": "2017-2022",
+        "url": "https://www.pro-football-reference.com/players/M/MackMa00.htm"
+      },
+      {
+        "name": "Stacey Mack",
+        "yearsActive": "1999-2003",
+        "url": "https://www.pro-football-reference.com/players/M/MackSt00.htm"
+      },
+      {
+        "name": "Tre Madden",
+        "yearsActive": "2017-2018",
+        "url": "https://www.pro-football-reference.com/players/M/MaddTr01.htm"
+      },
+      {
+        "name": "Nick Maddox",
+        "yearsActive": "2003-2003",
+        "url": "https://www.pro-football-reference.com/players/M/MaddNi20.htm"
+      },
+      {
+        "name": "Mossis Madu",
+        "yearsActive": "2011-2011",
+        "url": "https://www.pro-football-reference.com/players/M/MaduMo00.htm"
+      },
+      {
+        "name": "Phil Mafah",
+        "yearsActive": "2025-2025",
+        "url": "https://www.pro-football-reference.com/players/M/MafaPh00.htm"
+      },
+      {
+        "name": "Terrence Magee",
+        "yearsActive": "2015-2017",
+        "url": "https://www.pro-football-reference.com/players/M/MageTe00.htm"
+      },
+      {
+        "name": "Reno Mahe",
+        "yearsActive": "2003-2007",
+        "url": "https://www.pro-football-reference.com/players/M/MaheRe00.htm"
+      },
+      {
+        "name": "Marcus Mailei",
+        "yearsActive": "2009-2009",
+        "url": "https://www.pro-football-reference.com/players/M/MailMa00.htm"
+      },
+      {
+        "name": "Jack Maitland",
+        "yearsActive": "1970-1972",
+        "url": "https://www.pro-football-reference.com/players/M/MaitJa00.htm"
+      },
+      {
+        "name": "Art Malone",
+        "yearsActive": "1970-1976",
+        "url": "https://www.pro-football-reference.com/players/M/MaloAr00.htm"
+      },
+      {
+        "name": "Benny Malone",
+        "yearsActive": "1974-1979",
+        "url": "https://www.pro-football-reference.com/players/M/MaloBe00.htm"
+      },
+      {
+        "name": "Jim Mankins",
+        "yearsActive": "1967-1967",
+        "url": "https://www.pro-football-reference.com/players/M/MankJi00.htm"
+      },
+      {
+        "name": "Tim Manoa",
+        "yearsActive": "1987-1991",
+        "url": "https://www.pro-football-reference.com/players/M/ManoTi00.htm"
+      },
+      {
+        "name": "Owen Marecic",
+        "yearsActive": "2011-2012",
+        "url": "https://www.pro-football-reference.com/players/M/MareOw00.htm"
+      },
+      {
+        "name": "Ed Marinaro",
+        "yearsActive": "1972-1977",
+        "url": "https://www.pro-football-reference.com/players/M/MariEd00.htm"
+      },
+      {
+        "name": "Woody Marks",
+        "yearsActive": "2025-2025",
+        "url": "https://www.pro-football-reference.com/players/M/MarkWo00.htm"
+      },
+      {
+        "name": "Laurence Maroney",
+        "yearsActive": "2006-2010",
+        "url": "https://www.pro-football-reference.com/players/M/MaroLa00.htm"
+      },
+      {
+        "name": "Byron Marshall",
+        "yearsActive": "2016-2018",
+        "url": "https://www.pro-football-reference.com/players/M/MarsBy01.htm"
+      },
+      {
+        "name": "Warren Marshall",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/M/MarsWa20.htm"
+      },
+      {
+        "name": "Curtis Martin",
+        "yearsActive": "1995-2005",
+        "url": "https://www.pro-football-reference.com/players/M/MartCu00.htm"
+      },
+      {
+        "name": "Doug Martin",
+        "yearsActive": "2012-2018",
+        "url": "https://www.pro-football-reference.com/players/M/MartDo00.htm"
+      },
+      {
+        "name": "Jordan Mason",
+        "yearsActive": "2022-2025",
+        "url": "https://www.pro-football-reference.com/players/M/MasoJo00.htm"
+      },
+      {
+        "name": "Larry Mason",
+        "yearsActive": "1987-1988",
+        "url": "https://www.pro-football-reference.com/players/M/MasoLa00.htm"
+      },
+      {
+        "name": "Marcus Mason",
+        "yearsActive": "2009-2009",
+        "url": "https://www.pro-football-reference.com/players/M/MasoMa00.htm"
+      },
+      {
+        "name": "Tommy Mason",
+        "yearsActive": "1961-1971",
+        "url": "https://www.pro-football-reference.com/players/M/MasoTo00.htm"
+      },
+      {
+        "name": "Tre Mason",
+        "yearsActive": "2014-2015",
+        "url": "https://www.pro-football-reference.com/players/M/MasoTr00.htm"
+      },
+      {
+        "name": "Chris Massey",
+        "yearsActive": "2002-2011",
+        "url": "https://www.pro-football-reference.com/players/M/MassCh00.htm"
+      },
+      {
+        "name": "Le'Shai Maston",
+        "yearsActive": "1993-1998",
+        "url": "https://www.pro-football-reference.com/players/M/MastLe00.htm"
+      },
+      {
+        "name": "Ryan Mathews",
+        "yearsActive": "2010-2016",
+        "url": "https://www.pro-football-reference.com/players/M/MathRy00.htm"
+      },
+      {
+        "name": "Bo Matthews",
+        "yearsActive": "1974-1981",
+        "url": "https://www.pro-football-reference.com/players/M/MattBo00.htm"
+      },
+      {
+        "name": "Henry Matthews",
+        "yearsActive": "1972-1973",
+        "url": "https://www.pro-football-reference.com/players/M/MattHe00.htm"
+      },
+      {
+        "name": "Alexander Mattison",
+        "yearsActive": "2019-2024",
+        "url": "https://www.pro-football-reference.com/players/M/MattAl01.htm"
+      },
+      {
+        "name": "Reagan Maui'a",
+        "yearsActive": "2007-2012",
+        "url": "https://www.pro-football-reference.com/players/M/MauiRe00.htm"
+      },
+      {
+        "name": "Alvin Maxson",
+        "yearsActive": "1974-1978",
+        "url": "https://www.pro-football-reference.com/players/M/MaxsAl00.htm"
+      },
+      {
+        "name": "Bruce Maxwell",
+        "yearsActive": "1970-1970",
+        "url": "https://www.pro-football-reference.com/players/M/MaxwBr00.htm"
+      },
+      {
+        "name": "Sherriden May",
+        "yearsActive": "1995-1996",
+        "url": "https://www.pro-football-reference.com/players/M/MayxSh20.htm"
+      },
+      {
+        "name": "James Mayberry",
+        "yearsActive": "1979-1981",
+        "url": "https://www.pro-football-reference.com/players/M/MaybJa00.htm"
+      },
+      {
+        "name": "Rueben Mayes",
+        "yearsActive": "1986-1993",
+        "url": "https://www.pro-football-reference.com/players/M/MayeRu00.htm"
+      },
+      {
+        "name": "Devante Mays",
+        "yearsActive": "2017-2017",
+        "url": "https://www.pro-football-reference.com/players/M/MaysDe00.htm"
+      },
+      {
+        "name": "Jerry Mays",
+        "yearsActive": "1990-1990",
+        "url": "https://www.pro-football-reference.com/players/M/MaysJe20.htm"
+      },
+      {
+        "name": "Derrick McAdoo",
+        "yearsActive": "1987-1988",
+        "url": "https://www.pro-football-reference.com/players/M/McAdDe00.htm"
+      },
+      {
+        "name": "Fred McAfee",
+        "yearsActive": "1991-2006",
+        "url": "https://www.pro-football-reference.com/players/M/McAfFr00.htm"
+      },
+      {
+        "name": "James McAlister",
+        "yearsActive": "1975-1978",
+        "url": "https://www.pro-football-reference.com/players/M/McAlJa00.htm"
+      },
+      {
+        "name": "Deuce McAllister",
+        "yearsActive": "2001-2008",
+        "url": "https://www.pro-football-reference.com/players/M/McAlDe00.htm"
+      },
+      {
+        "name": "Tyreik McAllister",
+        "yearsActive": "2024-2024",
+        "url": "https://www.pro-football-reference.com/players/M/McAlTy00.htm"
+      },
+      {
+        "name": "Ron McBride",
+        "yearsActive": "1973-1973",
+        "url": "https://www.pro-football-reference.com/players/M/McBrRo20.htm"
+      },
+      {
+        "name": "Christian McCaffrey",
+        "yearsActive": "2017-2025",
+        "url": "https://www.pro-football-reference.com/players/M/McCaCh01.htm"
+      },
+      {
+        "name": "Onterio McCalebb",
+        "yearsActive": "2014-2014",
+        "url": "https://www.pro-football-reference.com/players/M/McCaOn00.htm"
+      },
+      {
+        "name": "Bob McCall",
+        "yearsActive": "1973-1973",
+        "url": "https://www.pro-football-reference.com/players/M/McCaBo00.htm"
+      },
+      {
+        "name": "Don McCall",
+        "yearsActive": "1967-1970",
+        "url": "https://www.pro-football-reference.com/players/M/McCaDo01.htm"
+      },
+      {
+        "name": "Joe McCall",
+        "yearsActive": "1984-1984",
+        "url": "https://www.pro-football-reference.com/players/M/McCaJo20.htm"
+      },
+      {
+        "name": "Napoleon McCallum",
+        "yearsActive": "1986-1994",
+        "url": "https://www.pro-football-reference.com/players/M/McCaNa00.htm"
+      },
+      {
+        "name": "Brendan McCarthy",
+        "yearsActive": "1968-1969",
+        "url": "https://www.pro-football-reference.com/players/M/McCaBr00.htm"
+      },
+      {
+        "name": "Don McCauley",
+        "yearsActive": "1971-1981",
+        "url": "https://www.pro-football-reference.com/players/M/McCaDo00.htm"
+      },
+      {
+        "name": "Cliff McClain",
+        "yearsActive": "1970-1973",
+        "url": "https://www.pro-football-reference.com/players/M/McClCl00.htm"
+      },
+      {
+        "name": "Le'Ron McClain",
+        "yearsActive": "2007-2013",
+        "url": "https://www.pro-football-reference.com/players/M/McClLe00.htm"
+      },
+      {
+        "name": "Brent McClanahan",
+        "yearsActive": "1973-1979",
+        "url": "https://www.pro-football-reference.com/players/M/McClBr00.htm"
+      },
+      {
+        "name": "Jase McClellan",
+        "yearsActive": "2024-2024",
+        "url": "https://www.pro-football-reference.com/players/M/McClJa05.htm"
+      },
+      {
+        "name": "Willie McClendon",
+        "yearsActive": "1979-1982",
+        "url": "https://www.pro-football-reference.com/players/M/McClWi00.htm"
+      },
+      {
+        "name": "David McCluskey",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/M/McClDa22.htm"
+      },
+      {
+        "name": "Eric McCoo",
+        "yearsActive": "2004-2004",
+        "url": "https://www.pro-football-reference.com/players/M/McCoEr00.htm"
+      },
+      {
+        "name": "Sincere McCormick",
+        "yearsActive": "2024-2024",
+        "url": "https://www.pro-football-reference.com/players/M/McCoSi00.htm"
+      },
+      {
+        "name": "LeSean McCoy",
+        "yearsActive": "2009-2020",
+        "url": "https://www.pro-football-reference.com/players/M/McCoLe01.htm"
+      },
+      {
+        "name": "Sultan McCullough",
+        "yearsActive": "2003-2003",
+        "url": "https://www.pro-football-reference.com/players/M/McCuSu00.htm"
+      },
+      {
+        "name": "Lawrence McCutcheon",
+        "yearsActive": "1972-1981",
+        "url": "https://www.pro-football-reference.com/players/M/McCuLa00.htm"
+      },
+      {
+        "name": "Gary McDermott",
+        "yearsActive": "1968-1969",
+        "url": "https://www.pro-football-reference.com/players/M/McDeGa00.htm"
+      },
+      {
+        "name": "Ray McDonald",
+        "yearsActive": "1967-1968",
+        "url": "https://www.pro-football-reference.com/players/M/McDoRa00.htm"
+      },
+      {
+        "name": "Kevin McDougal",
+        "yearsActive": "2000-2001",
+        "url": "https://www.pro-football-reference.com/players/M/McDoKe01.htm"
+      },
+      {
+        "name": "Anthony McDowell",
+        "yearsActive": "1992-1994",
+        "url": "https://www.pro-football-reference.com/players/M/McDoAn00.htm"
+      },
+      {
+        "name": "Leeland McElroy",
+        "yearsActive": "1996-1997",
+        "url": "https://www.pro-football-reference.com/players/M/McElLe00.htm"
+      },
+      {
+        "name": "Darren McFadden",
+        "yearsActive": "2008-2017",
+        "url": "https://www.pro-football-reference.com/players/M/McFaDa00.htm"
+      },
+      {
+        "name": "Anthony McFarland Jr.",
+        "yearsActive": "2020-2023",
+        "url": "https://www.pro-football-reference.com/players/M/McFaAn00.htm"
+      },
+      {
+        "name": "Willis McGahee",
+        "yearsActive": "2004-2013",
+        "url": "https://www.pro-football-reference.com/players/M/McGaWi00.htm"
+      },
+      {
+        "name": "Buford McGee",
+        "yearsActive": "1984-1992",
+        "url": "https://www.pro-football-reference.com/players/M/McGeBu00.htm"
+      },
+      {
+        "name": "Molly McGee",
+        "yearsActive": "1974-1974",
+        "url": "https://www.pro-football-reference.com/players/M/McGeMo00.htm"
+      },
+      {
+        "name": "Dusty McGrorty",
+        "yearsActive": "2004-2004",
+        "url": "https://www.pro-football-reference.com/players/M/McGrDu20.htm"
+      },
+      {
+        "name": "Elijah McGuire",
+        "yearsActive": "2017-2018",
+        "url": "https://www.pro-football-reference.com/players/M/McGuEl00.htm"
+      },
+      {
+        "name": "Joe McIntosh",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/M/McInJo20.htm"
+      },
+      {
+        "name": "Kenny McIntosh",
+        "yearsActive": "2023-2024",
+        "url": "https://www.pro-football-reference.com/players/M/McInKe00.htm"
+      },
+      {
+        "name": "Secdrick McIntyre",
+        "yearsActive": "1977-1977",
+        "url": "https://www.pro-football-reference.com/players/M/McInSe00.htm"
+      },
+      {
+        "name": "Hugh McKinnis",
+        "yearsActive": "1973-1976",
+        "url": "https://www.pro-football-reference.com/players/M/McKiHu00.htm"
+      },
+      {
+        "name": "Jerick McKinnon",
+        "yearsActive": "2014-2023",
+        "url": "https://www.pro-football-reference.com/players/M/McKiJe00.htm"
+      },
+      {
+        "name": "Joe McKnight",
+        "yearsActive": "2010-2014",
+        "url": "https://www.pro-football-reference.com/players/M/McKnJo00.htm"
+      },
+      {
+        "name": "Ted McKnight",
+        "yearsActive": "1977-1982",
+        "url": "https://www.pro-football-reference.com/players/M/McKnTe00.htm"
+      },
+      {
+        "name": "Jaleel McLaughlin",
+        "yearsActive": "2023-2025",
+        "url": "https://www.pro-football-reference.com/players/M/McLaJa00.htm"
+      },
+      {
+        "name": "Chris McLemore",
+        "yearsActive": "1987-1988",
+        "url": "https://www.pro-football-reference.com/players/M/McLeCh20.htm"
+      },
+      {
+        "name": "Randy McMillan",
+        "yearsActive": "1981-1986",
+        "url": "https://www.pro-football-reference.com/players/M/McMiRa00.htm"
+      },
+      {
+        "name": "Todd McNair",
+        "yearsActive": "1989-1996",
+        "url": "https://www.pro-football-reference.com/players/M/McNaTo00.htm"
+      },
+      {
+        "name": "Freeman McNeil",
+        "yearsActive": "1981-1992",
+        "url": "https://www.pro-football-reference.com/players/M/McNeFr00.htm"
+      },
+      {
+        "name": "Pat McNeil",
+        "yearsActive": "1976-1977",
+        "url": "https://www.pro-football-reference.com/players/M/McNePa00.htm"
+      },
+      {
+        "name": "Rod McNeill",
+        "yearsActive": "1974-1976",
+        "url": "https://www.pro-football-reference.com/players/M/McNeRo00.htm"
+      },
+      {
+        "name": "Jeremy McNichols",
+        "yearsActive": "2017-2025",
+        "url": "https://www.pro-football-reference.com/players/M/McNiJe00.htm"
+      },
+      {
+        "name": "Jerris McPhail",
+        "yearsActive": "1996-1998",
+        "url": "https://www.pro-football-reference.com/players/M/McPhJe00.htm"
+      },
+      {
+        "name": "Leon McQuay",
+        "yearsActive": "1974-1976",
+        "url": "https://www.pro-football-reference.com/players/M/McQuLe00.htm"
+      },
+      {
+        "name": "Chuck McSwain",
+        "yearsActive": "1983-1987",
+        "url": "https://www.pro-football-reference.com/players/M/McSwCh20.htm"
+      },
+      {
+        "name": "Mike Meade",
+        "yearsActive": "1982-1985",
+        "url": "https://www.pro-football-reference.com/players/M/MeadMi00.htm"
+      },
+      {
+        "name": "Rondell Mealey",
+        "yearsActive": "2001-2002",
+        "url": "https://www.pro-football-reference.com/players/M/MealRo00.htm"
+      },
+      {
+        "name": "Natrone Means",
+        "yearsActive": "1993-2000",
+        "url": "https://www.pro-football-reference.com/players/M/MeanNa00.htm"
+      },
+      {
+        "name": "Richard Medlin",
+        "yearsActive": "2011-2011",
+        "url": "https://www.pro-football-reference.com/players/M/MedlRi00.htm"
+      },
+      {
+        "name": "Dave Meggett",
+        "yearsActive": "1989-1998",
+        "url": "https://www.pro-football-reference.com/players/M/MeggDa00.htm"
+      },
+      {
+        "name": "Rashard Mendenhall",
+        "yearsActive": "2008-2013",
+        "url": "https://www.pro-football-reference.com/players/M/MendRa00.htm"
+      },
+      {
+        "name": "Chuck Mercein",
+        "yearsActive": "1965-1970",
+        "url": "https://www.pro-football-reference.com/players/M/MercCh00.htm"
+      },
+      {
+        "name": "Christine Michael",
+        "yearsActive": "2013-2018",
+        "url": "https://www.pro-football-reference.com/players/M/MichCh00.htm"
+      },
+      {
+        "name": "Sony Michel",
+        "yearsActive": "2018-2022",
+        "url": "https://www.pro-football-reference.com/players/M/MichSo00.htm"
+      },
+      {
+        "name": "Arnold Mickens",
+        "yearsActive": "1996-1996",
+        "url": "https://www.pro-football-reference.com/players/M/MickAr20.htm"
+      },
+      {
+        "name": "Joe Mickles",
+        "yearsActive": "1989-1990",
+        "url": "https://www.pro-football-reference.com/players/M/MickJo21.htm"
+      },
+      {
+        "name": "Frank Middleton",
+        "yearsActive": "1984-1987",
+        "url": "https://www.pro-football-reference.com/players/M/MiddFr00.htm"
+      },
+      {
+        "name": "Terdell Middleton",
+        "yearsActive": "1977-1983",
+        "url": "https://www.pro-football-reference.com/players/M/MiddTe00.htm"
+      },
+      {
+        "name": "Ostell Miles",
+        "yearsActive": "1992-1993",
+        "url": "https://www.pro-football-reference.com/players/M/MileOs00.htm"
+      },
+      {
+        "name": "Cleo Miller",
+        "yearsActive": "1974-1982",
+        "url": "https://www.pro-football-reference.com/players/M/MillCl00.htm"
+      },
+      {
+        "name": "Dante Miller",
+        "yearsActive": "2024-2024",
+        "url": "https://www.pro-football-reference.com/players/M/MillDa04.htm"
+      },
+      {
+        "name": "Kendre Miller",
+        "yearsActive": "2023-2025",
+        "url": "https://www.pro-football-reference.com/players/M/MillKe01.htm"
+      },
+      {
+        "name": "Lamar Miller",
+        "yearsActive": "2012-2020",
+        "url": "https://www.pro-football-reference.com/players/M/MillLa01.htm"
+      },
+      {
+        "name": "Lonyae Miller",
+        "yearsActive": "2010-2010",
+        "url": "https://www.pro-football-reference.com/players/M/MillLo00.htm"
+      },
+      {
+        "name": "Robert Miller",
+        "yearsActive": "1975-1980",
+        "url": "https://www.pro-football-reference.com/players/M/MillRo00.htm"
+      },
+      {
+        "name": "Terry Miller",
+        "yearsActive": "1978-1981",
+        "url": "https://www.pro-football-reference.com/players/M/MillTe00.htm"
+      },
+      {
+        "name": "Brian Milne",
+        "yearsActive": "1996-2000",
+        "url": "https://www.pro-football-reference.com/players/M/MilnBr00.htm"
+      },
+      {
+        "name": "Kendall Milton",
+        "yearsActive": "2024-2025",
+        "url": "https://www.pro-football-reference.com/players/M/MiltKe01.htm"
+      },
+      {
+        "name": "Jordan Mims",
+        "yearsActive": "2023-2025",
+        "url": "https://www.pro-football-reference.com/players/M/MimsJo00.htm"
+      },
+      {
+        "name": "Randy Minniear",
+        "yearsActive": "1967-1970",
+        "url": "https://www.pro-football-reference.com/players/M/MinnRa00.htm"
+      },
+      {
+        "name": "Lincoln Minor",
+        "yearsActive": "1973-1973",
+        "url": "https://www.pro-football-reference.com/players/M/MinoLi00.htm"
+      },
+      {
+        "name": "Travis Minor",
+        "yearsActive": "2001-2008",
+        "url": "https://www.pro-football-reference.com/players/M/MinoTr00.htm"
+      },
+      {
+        "name": "Cedric Minter",
+        "yearsActive": "1984-1985",
+        "url": "https://www.pro-football-reference.com/players/M/MintCe00.htm"
+      },
+      {
+        "name": "Brandon Miree",
+        "yearsActive": "2006-2006",
+        "url": "https://www.pro-football-reference.com/players/M/MireBr00.htm"
+      },
+      {
+        "name": "Alvin Mitchell",
+        "yearsActive": "1989-1989",
+        "url": "https://www.pro-football-reference.com/players/M/MitcAl22.htm"
+      },
+      {
+        "name": "Basil Mitchell",
+        "yearsActive": "1999-2000",
+        "url": "https://www.pro-football-reference.com/players/M/MitcBa00.htm"
+      },
+      {
+        "name": "Brian Mitchell",
+        "yearsActive": "1990-2003",
+        "url": "https://www.pro-football-reference.com/players/M/MitcBr00.htm"
+      },
+      {
+        "name": "Elijah Mitchell",
+        "yearsActive": "2021-2025",
+        "url": "https://www.pro-football-reference.com/players/M/MitcEl00.htm"
+      },
+      {
+        "name": "Keaton Mitchell",
+        "yearsActive": "2023-2025",
+        "url": "https://www.pro-football-reference.com/players/M/MitcKe01.htm"
+      },
+      {
+        "name": "Lydell Mitchell",
+        "yearsActive": "1972-1980",
+        "url": "https://www.pro-football-reference.com/players/M/MitcLy00.htm"
+      },
+      {
+        "name": "Stan Mitchell",
+        "yearsActive": "1966-1970",
+        "url": "https://www.pro-football-reference.com/players/M/MitcSt01.htm"
+      },
+      {
+        "name": "Stump Mitchell",
+        "yearsActive": "1981-1989",
+        "url": "https://www.pro-football-reference.com/players/M/MitcSt00.htm"
+      },
+      {
+        "name": "Joe Mixon",
+        "yearsActive": "2017-2024",
+        "url": "https://www.pro-football-reference.com/players/M/MixoJo00.htm"
+      },
+      {
+        "name": "Taquan Mizzell",
+        "yearsActive": "2017-2018",
+        "url": "https://www.pro-football-reference.com/players/M/MizzTa00.htm"
+      },
+      {
+        "name": "Ryan Moats",
+        "yearsActive": "2005-2009",
+        "url": "https://www.pro-football-reference.com/players/M/MoatRy00.htm"
+      },
+      {
+        "name": "Kyle Monangai",
+        "yearsActive": "2025-2025",
+        "url": "https://www.pro-football-reference.com/players/M/MonaKy00.htm"
+      },
+      {
+        "name": "Carl Monroe",
+        "yearsActive": "1983-1987",
+        "url": "https://www.pro-football-reference.com/players/M/MonrCa00.htm"
+      },
+      {
+        "name": "David Montgomery",
+        "yearsActive": "2019-2025",
+        "url": "https://www.pro-football-reference.com/players/M/MontDa01.htm"
+      },
+      {
+        "name": "Joe Montgomery",
+        "yearsActive": "1999-2002",
+        "url": "https://www.pro-football-reference.com/players/M/MontJo00.htm"
+      },
+      {
+        "name": "Ross Montgomery",
+        "yearsActive": "1969-1970",
+        "url": "https://www.pro-football-reference.com/players/M/MontRo00.htm"
+      },
+      {
+        "name": "Tyrone Montgomery",
+        "yearsActive": "1993-1994",
+        "url": "https://www.pro-football-reference.com/players/M/MontTy00.htm"
+      },
+      {
+        "name": "Wilbert Montgomery",
+        "yearsActive": "1977-1985",
+        "url": "https://www.pro-football-reference.com/players/M/MontWi00.htm"
+      },
+      {
+        "name": "Collin Mooney",
+        "yearsActive": "2012-2013",
+        "url": "https://www.pro-football-reference.com/players/M/MoonCo00.htm"
+      },
+      {
+        "name": "Alex Moore",
+        "yearsActive": "1968-1968",
+        "url": "https://www.pro-football-reference.com/players/M/MoorAl01.htm"
+      },
+      {
+        "name": "Alvin Moore",
+        "yearsActive": "1983-1987",
+        "url": "https://www.pro-football-reference.com/players/M/MoorAl00.htm"
+      },
+      {
+        "name": "Booker Moore",
+        "yearsActive": "1982-1985",
+        "url": "https://www.pro-football-reference.com/players/M/MoorBo00.htm"
+      },
+      {
+        "name": "Derrick Moore",
+        "yearsActive": "1993-1995",
+        "url": "https://www.pro-football-reference.com/players/M/MoorDe00.htm"
+      },
+      {
+        "name": "Devin Moore",
+        "yearsActive": "2010-2010",
+        "url": "https://www.pro-football-reference.com/players/M/MoorDe01.htm"
+      },
+      {
+        "name": "Gene Moore",
+        "yearsActive": "1969-1969",
+        "url": "https://www.pro-football-reference.com/players/M/MoorGe00.htm"
+      },
+      {
+        "name": "Jeff Moore",
+        "yearsActive": "1979-1984",
+        "url": "https://www.pro-football-reference.com/players/M/MoorJe01.htm"
+      },
+      {
+        "name": "Jerald Moore",
+        "yearsActive": "1996-2000",
+        "url": "https://www.pro-football-reference.com/players/M/MoorJe00.htm"
+      },
+      {
+        "name": "Joe Moore",
+        "yearsActive": "1971-1973",
+        "url": "https://www.pro-football-reference.com/players/M/MoorJo00.htm"
+      },
+      {
+        "name": "Leonard Moore",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/M/MoorLe20.htm"
+      },
+      {
+        "name": "Manfred Moore",
+        "yearsActive": "1974-1977",
+        "url": "https://www.pro-football-reference.com/players/M/MoorMa00.htm"
+      },
+      {
+        "name": "Mewelde Moore",
+        "yearsActive": "2004-2012",
+        "url": "https://www.pro-football-reference.com/players/M/MoorMe00.htm"
+      },
+      {
+        "name": "Ricky Moore",
+        "yearsActive": "1986-1988",
+        "url": "https://www.pro-football-reference.com/players/M/MoorRi00.htm"
+      },
+      {
+        "name": "Ronald Moore",
+        "yearsActive": "1993-1998",
+        "url": "https://www.pro-football-reference.com/players/M/MoorRo01.htm"
+      },
+      {
+        "name": "Frank Moreau",
+        "yearsActive": "2000-2001",
+        "url": "https://www.pro-football-reference.com/players/M/MoreFr00.htm"
+      },
+      {
+        "name": "Vernand Morency",
+        "yearsActive": "2005-2007",
+        "url": "https://www.pro-football-reference.com/players/M/MoreVe00.htm"
+      },
+      {
+        "name": "Knowshon Moreno",
+        "yearsActive": "2009-2014",
+        "url": "https://www.pro-football-reference.com/players/M/MoreKn00.htm"
+      },
+      {
+        "name": "Arnold Morgado",
+        "yearsActive": "1977-1980",
+        "url": "https://www.pro-football-reference.com/players/M/MorgAr00.htm"
+      },
+      {
+        "name": "Dennis Morgan",
+        "yearsActive": "1974-1975",
+        "url": "https://www.pro-football-reference.com/players/M/MorgDe00.htm"
+      },
+      {
+        "name": "Mike Morgan",
+        "yearsActive": "1978-1978",
+        "url": "https://www.pro-football-reference.com/players/M/MorgMi21.htm"
+      },
+      {
+        "name": "Larry Moriarty",
+        "yearsActive": "1983-1988",
+        "url": "https://www.pro-football-reference.com/players/M/MoriLa00.htm"
+      },
+      {
+        "name": "Pat Moriarty",
+        "yearsActive": "1979-1979",
+        "url": "https://www.pro-football-reference.com/players/M/MoriPa20.htm"
+      },
+      {
+        "name": "Alfred Morris",
+        "yearsActive": "2012-2020",
+        "url": "https://www.pro-football-reference.com/players/M/MorrAl00.htm"
+      },
+      {
+        "name": "Bam Morris",
+        "yearsActive": "1994-1999",
+        "url": "https://www.pro-football-reference.com/players/M/MorrBa00.htm"
+      },
+      {
+        "name": "Donnie Joe Morris",
+        "yearsActive": "1974-1974",
+        "url": "https://www.pro-football-reference.com/players/M/MorrDo20.htm"
+      },
+      {
+        "name": "Jamie Morris",
+        "yearsActive": "1988-1990",
+        "url": "https://www.pro-football-reference.com/players/M/MorrJa00.htm"
+      },
+      {
+        "name": "Joe Morris",
+        "yearsActive": "1982-1991",
+        "url": "https://www.pro-football-reference.com/players/M/MorrJo00.htm"
+      },
+      {
+        "name": "Larry Morris",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/M/MorrLa21.htm"
+      },
+      {
+        "name": "Maurice Morris",
+        "yearsActive": "2002-2011",
+        "url": "https://www.pro-football-reference.com/players/M/MorrMa00.htm"
+      },
+      {
+        "name": "Mercury Morris",
+        "yearsActive": "1969-1976",
+        "url": "https://www.pro-football-reference.com/players/M/MorrMe00.htm"
+      },
+      {
+        "name": "Randall Morris",
+        "yearsActive": "1984-1988",
+        "url": "https://www.pro-football-reference.com/players/M/MorrRa00.htm"
+      },
+      {
+        "name": "Sammy Morris",
+        "yearsActive": "2000-2011",
+        "url": "https://www.pro-football-reference.com/players/M/MorrSa00.htm"
+      },
+      {
+        "name": "Wayne Morris",
+        "yearsActive": "1976-1984",
+        "url": "https://www.pro-football-reference.com/players/M/MorrWa00.htm"
+      },
+      {
+        "name": "Reece Morrison",
+        "yearsActive": "1968-1973",
+        "url": "https://www.pro-football-reference.com/players/M/MorrRe00.htm"
+      },
+      {
+        "name": "Bobby Morse",
+        "yearsActive": "1987-1991",
+        "url": "https://www.pro-football-reference.com/players/M/MorsBo00.htm"
+      },
+      {
+        "name": "Steve Morse",
+        "yearsActive": "1985-1985",
+        "url": "https://www.pro-football-reference.com/players/M/MorsSt20.htm"
+      },
+      {
+        "name": "Chad Morton",
+        "yearsActive": "2000-2006",
+        "url": "https://www.pro-football-reference.com/players/M/MortCh00.htm"
+      },
+      {
+        "name": "Michael Morton",
+        "yearsActive": "1982-1987",
+        "url": "https://www.pro-football-reference.com/players/M/MortMi00.htm"
+      },
+      {
+        "name": "Rick Moser",
+        "yearsActive": "1978-1982",
+        "url": "https://www.pro-football-reference.com/players/M/MoseRi00.htm"
+      },
+      {
+        "name": "Anthony Mosley",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/M/MoslAn20.htm"
+      },
+      {
+        "name": "Wayne Mosley",
+        "yearsActive": "1974-1974",
+        "url": "https://www.pro-football-reference.com/players/M/MoslWa00.htm"
+      },
+      {
+        "name": "Brent Moss",
+        "yearsActive": "1995-1995",
+        "url": "https://www.pro-football-reference.com/players/M/MossBr20.htm"
+      },
+      {
+        "name": "Eddie Moss",
+        "yearsActive": "1973-1977",
+        "url": "https://www.pro-football-reference.com/players/M/MossEd00.htm"
+      },
+      {
+        "name": "Zack Moss",
+        "yearsActive": "2020-2024",
+        "url": "https://www.pro-football-reference.com/players/M/MossZa00.htm"
+      },
+      {
+        "name": "Raheem Mostert",
+        "yearsActive": "2015-2025",
+        "url": "https://www.pro-football-reference.com/players/M/MostRa00.htm"
+      },
+      {
+        "name": "Jamie Mueller",
+        "yearsActive": "1987-1990",
+        "url": "https://www.pro-football-reference.com/players/M/MuelJa00.htm"
+      },
+      {
+        "name": "Vance Mueller",
+        "yearsActive": "1986-1990",
+        "url": "https://www.pro-football-reference.com/players/M/MuelVa00.htm"
+      },
+      {
+        "name": "Herb Mul-Key",
+        "yearsActive": "1972-1974",
+        "url": "https://www.pro-football-reference.com/players/M/Mul-He00.htm"
+      },
+      {
+        "name": "Kalel Mullings",
+        "yearsActive": "2025-2025",
+        "url": "https://www.pro-football-reference.com/players/M/MullKa00.htm"
+      },
+      {
+        "name": "Tony Mumford",
+        "yearsActive": "1985-1985",
+        "url": "https://www.pro-football-reference.com/players/M/MumfTo20.htm"
+      },
+      {
+        "name": "Chuck Muncie",
+        "yearsActive": "1976-1984",
+        "url": "https://www.pro-football-reference.com/players/M/MuncCh00.htm"
+      },
+      {
+        "name": "James Mungro",
+        "yearsActive": "2002-2005",
+        "url": "https://www.pro-football-reference.com/players/M/MungJa00.htm"
+      },
+      {
+        "name": "Marcus Murphy",
+        "yearsActive": "2015-2018",
+        "url": "https://www.pro-football-reference.com/players/M/MurpMa03.htm"
+      },
+      {
+        "name": "Richard Murphy",
+        "yearsActive": "2012-2012",
+        "url": "https://www.pro-football-reference.com/players/M/MurpRi00.htm"
+      },
+      {
+        "name": "Calvin Murray",
+        "yearsActive": "1981-1982",
+        "url": "https://www.pro-football-reference.com/players/M/MurrCa20.htm"
+      },
+      {
+        "name": "DeMarco Murray",
+        "yearsActive": "2011-2017",
+        "url": "https://www.pro-football-reference.com/players/M/MurrDe00.htm"
+      },
+      {
+        "name": "Latavius Murray",
+        "yearsActive": "2014-2023",
+        "url": "https://www.pro-football-reference.com/players/M/MurrLa00.htm"
+      },
+      {
+        "name": "Adrian Murrell",
+        "yearsActive": "1993-2003",
+        "url": "https://www.pro-football-reference.com/players/M/MurrAd00.htm"
+      },
+      {
+        "name": "Johnny Musso",
+        "yearsActive": "1975-1977",
+        "url": "https://www.pro-football-reference.com/players/M/MussJo00.htm"
+      },
+      {
+        "name": "Brad Muster",
+        "yearsActive": "1988-1994",
+        "url": "https://www.pro-football-reference.com/players/M/MustBr00.htm"
+      },
+      {
+        "name": "Jesse Myles",
+        "yearsActive": "1983-1984",
+        "url": "https://www.pro-football-reference.com/players/M/MyleJe20.htm"
+      }
+    ]
+  }
+}

@@ -1,0 +1,817 @@
+{
+  "RB": {
+    "pos": "RB",
+    "players": [
+      {
+        "name": "Nate Eachus",
+        "yearsActive": "2012-2012",
+        "url": "https://www.pro-football-reference.com/players/E/EachNa00.htm"
+      },
+      {
+        "name": "Jim Earley",
+        "yearsActive": "1978-1978",
+        "url": "https://www.pro-football-reference.com/players/E/EarlJi20.htm"
+      },
+      {
+        "name": "Walt Easley",
+        "yearsActive": "1981-1982",
+        "url": "https://www.pro-football-reference.com/players/E/EaslWa00.htm"
+      },
+      {
+        "name": "Doug Easlick",
+        "yearsActive": "2004-2004",
+        "url": "https://www.pro-football-reference.com/players/E/EaslDo20.htm"
+      },
+      {
+        "name": "Trestan Ebner",
+        "yearsActive": "2022-2022",
+        "url": "https://www.pro-football-reference.com/players/E/EbneTr00.htm"
+      },
+      {
+        "name": "Adimchinobe Echemandu",
+        "yearsActive": "2004-2007",
+        "url": "https://www.pro-football-reference.com/players/E/EcheAd00.htm"
+      },
+      {
+        "name": "Kyle Eckel",
+        "yearsActive": "2007-2009",
+        "url": "https://www.pro-football-reference.com/players/E/EckeKy00.htm"
+      },
+      {
+        "name": "Jerry Eckwood",
+        "yearsActive": "1979-1981",
+        "url": "https://www.pro-football-reference.com/players/E/EckwJe00.htm"
+      },
+      {
+        "name": "Nick Eddy",
+        "yearsActive": "1968-1972",
+        "url": "https://www.pro-football-reference.com/players/E/EddyNi00.htm"
+      },
+      {
+        "name": "Bobby Joe Edmonds",
+        "yearsActive": "1986-1995",
+        "url": "https://www.pro-football-reference.com/players/E/EdmoBo00.htm"
+      },
+      {
+        "name": "Chase Edmonds",
+        "yearsActive": "2018-2025",
+        "url": "https://www.pro-football-reference.com/players/E/EdmoCh00.htm"
+      },
+      {
+        "name": "Trey Edmunds",
+        "yearsActive": "2017-2021",
+        "url": "https://www.pro-football-reference.com/players/E/EdmuTr00.htm"
+      },
+      {
+        "name": "Cid Edwards",
+        "yearsActive": "1968-1975",
+        "url": "https://www.pro-football-reference.com/players/E/EdwaCi00.htm"
+      },
+      {
+        "name": "Gus Edwards",
+        "yearsActive": "2018-2024",
+        "url": "https://www.pro-football-reference.com/players/E/EdwaGu00.htm"
+      },
+      {
+        "name": "Jimmy Edwards",
+        "yearsActive": "1979-1979",
+        "url": "https://www.pro-football-reference.com/players/E/EdwaJi20.htm"
+      },
+      {
+        "name": "Robert Edwards",
+        "yearsActive": "1998-2002",
+        "url": "https://www.pro-football-reference.com/players/E/EdwaRo00.htm"
+      },
+      {
+        "name": "Stan Edwards",
+        "yearsActive": "1982-1987",
+        "url": "https://www.pro-football-reference.com/players/E/EdwaSt00.htm"
+      },
+      {
+        "name": "Clyde Edwards-Helaire",
+        "yearsActive": "2020-2025",
+        "url": "https://www.pro-football-reference.com/players/E/EdwaCl00.htm"
+      },
+      {
+        "name": "Patrick Egu",
+        "yearsActive": "1989-1989",
+        "url": "https://www.pro-football-reference.com/players/E/EguxPa00.htm"
+      },
+      {
+        "name": "Austin Ekeler",
+        "yearsActive": "2017-2025",
+        "url": "https://www.pro-football-reference.com/players/E/EkelAu00.htm"
+      },
+      {
+        "name": "Monroe Eley",
+        "yearsActive": "1975-1977",
+        "url": "https://www.pro-football-reference.com/players/E/EleyMo00.htm"
+      },
+      {
+        "name": "Keith Elias",
+        "yearsActive": "1994-1999",
+        "url": "https://www.pro-football-reference.com/players/E/EliaKe00.htm"
+      },
+      {
+        "name": "Rich Ellender",
+        "yearsActive": "1979-1979",
+        "url": "https://www.pro-football-reference.com/players/E/ElleRi20.htm"
+      },
+      {
+        "name": "Gary Ellerson",
+        "yearsActive": "1985-1987",
+        "url": "https://www.pro-football-reference.com/players/E/ElleGa00.htm"
+      },
+      {
+        "name": "Andre Ellington",
+        "yearsActive": "2013-2017",
+        "url": "https://www.pro-football-reference.com/players/E/ElliAn00.htm"
+      },
+      {
+        "name": "Ezekiel Elliott",
+        "yearsActive": "2016-2024",
+        "url": "https://www.pro-football-reference.com/players/E/ElliEz00.htm"
+      },
+      {
+        "name": "Lenvil Elliott",
+        "yearsActive": "1973-1981",
+        "url": "https://www.pro-football-reference.com/players/E/ElliLe00.htm"
+      },
+      {
+        "name": "Craig Ellis",
+        "yearsActive": "1986-1987",
+        "url": "https://www.pro-football-reference.com/players/E/ElliCr20.htm"
+      },
+      {
+        "name": "Gerry Ellis",
+        "yearsActive": "1980-1986",
+        "url": "https://www.pro-football-reference.com/players/E/ElliGe00.htm"
+      },
+      {
+        "name": "Glenn Ellison",
+        "yearsActive": "1971-1971",
+        "url": "https://www.pro-football-reference.com/players/E/ElliGl20.htm"
+      },
+      {
+        "name": "Jerry Ellison",
+        "yearsActive": "1995-1999",
+        "url": "https://www.pro-football-reference.com/players/E/ElliJe00.htm"
+      },
+      {
+        "name": "Willie Ellison",
+        "yearsActive": "1967-1974",
+        "url": "https://www.pro-football-reference.com/players/E/ElliWi00.htm"
+      },
+      {
+        "name": "Larry Emery",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/E/EmerLa20.htm"
+      },
+      {
+        "name": "Steve Engel",
+        "yearsActive": "1970-1970",
+        "url": "https://www.pro-football-reference.com/players/E/EngeSt20.htm"
+      },
+      {
+        "name": "Curtis Enis",
+        "yearsActive": "1998-2000",
+        "url": "https://www.pro-football-reference.com/players/E/EnisCu00.htm"
+      },
+      {
+        "name": "Rich Erenberg",
+        "yearsActive": "1984-1986",
+        "url": "https://www.pro-football-reference.com/players/E/ErenRi00.htm"
+      },
+      {
+        "name": "Tyler Ervin",
+        "yearsActive": "2016-2020",
+        "url": "https://www.pro-football-reference.com/players/E/ErviTy00.htm"
+      },
+      {
+        "name": "Ricky Ervins",
+        "yearsActive": "1991-1995",
+        "url": "https://www.pro-football-reference.com/players/E/ErviRi00.htm"
+      },
+      {
+        "name": "Terry Erwin",
+        "yearsActive": "1968-1968",
+        "url": "https://www.pro-football-reference.com/players/E/ErwiTe00.htm"
+      },
+      {
+        "name": "Mike Esposito",
+        "yearsActive": "1976-1978",
+        "url": "https://www.pro-football-reference.com/players/E/EspoMi00.htm"
+      },
+      {
+        "name": "Audric Estime",
+        "yearsActive": "2024-2025",
+        "url": "https://www.pro-football-reference.com/players/E/EstiAu00.htm"
+      },
+      {
+        "name": "Travis Etienne",
+        "yearsActive": "2022-2025",
+        "url": "https://www.pro-football-reference.com/players/E/EtieTr00.htm"
+      },
+      {
+        "name": "Trevor Etienne",
+        "yearsActive": "2025-2025",
+        "url": "https://www.pro-football-reference.com/players/E/EtieTr01.htm"
+      },
+      {
+        "name": "Charles Evans",
+        "yearsActive": "1993-2000",
+        "url": "https://www.pro-football-reference.com/players/E/EvanCh00.htm"
+      },
+      {
+        "name": "Charlie Evans",
+        "yearsActive": "1971-1974",
+        "url": "https://www.pro-football-reference.com/players/E/EvanCh01.htm"
+      },
+      {
+        "name": "Chris Evans",
+        "yearsActive": "2021-2023",
+        "url": "https://www.pro-football-reference.com/players/E/EvanCh02.htm"
+      },
+      {
+        "name": "Darren Evans",
+        "yearsActive": "2011-2012",
+        "url": "https://www.pro-football-reference.com/players/E/EvanDa00.htm"
+      },
+      {
+        "name": "Darrynton Evans",
+        "yearsActive": "2020-2024",
+        "url": "https://www.pro-football-reference.com/players/E/EvanDa02.htm"
+      },
+      {
+        "name": "James Evans",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/E/EvanJa22.htm"
+      },
+      {
+        "name": "Reggie Evans",
+        "yearsActive": "1983-1983",
+        "url": "https://www.pro-football-reference.com/players/E/EvanRe00.htm"
+      },
+      {
+        "name": "Zach Evans",
+        "yearsActive": "2023-2023",
+        "url": "https://www.pro-football-reference.com/players/E/EvanZa00.htm"
+      },
+      {
+        "name": "Major Everett",
+        "yearsActive": "1983-1987",
+        "url": "https://www.pro-football-reference.com/players/E/EverMa00.htm"
+      },
+      {
+        "name": "Vilnis Ezerins",
+        "yearsActive": "1968-1968",
+        "url": "https://www.pro-football-reference.com/players/E/EzerVi00.htm"
+      },
+      {
+        "name": "Blake Ezor",
+        "yearsActive": "1990-1990",
+        "url": "https://www.pro-football-reference.com/players/E/EzorBl20.htm"
+      }
+    ]
+  },
+  "WR": {
+    "pos": "WR",
+    "players": [
+      {
+        "name": "Ed Eagan",
+        "yearsActive": "2017-2017",
+        "url": "https://www.pro-football-reference.com/players/E/EagaEd00.htm"
+      },
+      {
+        "name": "Biren Ealy",
+        "yearsActive": "2007-2009",
+        "url": "https://www.pro-football-reference.com/players/E/EalyBi00.htm"
+      },
+      {
+        "name": "Quinn Early",
+        "yearsActive": "1988-1999",
+        "url": "https://www.pro-football-reference.com/players/E/EarlQu00.htm"
+      },
+      {
+        "name": "Marcus Easley",
+        "yearsActive": "2012-2015",
+        "url": "https://www.pro-football-reference.com/players/E/EaslMa00.htm"
+      },
+      {
+        "name": "John Eason",
+        "yearsActive": "1968-1968",
+        "url": "https://www.pro-football-reference.com/players/E/EasoJo20.htm"
+      },
+      {
+        "name": "Rick Eber",
+        "yearsActive": "1968-1970",
+        "url": "https://www.pro-football-reference.com/players/E/EberRi00.htm"
+      },
+      {
+        "name": "Jeremy Ebert",
+        "yearsActive": "2013-2013",
+        "url": "https://www.pro-football-reference.com/players/E/EberJe00.htm"
+      },
+      {
+        "name": "Floyd Eddings",
+        "yearsActive": "1982-1983",
+        "url": "https://www.pro-football-reference.com/players/E/EddiFl00.htm"
+      },
+      {
+        "name": "Julian Edelman",
+        "yearsActive": "2009-2020",
+        "url": "https://www.pro-football-reference.com/players/E/EdelJu00.htm"
+      },
+      {
+        "name": "Dominique Edison",
+        "yearsActive": "2009-2009",
+        "url": "https://www.pro-football-reference.com/players/E/EdisDo00.htm"
+      },
+      {
+        "name": "Al Edwards",
+        "yearsActive": "1990-1992",
+        "url": "https://www.pro-football-reference.com/players/E/EdwaAl00.htm"
+      },
+      {
+        "name": "Anthony Edwards",
+        "yearsActive": "1989-1997",
+        "url": "https://www.pro-football-reference.com/players/E/EdwaAn00.htm"
+      },
+      {
+        "name": "Ben Edwards",
+        "yearsActive": "2015-2015",
+        "url": "https://www.pro-football-reference.com/players/E/EdwaBe00.htm"
+      },
+      {
+        "name": "Braylon Edwards",
+        "yearsActive": "2005-2012",
+        "url": "https://www.pro-football-reference.com/players/E/EdwaBr00.htm"
+      },
+      {
+        "name": "Bryan Edwards",
+        "yearsActive": "2020-2022",
+        "url": "https://www.pro-football-reference.com/players/E/EdwaBr01.htm"
+      },
+      {
+        "name": "Emmett Edwards",
+        "yearsActive": "1975-1976",
+        "url": "https://www.pro-football-reference.com/players/E/EdwaEm00.htm"
+      },
+      {
+        "name": "Kelvin Edwards",
+        "yearsActive": "1986-1988",
+        "url": "https://www.pro-football-reference.com/players/E/EdwaKe00.htm"
+      },
+      {
+        "name": "Patrick Edwards",
+        "yearsActive": "2013-2013",
+        "url": "https://www.pro-football-reference.com/players/E/EdwaPa00.htm"
+      },
+      {
+        "name": "Terrence Edwards",
+        "yearsActive": "2003-2003",
+        "url": "https://www.pro-football-reference.com/players/E/EdwaTe00.htm"
+      },
+      {
+        "name": "Troy Edwards",
+        "yearsActive": "1999-2005",
+        "url": "https://www.pro-football-reference.com/players/E/EdwaTr00.htm"
+      },
+      {
+        "name": "Emeka Egbuka",
+        "yearsActive": "2025-2025",
+        "url": "https://www.pro-football-reference.com/players/E/EgbuEm01.htm"
+      },
+      {
+        "name": "Larry Elkins",
+        "yearsActive": "1966-1967",
+        "url": "https://www.pro-football-reference.com/players/E/ElkiLa00.htm"
+      },
+      {
+        "name": "Henry Ellard",
+        "yearsActive": "1983-1998",
+        "url": "https://www.pro-football-reference.com/players/E/EllaHe00.htm"
+      },
+      {
+        "name": "Bruce Ellington",
+        "yearsActive": "2014-2018",
+        "url": "https://www.pro-football-reference.com/players/E/ElliBr00.htm"
+      },
+      {
+        "name": "Jamin Elliott",
+        "yearsActive": "2002-2006",
+        "url": "https://www.pro-football-reference.com/players/E/ElliJa00.htm"
+      },
+      {
+        "name": "Kevin Elliott",
+        "yearsActive": "2012-2012",
+        "url": "https://www.pro-football-reference.com/players/E/ElliKe02.htm"
+      },
+      {
+        "name": "Devale Ellis",
+        "yearsActive": "2006-2006",
+        "url": "https://www.pro-football-reference.com/players/E/ElliDe00.htm"
+      },
+      {
+        "name": "'Omar Ellison",
+        "yearsActive": "1995-1996",
+        "url": "https://www.pro-football-reference.com/players/E/ElliOm20.htm"
+      },
+      {
+        "name": "Jack Elwell",
+        "yearsActive": "1962-1962",
+        "url": "https://www.pro-football-reference.com/players/E/ElweJa00.htm"
+      },
+      {
+        "name": "Bert Emanuel",
+        "yearsActive": "1994-2001",
+        "url": "https://www.pro-football-reference.com/players/E/EmanBe00.htm"
+      },
+      {
+        "name": "Bobby Engram",
+        "yearsActive": "1996-2009",
+        "url": "https://www.pro-football-reference.com/players/E/EngrBo00.htm"
+      },
+      {
+        "name": "Quincy Enunwa",
+        "yearsActive": "2014-2019",
+        "url": "https://www.pro-football-reference.com/players/E/EnunQu00.htm"
+      },
+      {
+        "name": "Phil Epps",
+        "yearsActive": "1982-1989",
+        "url": "https://www.pro-football-reference.com/players/E/EppsPh00.htm"
+      },
+      {
+        "name": "Alex Erickson",
+        "yearsActive": "2016-2024",
+        "url": "https://www.pro-football-reference.com/players/E/EricAl01.htm"
+      },
+      {
+        "name": "D'Wayne Eskridge",
+        "yearsActive": "2021-2025",
+        "url": "https://www.pro-football-reference.com/players/E/EskrDW00.htm"
+      },
+      {
+        "name": "Mike Espy",
+        "yearsActive": "2006-2006",
+        "url": "https://www.pro-football-reference.com/players/E/EspyMi20.htm"
+      },
+      {
+        "name": "Richard Estell",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/E/EsteRi20.htm"
+      },
+      {
+        "name": "Ray Ethridge",
+        "yearsActive": "1996-1997",
+        "url": "https://www.pro-football-reference.com/players/E/EthrRa20.htm"
+      },
+      {
+        "name": "Jim Evans",
+        "yearsActive": "1964-1965",
+        "url": "https://www.pro-football-reference.com/players/E/EvanJi00.htm"
+      },
+      {
+        "name": "Lee Evans",
+        "yearsActive": "2004-2011",
+        "url": "https://www.pro-football-reference.com/players/E/EvanLe00.htm"
+      },
+      {
+        "name": "Mike Evans",
+        "yearsActive": "2014-2025",
+        "url": "https://www.pro-football-reference.com/players/E/EvanMi00.htm"
+      },
+      {
+        "name": "Russell Evans",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/E/EvanRu20.htm"
+      },
+      {
+        "name": "Erik Ezukanma",
+        "yearsActive": "2022-2024",
+        "url": "https://www.pro-football-reference.com/players/E/EzukEr00.htm"
+      }
+    ]
+  },
+  "QB": {
+    "pos": "QB",
+    "players": [
+      {
+        "name": "Jacob Eason",
+        "yearsActive": "2021-2022",
+        "url": "https://www.pro-football-reference.com/players/E/EasoJa00.htm"
+      },
+      {
+        "name": "Tony Eason",
+        "yearsActive": "1983-1990",
+        "url": "https://www.pro-football-reference.com/players/E/EasoTo00.htm"
+      },
+      {
+        "name": "Armanti Edwards",
+        "yearsActive": "2010-2013",
+        "url": "https://www.pro-football-reference.com/players/E/EdwaAr00.htm"
+      },
+      {
+        "name": "Trent Edwards",
+        "yearsActive": "2007-2012",
+        "url": "https://www.pro-football-reference.com/players/E/EdwaTr01.htm"
+      },
+      {
+        "name": "Sam Ehlinger",
+        "yearsActive": "2021-2023",
+        "url": "https://www.pro-football-reference.com/players/E/EhliSa00.htm"
+      },
+      {
+        "name": "Charley Eikenberg",
+        "yearsActive": "1948-1948",
+        "url": "https://www.pro-football-reference.com/players/E/EikeCh20.htm"
+      },
+      {
+        "name": "Mike Elkins",
+        "yearsActive": "1989-1989",
+        "url": "https://www.pro-football-reference.com/players/E/ElkiMi00.htm"
+      },
+      {
+        "name": "John Elway",
+        "yearsActive": "1983-1998",
+        "url": "https://www.pro-football-reference.com/players/E/ElwaJo00.htm"
+      },
+      {
+        "name": "Hunter Enis",
+        "yearsActive": "1960-1962",
+        "url": "https://www.pro-football-reference.com/players/E/EnisHu00.htm"
+      },
+      {
+        "name": "Fred Enke",
+        "yearsActive": "1948-1954",
+        "url": "https://www.pro-football-reference.com/players/E/EnkeFr20.htm"
+      },
+      {
+        "name": "Craig Erickson",
+        "yearsActive": "1992-1997",
+        "url": "https://www.pro-football-reference.com/players/E/EricCr00.htm"
+      },
+      {
+        "name": "Mike Ernst",
+        "yearsActive": "1972-1973",
+        "url": "https://www.pro-football-reference.com/players/E/ErnsMi00.htm"
+      },
+      {
+        "name": "Boomer Esiason",
+        "yearsActive": "1984-1997",
+        "url": "https://www.pro-football-reference.com/players/E/EsiaBo00.htm"
+      },
+      {
+        "name": "Alex Espinoza",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/E/EspiAl21.htm"
+      },
+      {
+        "name": "Sam Etcheverry",
+        "yearsActive": "1961-1962",
+        "url": "https://www.pro-football-reference.com/players/E/EtchSa00.htm"
+      },
+      {
+        "name": "Vince Evans",
+        "yearsActive": "1977-1995",
+        "url": "https://www.pro-football-reference.com/players/E/EvanVi00.htm"
+      },
+      {
+        "name": "Jim Everett",
+        "yearsActive": "1986-1997",
+        "url": "https://www.pro-football-reference.com/players/E/EverJi00.htm"
+      },
+      {
+        "name": "Quinn Ewers",
+        "yearsActive": "2025-2025",
+        "url": "https://www.pro-football-reference.com/players/E/EwerQu00.htm"
+      }
+    ]
+  },
+  "FB": {
+    "pos": "FB",
+    "players": [
+      {
+        "name": "Omar Easy",
+        "yearsActive": "2002-2005",
+        "url": "https://www.pro-football-reference.com/players/E/EasyOm00.htm"
+      },
+      {
+        "name": "Gus Eckberg",
+        "yearsActive": "1925-1925",
+        "url": "https://www.pro-football-reference.com/players/E/EckbGu20.htm"
+      },
+      {
+        "name": "Ox Eckhardt",
+        "yearsActive": "1928-1928",
+        "url": "https://www.pro-football-reference.com/players/E/EckhOx20.htm"
+      },
+      {
+        "name": "Chris Edmonds",
+        "yearsActive": "2002-2003",
+        "url": "https://www.pro-football-reference.com/players/E/EdmoCh20.htm"
+      },
+      {
+        "name": "Marc Edwards",
+        "yearsActive": "1997-2005",
+        "url": "https://www.pro-football-reference.com/players/E/EdwaMa00.htm"
+      },
+      {
+        "name": "Marshall Edwards",
+        "yearsActive": "1943-1943",
+        "url": "https://www.pro-football-reference.com/players/E/EdwaMa21.htm"
+      },
+      {
+        "name": "Ray Eichenlaub",
+        "yearsActive": "1925-1925",
+        "url": "https://www.pro-football-reference.com/players/E/EichRa20.htm"
+      },
+      {
+        "name": "Rhett Ellison",
+        "yearsActive": "2012-2019",
+        "url": "https://www.pro-football-reference.com/players/E/ElliRh00.htm"
+      },
+      {
+        "name": "Rex Enright",
+        "yearsActive": "1926-1927",
+        "url": "https://www.pro-football-reference.com/players/E/EnriRe20.htm"
+      },
+      {
+        "name": "Bobby Epps",
+        "yearsActive": "1954-1957",
+        "url": "https://www.pro-football-reference.com/players/E/EppsBo20.htm"
+      },
+      {
+        "name": "Heath Evans",
+        "yearsActive": "2001-2010",
+        "url": "https://www.pro-football-reference.com/players/E/EvanHe00.htm"
+      },
+      {
+        "name": "Bradie Ewing",
+        "yearsActive": "2013-2013",
+        "url": "https://www.pro-football-reference.com/players/E/EwinBr00.htm"
+      }
+    ]
+  },
+  "TE": {
+    "pos": "TE",
+    "players": [
+      {
+        "name": "Eric Ebron",
+        "yearsActive": "2014-2021",
+        "url": "https://www.pro-football-reference.com/players/E/EbroEr00.htm"
+      },
+      {
+        "name": "Scott Eccles",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/E/EcclSc20.htm"
+      },
+      {
+        "name": "Donnie Echols",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/E/EchoDo20.htm"
+      },
+      {
+        "name": "Ferrell Edmunds",
+        "yearsActive": "1988-1994",
+        "url": "https://www.pro-football-reference.com/players/E/EdmuFe00.htm"
+      },
+      {
+        "name": "Eric Edwards",
+        "yearsActive": "2004-2005",
+        "url": "https://www.pro-football-reference.com/players/E/EdwaEr00.htm"
+      },
+      {
+        "name": "Lloyd Edwards",
+        "yearsActive": "1969-1969",
+        "url": "https://www.pro-football-reference.com/players/E/EdwaLl20.htm"
+      },
+      {
+        "name": "Ron Egloff",
+        "yearsActive": "1977-1984",
+        "url": "https://www.pro-football-reference.com/players/E/EgloRo00.htm"
+      },
+      {
+        "name": "Michael Egnew",
+        "yearsActive": "2012-2013",
+        "url": "https://www.pro-football-reference.com/players/E/EgneMi00.htm"
+      },
+      {
+        "name": "Tyler Eifert",
+        "yearsActive": "2013-2020",
+        "url": "https://www.pro-football-reference.com/players/E/EifeTy00.htm"
+      },
+      {
+        "name": "Chris Eitzmann",
+        "yearsActive": "2000-2000",
+        "url": "https://www.pro-football-reference.com/players/E/EitzCh20.htm"
+      },
+      {
+        "name": "Andy Ekern",
+        "yearsActive": "1984-1984",
+        "url": "https://www.pro-football-reference.com/players/E/EkerAn20.htm"
+      },
+      {
+        "name": "Clifton Eley",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/E/EleyCl20.htm"
+      },
+      {
+        "name": "Ben Ellefson",
+        "yearsActive": "2020-2022",
+        "url": "https://www.pro-football-reference.com/players/E/ElleBe00.htm"
+      },
+      {
+        "name": "Alex Ellis",
+        "yearsActive": "2016-2019",
+        "url": "https://www.pro-football-reference.com/players/E/ElliAl01.htm"
+      },
+      {
+        "name": "Jon Embree",
+        "yearsActive": "1987-1988",
+        "url": "https://www.pro-football-reference.com/players/E/EmbrJo21.htm"
+      },
+      {
+        "name": "Pete Emelianchik",
+        "yearsActive": "1967-1967",
+        "url": "https://www.pro-football-reference.com/players/E/EmelPe00.htm"
+      },
+      {
+        "name": "Evan Engram",
+        "yearsActive": "2017-2025",
+        "url": "https://www.pro-football-reference.com/players/E/EngrEv00.htm"
+      },
+      {
+        "name": "Dedrick Epps",
+        "yearsActive": "2010-2012",
+        "url": "https://www.pro-football-reference.com/players/E/EppsDe00.htm"
+      },
+      {
+        "name": "Donnie Ernsberger",
+        "yearsActive": "2018-2018",
+        "url": "https://www.pro-football-reference.com/players/E/ErnsDo00.htm"
+      },
+      {
+        "name": "Zach Ertz",
+        "yearsActive": "2013-2025",
+        "url": "https://www.pro-football-reference.com/players/E/ErtzZa00.htm"
+      },
+      {
+        "name": "Gavin Escobar",
+        "yearsActive": "2013-2017",
+        "url": "https://www.pro-football-reference.com/players/E/EscoGa00.htm"
+      },
+      {
+        "name": "Greg Estandia",
+        "yearsActive": "2007-2009",
+        "url": "https://www.pro-football-reference.com/players/E/EstaGr01.htm"
+      },
+      {
+        "name": "Patrick Estes",
+        "yearsActive": "2005-2007",
+        "url": "https://www.pro-football-reference.com/players/E/EstePa00.htm"
+      },
+      {
+        "name": "Carlos Etheredge",
+        "yearsActive": "1994-1994",
+        "url": "https://www.pro-football-reference.com/players/E/EtheCa20.htm"
+      },
+      {
+        "name": "Joe Ethridge",
+        "yearsActive": "1949-1949",
+        "url": "https://www.pro-football-reference.com/players/E/EthrJo20.htm"
+      },
+      {
+        "name": "Tim Euhus",
+        "yearsActive": "2004-2007",
+        "url": "https://www.pro-football-reference.com/players/E/EuhuTi00.htm"
+      },
+      {
+        "name": "Jerry Evans",
+        "yearsActive": "1993-1995",
+        "url": "https://www.pro-football-reference.com/players/E/EvanJe00.htm"
+      },
+      {
+        "name": "John Evans",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/E/EvanJo20.htm"
+      },
+      {
+        "name": "Mitchell Evans",
+        "yearsActive": "2025-2025",
+        "url": "https://www.pro-football-reference.com/players/E/EvanMi01.htm"
+      },
+      {
+        "name": "Gerald Everett",
+        "yearsActive": "2017-2024",
+        "url": "https://www.pro-football-reference.com/players/E/EverGe00.htm"
+      },
+      {
+        "name": "Kevin Everett",
+        "yearsActive": "2006-2007",
+        "url": "https://www.pro-football-reference.com/players/E/EverKe00.htm"
+      }
+    ]
+  }
+}

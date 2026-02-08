@@ -1,0 +1,3692 @@
+{
+  "TE": {
+    "pos": "TE",
+    "players": [
+      {
+        "name": "Bill Baber",
+        "yearsActive": "2001-2004",
+        "url": "https://www.pro-football-reference.com/players/B/BabeBi00.htm"
+      },
+      {
+        "name": "Kennard Backman",
+        "yearsActive": "2015-2015",
+        "url": "https://www.pro-football-reference.com/players/B/BackKe00.htm"
+      },
+      {
+        "name": "Eric Bailey",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/B/BailEr20.htm"
+      },
+      {
+        "name": "Billy Bajema",
+        "yearsActive": "2005-2013",
+        "url": "https://www.pro-football-reference.com/players/B/BajeBi00.htm"
+      },
+      {
+        "name": "Chris Baker",
+        "yearsActive": "2002-2010",
+        "url": "https://www.pro-football-reference.com/players/B/BakeCh00.htm"
+      },
+      {
+        "name": "Josh Baker",
+        "yearsActive": "2011-2011",
+        "url": "https://www.pro-football-reference.com/players/B/BakeJo01.htm"
+      },
+      {
+        "name": "Jake Ballard",
+        "yearsActive": "2010-2013",
+        "url": "https://www.pro-football-reference.com/players/B/BallJa21.htm"
+      },
+      {
+        "name": "Mike Banks",
+        "yearsActive": "2002-2003",
+        "url": "https://www.pro-football-reference.com/players/B/BankMi20.htm"
+      },
+      {
+        "name": "Mike Barber",
+        "yearsActive": "1976-1985",
+        "url": "https://www.pro-football-reference.com/players/B/BarbMi01.htm"
+      },
+      {
+        "name": "Brandon Barden",
+        "yearsActive": "2012-2012",
+        "url": "https://www.pro-football-reference.com/players/B/BardBr00.htm"
+      },
+      {
+        "name": "Ken Barefoot",
+        "yearsActive": "1968-1968",
+        "url": "https://www.pro-football-reference.com/players/B/BareKe20.htm"
+      },
+      {
+        "name": "AJ Barner",
+        "yearsActive": "2024-2025",
+        "url": "https://www.pro-football-reference.com/players/B/BarnAJ00.htm"
+      },
+      {
+        "name": "Buster Barnett",
+        "yearsActive": "1981-1984",
+        "url": "https://www.pro-football-reference.com/players/B/BarnBu00.htm"
+      },
+      {
+        "name": "Dean Barnett",
+        "yearsActive": "1983-1983",
+        "url": "https://www.pro-football-reference.com/players/B/BarnDe21.htm"
+      },
+      {
+        "name": "Gary Barnidge",
+        "yearsActive": "2008-2016",
+        "url": "https://www.pro-football-reference.com/players/B/BarnGa01.htm"
+      },
+      {
+        "name": "Rich Bartlewski",
+        "yearsActive": "1990-1991",
+        "url": "https://www.pro-football-reference.com/players/B/BartRi20.htm"
+      },
+      {
+        "name": "Brenden Bates",
+        "yearsActive": "2024-2025",
+        "url": "https://www.pro-football-reference.com/players/B/BateBr00.htm"
+      },
+      {
+        "name": "John Bates",
+        "yearsActive": "2021-2025",
+        "url": "https://www.pro-football-reference.com/players/B/BateJo00.htm"
+      },
+      {
+        "name": "Marco Battaglia",
+        "yearsActive": "1996-2003",
+        "url": "https://www.pro-football-reference.com/players/B/BattMa00.htm"
+      },
+      {
+        "name": "Ron Battle",
+        "yearsActive": "1981-1982",
+        "url": "https://www.pro-football-reference.com/players/B/BattRo20.htm"
+      },
+      {
+        "name": "Greg Baty",
+        "yearsActive": "1986-1994",
+        "url": "https://www.pro-football-reference.com/players/B/BatyGr00.htm"
+      },
+      {
+        "name": "Marcus Baugh",
+        "yearsActive": "2020-2020",
+        "url": "https://www.pro-football-reference.com/players/B/BaugMa02.htm"
+      },
+      {
+        "name": "Mark Bavaro",
+        "yearsActive": "1985-1994",
+        "url": "https://www.pro-football-reference.com/players/B/BavaMa00.htm"
+      },
+      {
+        "name": "Fred Baxter",
+        "yearsActive": "1993-2003",
+        "url": "https://www.pro-football-reference.com/players/B/BaxtFr00.htm"
+      },
+      {
+        "name": "Alex Bayer",
+        "yearsActive": "2014-2014",
+        "url": "https://www.pro-football-reference.com/players/B/BayeAl00.htm"
+      },
+      {
+        "name": "Evan Baylis",
+        "yearsActive": "2017-2020",
+        "url": "https://www.pro-football-reference.com/players/B/BaylEv00.htm"
+      },
+      {
+        "name": "Pat Beach",
+        "yearsActive": "1982-1993",
+        "url": "https://www.pro-football-reference.com/players/B/BeacPa00.htm"
+      },
+      {
+        "name": "John Beasley",
+        "yearsActive": "1967-1974",
+        "url": "https://www.pro-football-reference.com/players/B/BeasJo00.htm"
+      },
+      {
+        "name": "Anthony Becht",
+        "yearsActive": "2000-2011",
+        "url": "https://www.pro-football-reference.com/players/B/BechAn00.htm"
+      },
+      {
+        "name": "Andrew Beck",
+        "yearsActive": "2019-2025",
+        "url": "https://www.pro-football-reference.com/players/B/BeckAn01.htm"
+      },
+      {
+        "name": "Nate Becker",
+        "yearsActive": "2020-2020",
+        "url": "https://www.pro-football-reference.com/players/B/BeckNa00.htm"
+      },
+      {
+        "name": "Brad Beckman",
+        "yearsActive": "1988-1989",
+        "url": "https://www.pro-football-reference.com/players/B/BeckBr00.htm"
+      },
+      {
+        "name": "Ed Beckman",
+        "yearsActive": "1977-1984",
+        "url": "https://www.pro-football-reference.com/players/B/BeckEd00.htm"
+      },
+      {
+        "name": "Travis Beckum",
+        "yearsActive": "2009-2012",
+        "url": "https://www.pro-football-reference.com/players/B/BeckTr00.htm"
+      },
+      {
+        "name": "Hal Bedsole",
+        "yearsActive": "1964-1966",
+        "url": "https://www.pro-football-reference.com/players/B/BedsHa00.htm"
+      },
+      {
+        "name": "Veno Belk",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/B/BelkVe20.htm"
+      },
+      {
+        "name": "Blake Bell",
+        "yearsActive": "2015-2023",
+        "url": "https://www.pro-football-reference.com/players/B/BellBl00.htm"
+      },
+      {
+        "name": "Carlos Bell",
+        "yearsActive": "1971-1971",
+        "url": "https://www.pro-football-reference.com/players/B/BellCa20.htm"
+      },
+      {
+        "name": "Coleman Bell",
+        "yearsActive": "1995-1995",
+        "url": "https://www.pro-football-reference.com/players/B/BellCo20.htm"
+      },
+      {
+        "name": "Jaheim Bell",
+        "yearsActive": "2024-2024",
+        "url": "https://www.pro-football-reference.com/players/B/BellJa00.htm"
+      },
+      {
+        "name": "Jerry Bell",
+        "yearsActive": "1982-1986",
+        "url": "https://www.pro-football-reference.com/players/B/BellJe00.htm"
+      },
+      {
+        "name": "Shonn Bell",
+        "yearsActive": "1999-1999",
+        "url": "https://www.pro-football-reference.com/players/B/BellSh20.htm"
+      },
+      {
+        "name": "Daniel Bellinger",
+        "yearsActive": "2022-2025",
+        "url": "https://www.pro-football-reference.com/players/B/BellDa00.htm"
+      },
+      {
+        "name": "Martellus Bennett",
+        "yearsActive": "2008-2017",
+        "url": "https://www.pro-football-reference.com/players/B/BennMa00.htm"
+      },
+      {
+        "name": "Cliff Benson",
+        "yearsActive": "1984-1988",
+        "url": "https://www.pro-football-reference.com/players/B/BensCl00.htm"
+      },
+      {
+        "name": "Adam Bergen",
+        "yearsActive": "2005-2006",
+        "url": "https://www.pro-football-reference.com/players/B/BergAd00.htm"
+      },
+      {
+        "name": "Rashod Berry",
+        "yearsActive": "2020-2021",
+        "url": "https://www.pro-football-reference.com/players/B/BerrRa01.htm"
+      },
+      {
+        "name": "Sean Berton",
+        "yearsActive": "2003-2005",
+        "url": "https://www.pro-football-reference.com/players/B/BertSe00.htm"
+      },
+      {
+        "name": "E.J. Bibbs",
+        "yearsActive": "2015-2015",
+        "url": "https://www.pro-football-reference.com/players/B/BibbE.00.htm"
+      },
+      {
+        "name": "Troy Bienemann",
+        "yearsActive": "2007-2007",
+        "url": "https://www.pro-football-reference.com/players/B/BienTr00.htm"
+      },
+      {
+        "name": "Harold Bishop",
+        "yearsActive": "1994-1998",
+        "url": "https://www.pro-football-reference.com/players/B/BishHa00.htm"
+      },
+      {
+        "name": "Eric Bjornson",
+        "yearsActive": "1995-2000",
+        "url": "https://www.pro-football-reference.com/players/B/BjorEr00.htm"
+      },
+      {
+        "name": "Kelly Blackwell",
+        "yearsActive": "1992-1993",
+        "url": "https://www.pro-football-reference.com/players/B/BlacKe21.htm"
+      },
+      {
+        "name": "T.C. Blair",
+        "yearsActive": "1974-1974",
+        "url": "https://www.pro-football-reference.com/players/B/BlaiT.20.htm"
+      },
+      {
+        "name": "Dwayne Blakley",
+        "yearsActive": "2004-2007",
+        "url": "https://www.pro-football-reference.com/players/B/BlakDw00.htm"
+      },
+      {
+        "name": "Kendall Blanton",
+        "yearsActive": "2019-2022",
+        "url": "https://www.pro-football-reference.com/players/B/BlanKe01.htm"
+      },
+      {
+        "name": "Rich Borresen",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/B/BorrRi20.htm"
+      },
+      {
+        "name": "Cap Boso",
+        "yearsActive": "1986-1991",
+        "url": "https://www.pro-football-reference.com/players/B/BosoCa00.htm"
+      },
+      {
+        "name": "Kevin Boss",
+        "yearsActive": "2007-2012",
+        "url": "https://www.pro-football-reference.com/players/B/BossKe00.htm"
+      },
+      {
+        "name": "Brandon Bostick",
+        "yearsActive": "2013-2016",
+        "url": "https://www.pro-football-reference.com/players/B/BostBr00.htm"
+      },
+      {
+        "name": "Kirk Botkin",
+        "yearsActive": "1994-1997",
+        "url": "https://www.pro-football-reference.com/players/B/BotkKi20.htm"
+      },
+      {
+        "name": "Brock Bowers",
+        "yearsActive": "2024-2025",
+        "url": "https://www.pro-football-reference.com/players/B/BoweBr01.htm"
+      },
+      {
+        "name": "Nick Bowers",
+        "yearsActive": "2021-2021",
+        "url": "https://www.pro-football-reference.com/players/B/BoweNi00.htm"
+      },
+      {
+        "name": "Sam Bowers",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/B/BoweSa20.htm"
+      },
+      {
+        "name": "Braedon Bowman",
+        "yearsActive": "2016-2016",
+        "url": "https://www.pro-football-reference.com/players/B/BowmBr00.htm"
+      },
+      {
+        "name": "Lon Boyett",
+        "yearsActive": "1978-1978",
+        "url": "https://www.pro-football-reference.com/players/B/BoyeLo20.htm"
+      },
+      {
+        "name": "Nick Boyle",
+        "yearsActive": "2015-2022",
+        "url": "https://www.pro-football-reference.com/players/B/BoylNi00.htm"
+      },
+      {
+        "name": "Brett Brackett",
+        "yearsActive": "2014-2014",
+        "url": "https://www.pro-football-reference.com/players/B/BracBr00.htm"
+      },
+      {
+        "name": "Chuck Bradley",
+        "yearsActive": "1975-1977",
+        "url": "https://www.pro-football-reference.com/players/B/BradCh00.htm"
+      },
+      {
+        "name": "Kyle Brady",
+        "yearsActive": "1995-2007",
+        "url": "https://www.pro-football-reference.com/players/B/BradKy00.htm"
+      },
+      {
+        "name": "Rickey Brady",
+        "yearsActive": "1994-1994",
+        "url": "https://www.pro-football-reference.com/players/B/BradRi20.htm"
+      },
+      {
+        "name": "Mark Brammer",
+        "yearsActive": "1980-1984",
+        "url": "https://www.pro-football-reference.com/players/B/BramMa00.htm"
+      },
+      {
+        "name": "John Brandes",
+        "yearsActive": "1987-1993",
+        "url": "https://www.pro-football-reference.com/players/B/BranJo20.htm"
+      },
+      {
+        "name": "Cameron Brate",
+        "yearsActive": "2014-2022",
+        "url": "https://www.pro-football-reference.com/players/B/BratCa00.htm"
+      },
+      {
+        "name": "Ben Braunecker",
+        "yearsActive": "2016-2019",
+        "url": "https://www.pro-football-reference.com/players/B/BrauBe00.htm"
+      },
+      {
+        "name": "Hoby Brenner",
+        "yearsActive": "1981-1993",
+        "url": "https://www.pro-football-reference.com/players/B/BrenHo00.htm"
+      },
+      {
+        "name": "Sean Brewer",
+        "yearsActive": "2002-2003",
+        "url": "https://www.pro-football-reference.com/players/B/BrewSe20.htm"
+      },
+      {
+        "name": "Jeremy Brigham",
+        "yearsActive": "1998-2002",
+        "url": "https://www.pro-football-reference.com/players/B/BrigJe00.htm"
+      },
+      {
+        "name": "Willie Brister",
+        "yearsActive": "1974-1975",
+        "url": "https://www.pro-football-reference.com/players/B/BrisWi00.htm"
+      },
+      {
+        "name": "Ralph Britt",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/B/BritRa20.htm"
+      },
+      {
+        "name": "Jerry Broadnax",
+        "yearsActive": "1974-1974",
+        "url": "https://www.pro-football-reference.com/players/B/BroaJe00.htm"
+      },
+      {
+        "name": "Kevin Brock",
+        "yearsActive": "2011-2014",
+        "url": "https://www.pro-football-reference.com/players/B/BrocKe00.htm"
+      },
+      {
+        "name": "Richie Brockel",
+        "yearsActive": "2011-2015",
+        "url": "https://www.pro-football-reference.com/players/B/BrocRi00.htm"
+      },
+      {
+        "name": "John Bronson",
+        "yearsActive": "2005-2006",
+        "url": "https://www.pro-football-reference.com/players/B/BronJo00.htm"
+      },
+      {
+        "name": "Steve Brooks",
+        "yearsActive": "1996-1996",
+        "url": "https://www.pro-football-reference.com/players/B/BrooSt20.htm"
+      },
+      {
+        "name": "Luther Broughton",
+        "yearsActive": "1998-2001",
+        "url": "https://www.pro-football-reference.com/players/B/BrouLu00.htm"
+      },
+      {
+        "name": "Allen Brown",
+        "yearsActive": "1966-1967",
+        "url": "https://www.pro-football-reference.com/players/B/BrowAl00.htm"
+      },
+      {
+        "name": "Boyd Brown",
+        "yearsActive": "1974-1977",
+        "url": "https://www.pro-football-reference.com/players/B/BrowBo01.htm"
+      },
+      {
+        "name": "Clay Brown",
+        "yearsActive": "1982-1983",
+        "url": "https://www.pro-football-reference.com/players/B/BrowCl20.htm"
+      },
+      {
+        "name": "Daniel Brown",
+        "yearsActive": "2015-2021",
+        "url": "https://www.pro-football-reference.com/players/B/BrowDa04.htm"
+      },
+      {
+        "name": "Derek Brown",
+        "yearsActive": "1992-1999",
+        "url": "https://www.pro-football-reference.com/players/B/BrowDe00.htm"
+      },
+      {
+        "name": "Larry Brown",
+        "yearsActive": "1999-1999",
+        "url": "https://www.pro-football-reference.com/players/B/BrowLa25.htm"
+      },
+      {
+        "name": "Norris Brown",
+        "yearsActive": "1983-1983",
+        "url": "https://www.pro-football-reference.com/players/B/BrowNo20.htm"
+      },
+      {
+        "name": "Pharaoh Brown",
+        "yearsActive": "2017-2025",
+        "url": "https://www.pro-football-reference.com/players/B/BrowPh01.htm"
+      },
+      {
+        "name": "Robert Brown",
+        "yearsActive": "1969-1973",
+        "url": "https://www.pro-football-reference.com/players/B/BrowBo02.htm"
+      },
+      {
+        "name": "Mark Bruener",
+        "yearsActive": "1995-2008",
+        "url": "https://www.pro-football-reference.com/players/B/BrueMa00.htm"
+      },
+      {
+        "name": "Bob Bruer",
+        "yearsActive": "1979-1983",
+        "url": "https://www.pro-football-reference.com/players/B/BrueBo00.htm"
+      },
+      {
+        "name": "Harrison Bryant",
+        "yearsActive": "2020-2025",
+        "url": "https://www.pro-football-reference.com/players/B/BryaHa00.htm"
+      },
+      {
+        "name": "Hunter Bryant",
+        "yearsActive": "2020-2020",
+        "url": "https://www.pro-football-reference.com/players/B/BryaHu02.htm"
+      },
+      {
+        "name": "Tom Buckman",
+        "yearsActive": "1969-1969",
+        "url": "https://www.pro-football-reference.com/players/B/BuckTo00.htm"
+      },
+      {
+        "name": "Ian Bunting",
+        "yearsActive": "2021-2021",
+        "url": "https://www.pro-football-reference.com/players/B/BuntIa00.htm"
+      },
+      {
+        "name": "Don Burchfield",
+        "yearsActive": "1971-1971",
+        "url": "https://www.pro-football-reference.com/players/B/BurcDo00.htm"
+      },
+      {
+        "name": "Trey Burton",
+        "yearsActive": "2014-2020",
+        "url": "https://www.pro-football-reference.com/players/B/BurtTr01.htm"
+      },
+      {
+        "name": "Steve Bush",
+        "yearsActive": "1997-2005",
+        "url": "https://www.pro-football-reference.com/players/B/BushSt00.htm"
+      },
+      {
+        "name": "Matt Bushman",
+        "yearsActive": "2021-2023",
+        "url": "https://www.pro-football-reference.com/players/B/BushMa00.htm"
+      },
+      {
+        "name": "Gary Butler",
+        "yearsActive": "1973-1977",
+        "url": "https://www.pro-football-reference.com/players/B/ButlGa00.htm"
+      },
+      {
+        "name": "Jake Butt",
+        "yearsActive": "2018-2020",
+        "url": "https://www.pro-football-reference.com/players/B/ButtJa00.htm"
+      },
+      {
+        "name": "Nate Byham",
+        "yearsActive": "2010-2013",
+        "url": "https://www.pro-football-reference.com/players/B/ByhaNa00.htm"
+      },
+      {
+        "name": "Dominique Byrd",
+        "yearsActive": "2006-2011",
+        "url": "https://www.pro-football-reference.com/players/B/ByrdDo00.htm"
+      },
+      {
+        "name": "Emanuel Byrd",
+        "yearsActive": "2017-2017",
+        "url": "https://www.pro-football-reference.com/players/B/ByrdEm00.htm"
+      },
+      {
+        "name": "Sylvester Byrd",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/B/ByrdSy20.htm"
+      },
+      {
+        "name": "Jake Byrne",
+        "yearsActive": "2013-2013",
+        "url": "https://www.pro-football-reference.com/players/B/ByrnJa00.htm"
+      }
+    ]
+  },
+  "WR": {
+    "pos": "WR",
+    "players": [
+      {
+        "name": "Andre Baccellia",
+        "yearsActive": "2022-2025",
+        "url": "https://www.pro-football-reference.com/players/B/BaccAn00.htm"
+      },
+      {
+        "name": "Alex Bachman",
+        "yearsActive": "2020-2025",
+        "url": "https://www.pro-football-reference.com/players/B/BachAl00.htm"
+      },
+      {
+        "name": "Jeff Badet",
+        "yearsActive": "2020-2020",
+        "url": "https://www.pro-football-reference.com/players/B/BadeJe00.htm"
+      },
+      {
+        "name": "Aaron Bailey",
+        "yearsActive": "1994-1998",
+        "url": "https://www.pro-football-reference.com/players/B/BailAa00.htm"
+      },
+      {
+        "name": "Elmer Bailey",
+        "yearsActive": "1980-1982",
+        "url": "https://www.pro-football-reference.com/players/B/BailEl20.htm"
+      },
+      {
+        "name": "Harold Bailey",
+        "yearsActive": "1981-1982",
+        "url": "https://www.pro-football-reference.com/players/B/BailHa00.htm"
+      },
+      {
+        "name": "Henry Bailey",
+        "yearsActive": "1996-1996",
+        "url": "https://www.pro-football-reference.com/players/B/BailHe00.htm"
+      },
+      {
+        "name": "Karsten Bailey",
+        "yearsActive": "1999-2003",
+        "url": "https://www.pro-football-reference.com/players/B/BailKa00.htm"
+      },
+      {
+        "name": "Stacey Bailey",
+        "yearsActive": "1982-1990",
+        "url": "https://www.pro-football-reference.com/players/B/BailSt00.htm"
+      },
+      {
+        "name": "Stedman Bailey",
+        "yearsActive": "2013-2015",
+        "url": "https://www.pro-football-reference.com/players/B/BailSt01.htm"
+      },
+      {
+        "name": "Thomas Bailey",
+        "yearsActive": "1995-1995",
+        "url": "https://www.pro-football-reference.com/players/B/BailTh20.htm"
+      },
+      {
+        "name": "Victor Bailey",
+        "yearsActive": "1993-1996",
+        "url": "https://www.pro-football-reference.com/players/B/BailVi00.htm"
+      },
+      {
+        "name": "Dallas Baker",
+        "yearsActive": "2008-2008",
+        "url": "https://www.pro-football-reference.com/players/B/BakeDa01.htm"
+      },
+      {
+        "name": "Eugene Baker",
+        "yearsActive": "1999-2004",
+        "url": "https://www.pro-football-reference.com/players/B/BakeEu00.htm"
+      },
+      {
+        "name": "Javon Baker",
+        "yearsActive": "2024-2024",
+        "url": "https://www.pro-football-reference.com/players/B/BakeJa00.htm"
+      },
+      {
+        "name": "Kawaan Baker",
+        "yearsActive": "2021-2021",
+        "url": "https://www.pro-football-reference.com/players/B/BakeKa00.htm"
+      },
+      {
+        "name": "Keith Baker",
+        "yearsActive": "1985-1985",
+        "url": "https://www.pro-football-reference.com/players/B/BakeKe20.htm"
+      },
+      {
+        "name": "Melvin Baker",
+        "yearsActive": "1974-1976",
+        "url": "https://www.pro-football-reference.com/players/B/BakeMe00.htm"
+      },
+      {
+        "name": "Robert Baker",
+        "yearsActive": "2002-2002",
+        "url": "https://www.pro-football-reference.com/players/B/BakeRo00.htm"
+      },
+      {
+        "name": "Shannon Baker",
+        "yearsActive": "1994-1994",
+        "url": "https://www.pro-football-reference.com/players/B/BakeSh20.htm"
+      },
+      {
+        "name": "Stephen Baker",
+        "yearsActive": "1987-1992",
+        "url": "https://www.pro-football-reference.com/players/B/BakeSt00.htm"
+      },
+      {
+        "name": "Tim Baker",
+        "yearsActive": "2001-2001",
+        "url": "https://www.pro-football-reference.com/players/B/BakeTi20.htm"
+      },
+      {
+        "name": "Daylen Baldwin",
+        "yearsActive": "2022-2022",
+        "url": "https://www.pro-football-reference.com/players/B/BaldDa01.htm"
+      },
+      {
+        "name": "Doug Baldwin",
+        "yearsActive": "2011-2018",
+        "url": "https://www.pro-football-reference.com/players/B/BaldDo00.htm"
+      },
+      {
+        "name": "Jonathan Baldwin",
+        "yearsActive": "2011-2013",
+        "url": "https://www.pro-football-reference.com/players/B/BaldJo00.htm"
+      },
+      {
+        "name": "Michael Bandy",
+        "yearsActive": "2021-2025",
+        "url": "https://www.pro-football-reference.com/players/B/BandMi00.htm"
+      },
+      {
+        "name": "Brandon Banks",
+        "yearsActive": "2010-2012",
+        "url": "https://www.pro-football-reference.com/players/B/BankBr00.htm"
+      },
+      {
+        "name": "Fred Banks",
+        "yearsActive": "1985-1993",
+        "url": "https://www.pro-football-reference.com/players/B/BankFr00.htm"
+      },
+      {
+        "name": "Gary Banks",
+        "yearsActive": "2010-2010",
+        "url": "https://www.pro-football-reference.com/players/B/BankGa00.htm"
+      },
+      {
+        "name": "Gordon Banks",
+        "yearsActive": "1980-1987",
+        "url": "https://www.pro-football-reference.com/players/B/BankGo00.htm"
+      },
+      {
+        "name": "Roy Banks",
+        "yearsActive": "1987-1988",
+        "url": "https://www.pro-football-reference.com/players/B/BankRo21.htm"
+      },
+      {
+        "name": "Alex Bannister",
+        "yearsActive": "2001-2006",
+        "url": "https://www.pro-football-reference.com/players/B/BannAl00.htm"
+      },
+      {
+        "name": "Michael Barber",
+        "yearsActive": "1989-1992",
+        "url": "https://www.pro-football-reference.com/players/B/BarbMi00.htm"
+      },
+      {
+        "name": "Ramses Barden",
+        "yearsActive": "2009-2012",
+        "url": "https://www.pro-football-reference.com/players/B/BardRa00.htm"
+      },
+      {
+        "name": "Rod Barksdale",
+        "yearsActive": "1986-1987",
+        "url": "https://www.pro-football-reference.com/players/B/BarkRo00.htm"
+      },
+      {
+        "name": "Reggie Barlow",
+        "yearsActive": "1996-2003",
+        "url": "https://www.pro-football-reference.com/players/B/BarlRe00.htm"
+      },
+      {
+        "name": "Al Barnes",
+        "yearsActive": "1972-1973",
+        "url": "https://www.pro-football-reference.com/players/B/BarnAl00.htm"
+      },
+      {
+        "name": "Gary Barnes",
+        "yearsActive": "1962-1967",
+        "url": "https://www.pro-football-reference.com/players/B/BarnGa00.htm"
+      },
+      {
+        "name": "Johnnie Barnes",
+        "yearsActive": "1992-1995",
+        "url": "https://www.pro-football-reference.com/players/B/BarnJo00.htm"
+      },
+      {
+        "name": "Lew Barnes",
+        "yearsActive": "1986-1989",
+        "url": "https://www.pro-football-reference.com/players/B/BarnLe20.htm"
+      },
+      {
+        "name": "Fred Barnett",
+        "yearsActive": "1990-1997",
+        "url": "https://www.pro-football-reference.com/players/B/BarnFr00.htm"
+      },
+      {
+        "name": "Tim Barnett",
+        "yearsActive": "1991-1993",
+        "url": "https://www.pro-football-reference.com/players/B/BarnTi00.htm"
+      },
+      {
+        "name": "Milton Barney",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/B/BarnMi21.htm"
+      },
+      {
+        "name": "Malcolm Barnwell",
+        "yearsActive": "1981-1985",
+        "url": "https://www.pro-football-reference.com/players/B/BarnMa01.htm"
+      },
+      {
+        "name": "Reggie Barrett",
+        "yearsActive": "1991-1992",
+        "url": "https://www.pro-football-reference.com/players/B/BarrRe00.htm"
+      },
+      {
+        "name": "Odell Barry",
+        "yearsActive": "1964-1965",
+        "url": "https://www.pro-football-reference.com/players/B/BarrOd00.htm"
+      },
+      {
+        "name": "Brian Baschnagel",
+        "yearsActive": "1976-1984",
+        "url": "https://www.pro-football-reference.com/players/B/BascBr00.htm"
+      },
+      {
+        "name": "Hank Baskett",
+        "yearsActive": "2006-2010",
+        "url": "https://www.pro-football-reference.com/players/B/BaskHa00.htm"
+      },
+      {
+        "name": "Rashod Bateman",
+        "yearsActive": "2021-2025",
+        "url": "https://www.pro-football-reference.com/players/B/BateRa00.htm"
+      },
+      {
+        "name": "D'Wayne Bates",
+        "yearsActive": "1999-2003",
+        "url": "https://www.pro-football-reference.com/players/B/BateDW00.htm"
+      },
+      {
+        "name": "Phil Bates",
+        "yearsActive": "2014-2014",
+        "url": "https://www.pro-football-reference.com/players/B/BatePh00.htm"
+      },
+      {
+        "name": "Cameron Batson",
+        "yearsActive": "2018-2021",
+        "url": "https://www.pro-football-reference.com/players/B/BatsCa00.htm"
+      },
+      {
+        "name": "Pat Batteaux",
+        "yearsActive": "2001-2001",
+        "url": "https://www.pro-football-reference.com/players/B/BattPa00.htm"
+      },
+      {
+        "name": "Arnaz Battle",
+        "yearsActive": "2003-2011",
+        "url": "https://www.pro-football-reference.com/players/B/BattAr00.htm"
+      },
+      {
+        "name": "Sanjay Beach",
+        "yearsActive": "1989-1993",
+        "url": "https://www.pro-football-reference.com/players/B/BeacSa00.htm"
+      },
+      {
+        "name": "Shawn Beals",
+        "yearsActive": "1988-1988",
+        "url": "https://www.pro-football-reference.com/players/B/BealSh20.htm"
+      },
+      {
+        "name": "Cole Beasley",
+        "yearsActive": "2012-2022",
+        "url": "https://www.pro-football-reference.com/players/B/BeasCo00.htm"
+      },
+      {
+        "name": "Terry Beasley",
+        "yearsActive": "1972-1975",
+        "url": "https://www.pro-football-reference.com/players/B/BeasTe00.htm"
+      },
+      {
+        "name": "Clayton Beauford",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/B/BeauCl20.htm"
+      },
+      {
+        "name": "Brett Bech",
+        "yearsActive": "1997-1999",
+        "url": "https://www.pro-football-reference.com/players/B/BechBr00.htm"
+      },
+      {
+        "name": "Jack Bech",
+        "yearsActive": "2025-2025",
+        "url": "https://www.pro-football-reference.com/players/B/BechJa00.htm"
+      },
+      {
+        "name": "Odell Beckham Jr.",
+        "yearsActive": "2014-2024",
+        "url": "https://www.pro-football-reference.com/players/B/BeckOd00.htm"
+      },
+      {
+        "name": "Chad Beebe",
+        "yearsActive": "2018-2020",
+        "url": "https://www.pro-football-reference.com/players/B/BeebCh00.htm"
+      },
+      {
+        "name": "Don Beebe",
+        "yearsActive": "1989-1997",
+        "url": "https://www.pro-football-reference.com/players/B/BeebDo00.htm"
+      },
+      {
+        "name": "Reggie Begelton",
+        "yearsActive": "2020-2020",
+        "url": "https://www.pro-football-reference.com/players/B/BegeRe00.htm"
+      },
+      {
+        "name": "Rocky Belk",
+        "yearsActive": "1983-1983",
+        "url": "https://www.pro-football-reference.com/players/B/BelkRo20.htm"
+      },
+      {
+        "name": "Albert Bell",
+        "yearsActive": "1988-1988",
+        "url": "https://www.pro-football-reference.com/players/B/BellAl20.htm"
+      },
+      {
+        "name": "David Bell",
+        "yearsActive": "2022-2024",
+        "url": "https://www.pro-football-reference.com/players/B/BellDa02.htm"
+      },
+      {
+        "name": "Eddie Bell",
+        "yearsActive": "1970-1976",
+        "url": "https://www.pro-football-reference.com/players/B/BellEd00.htm"
+      },
+      {
+        "name": "Kevin Bell",
+        "yearsActive": "1978-1978",
+        "url": "https://www.pro-football-reference.com/players/B/BellKe21.htm"
+      },
+      {
+        "name": "Mark Bell",
+        "yearsActive": "1980-1981",
+        "url": "https://www.pro-football-reference.com/players/B/BellMa23.htm"
+      },
+      {
+        "name": "Ronnie Bell",
+        "yearsActive": "2023-2025",
+        "url": "https://www.pro-football-reference.com/players/B/BellRo01.htm"
+      },
+      {
+        "name": "Theo Bell",
+        "yearsActive": "1976-1985",
+        "url": "https://www.pro-football-reference.com/players/B/BellTh00.htm"
+      },
+      {
+        "name": "Josh Bellamy",
+        "yearsActive": "2012-2019",
+        "url": "https://www.pro-football-reference.com/players/B/BellJo02.htm"
+      },
+      {
+        "name": "Mike Bellamy",
+        "yearsActive": "1990-1990",
+        "url": "https://www.pro-football-reference.com/players/B/BellMi21.htm"
+      },
+      {
+        "name": "Ronald Bellamy",
+        "yearsActive": "2004-2004",
+        "url": "https://www.pro-football-reference.com/players/B/BellRo00.htm"
+      },
+      {
+        "name": "Mark Bellini",
+        "yearsActive": "1987-1988",
+        "url": "https://www.pro-football-reference.com/players/B/BellMa00.htm"
+      },
+      {
+        "name": "Jesse Bendross",
+        "yearsActive": "1984-1987",
+        "url": "https://www.pro-football-reference.com/players/B/BendJe00.htm"
+      },
+      {
+        "name": "Brant Bengen",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/B/BengBr20.htm"
+      },
+      {
+        "name": "Kelvin Benjamin",
+        "yearsActive": "2014-2018",
+        "url": "https://www.pro-football-reference.com/players/B/BenjKe00.htm"
+      },
+      {
+        "name": "Travis Benjamin",
+        "yearsActive": "2012-2021",
+        "url": "https://www.pro-football-reference.com/players/B/BenjTr00.htm"
+      },
+      {
+        "name": "Arrelious Benn",
+        "yearsActive": "2010-2017",
+        "url": "https://www.pro-football-reference.com/players/B/BennAr00.htm"
+      },
+      {
+        "name": "Drew Bennett",
+        "yearsActive": "2001-2008",
+        "url": "https://www.pro-football-reference.com/players/B/BennDr00.htm"
+      },
+      {
+        "name": "Earl Bennett",
+        "yearsActive": "2008-2013",
+        "url": "https://www.pro-football-reference.com/players/B/BennEa00.htm"
+      },
+      {
+        "name": "Lewis Bennett",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/B/BennLe20.htm"
+      },
+      {
+        "name": "Trinity Benson",
+        "yearsActive": "2021-2022",
+        "url": "https://www.pro-football-reference.com/players/B/BensTr00.htm"
+      },
+      {
+        "name": "Eddie Berlin",
+        "yearsActive": "2001-2005",
+        "url": "https://www.pro-football-reference.com/players/B/BerlEd00.htm"
+      },
+      {
+        "name": "Jared Bernhardt",
+        "yearsActive": "2022-2022",
+        "url": "https://www.pro-football-reference.com/players/B/BernJa00.htm"
+      },
+      {
+        "name": "Tim Berra",
+        "yearsActive": "1974-1974",
+        "url": "https://www.pro-football-reference.com/players/B/BerrTi20.htm"
+      },
+      {
+        "name": "Bernard Berrian",
+        "yearsActive": "2004-2011",
+        "url": "https://www.pro-football-reference.com/players/B/BerrBe00.htm"
+      },
+      {
+        "name": "Braxton Berrios",
+        "yearsActive": "2019-2025",
+        "url": "https://www.pro-football-reference.com/players/B/BerrBr00.htm"
+      },
+      {
+        "name": "Stanley Berryhill",
+        "yearsActive": "2022-2022",
+        "url": "https://www.pro-football-reference.com/players/B/BerrSt00.htm"
+      },
+      {
+        "name": "Brenton Bersin",
+        "yearsActive": "2014-2017",
+        "url": "https://www.pro-football-reference.com/players/B/BersBr00.htm"
+      },
+      {
+        "name": "Davone Bess",
+        "yearsActive": "2008-2013",
+        "url": "https://www.pro-football-reference.com/players/B/BessDa00.htm"
+      },
+      {
+        "name": "Mike Bettiga",
+        "yearsActive": "1974-1974",
+        "url": "https://www.pro-football-reference.com/players/B/BettMi20.htm"
+      },
+      {
+        "name": "Ed Beverly",
+        "yearsActive": "1973-1973",
+        "url": "https://www.pro-football-reference.com/players/B/BeveEd20.htm"
+      },
+      {
+        "name": "Taye Biddle",
+        "yearsActive": "2006-2006",
+        "url": "https://www.pro-football-reference.com/players/B/BiddTa00.htm"
+      },
+      {
+        "name": "Keiron Bigby",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/B/BigbKe20.htm"
+      },
+      {
+        "name": "Jace Billingsley",
+        "yearsActive": "2017-2017",
+        "url": "https://www.pro-football-reference.com/players/B/BillJa00.htm"
+      },
+      {
+        "name": "Armon Binns",
+        "yearsActive": "2012-2012",
+        "url": "https://www.pro-football-reference.com/players/B/BinnAr00.htm"
+      },
+      {
+        "name": "Steve Bird",
+        "yearsActive": "1983-1984",
+        "url": "https://www.pro-football-reference.com/players/B/BirdSt20.htm"
+      },
+      {
+        "name": "J.J. Birden",
+        "yearsActive": "1990-1996",
+        "url": "https://www.pro-football-reference.com/players/B/BirdJJ00.htm"
+      },
+      {
+        "name": "Avion Black",
+        "yearsActive": "2000-2002",
+        "url": "https://www.pro-football-reference.com/players/B/BlacAv00.htm"
+      },
+      {
+        "name": "Nathan Black",
+        "yearsActive": "2002-2002",
+        "url": "https://www.pro-football-reference.com/players/B/BlacNa20.htm"
+      },
+      {
+        "name": "Tarik Black",
+        "yearsActive": "2021-2021",
+        "url": "https://www.pro-football-reference.com/players/B/BlacTa00.htm"
+      },
+      {
+        "name": "Todd Black",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/B/BlacTo20.htm"
+      },
+      {
+        "name": "Justin Blackmon",
+        "yearsActive": "2012-2013",
+        "url": "https://www.pro-football-reference.com/players/B/BlacJu00.htm"
+      },
+      {
+        "name": "Saeed Blacknall",
+        "yearsActive": "2018-2018",
+        "url": "https://www.pro-football-reference.com/players/B/BlacSa00.htm"
+      },
+      {
+        "name": "Will Blackwell",
+        "yearsActive": "1997-2001",
+        "url": "https://www.pro-football-reference.com/players/B/BlacWi00.htm"
+      },
+      {
+        "name": "Brian Blades",
+        "yearsActive": "1988-1998",
+        "url": "https://www.pro-football-reference.com/players/B/BladBr00.htm"
+      },
+      {
+        "name": "Chris Blair",
+        "yearsActive": "2023-2025",
+        "url": "https://www.pro-football-reference.com/players/B/BlaiCh00.htm"
+      },
+      {
+        "name": "Christian Blake",
+        "yearsActive": "2019-2021",
+        "url": "https://www.pro-football-reference.com/players/B/BlakCh00.htm"
+      },
+      {
+        "name": "Robert Blakley",
+        "yearsActive": "1982-1982",
+        "url": "https://www.pro-football-reference.com/players/B/BlakRo20.htm"
+      },
+      {
+        "name": "Carl Bland",
+        "yearsActive": "1984-1990",
+        "url": "https://www.pro-football-reference.com/players/B/BlanCa00.htm"
+      },
+      {
+        "name": "Tony Bland",
+        "yearsActive": "1997-1998",
+        "url": "https://www.pro-football-reference.com/players/B/BlanTo00.htm"
+      },
+      {
+        "name": "Darrius Blevins",
+        "yearsActive": "2000-2000",
+        "url": "https://www.pro-football-reference.com/players/B/BlevDa20.htm"
+      },
+      {
+        "name": "Eric Blount",
+        "yearsActive": "1992-1993",
+        "url": "https://www.pro-football-reference.com/players/B/BlouEr00.htm"
+      },
+      {
+        "name": "Luther Blue",
+        "yearsActive": "1977-1980",
+        "url": "https://www.pro-football-reference.com/players/B/BlueLu00.htm"
+      },
+      {
+        "name": "C.J. Board",
+        "yearsActive": "2019-2022",
+        "url": "https://www.pro-football-reference.com/players/B/BoarC.00.htm"
+      },
+      {
+        "name": "Jake Bobo",
+        "yearsActive": "2023-2025",
+        "url": "https://www.pro-football-reference.com/players/B/BoboJa00.htm"
+      },
+      {
+        "name": "Shaun Bodiford",
+        "yearsActive": "2006-2007",
+        "url": "https://www.pro-football-reference.com/players/B/BodiSh00.htm"
+      },
+      {
+        "name": "Marc Boerigter",
+        "yearsActive": "2002-2005",
+        "url": "https://www.pro-football-reference.com/players/B/BoerMa00.htm"
+      },
+      {
+        "name": "Victor Bolden",
+        "yearsActive": "2017-2018",
+        "url": "https://www.pro-football-reference.com/players/B/BoldVi00.htm"
+      },
+      {
+        "name": "Anquan Boldin",
+        "yearsActive": "2003-2016",
+        "url": "https://www.pro-football-reference.com/players/B/BoldAn00.htm"
+      },
+      {
+        "name": "Scott Bolton",
+        "yearsActive": "1988-1988",
+        "url": "https://www.pro-football-reference.com/players/B/BoltSc20.htm"
+      },
+      {
+        "name": "Isaiah Bond",
+        "yearsActive": "2025-2025",
+        "url": "https://www.pro-football-reference.com/players/B/BondIs00.htm"
+      },
+      {
+        "name": "Melvin Bonner",
+        "yearsActive": "1993-1993",
+        "url": "https://www.pro-football-reference.com/players/B/BonnMe20.htm"
+      },
+      {
+        "name": "Marty Booker",
+        "yearsActive": "1999-2009",
+        "url": "https://www.pro-football-reference.com/players/B/BookMa00.htm"
+      },
+      {
+        "name": "David Boston",
+        "yearsActive": "1999-2005",
+        "url": "https://www.pro-football-reference.com/players/B/BostDa00.htm"
+      },
+      {
+        "name": "Kendrick Bourne",
+        "yearsActive": "2017-2025",
+        "url": "https://www.pro-football-reference.com/players/B/BourKe00.htm"
+      },
+      {
+        "name": "Kayshon Boutte",
+        "yearsActive": "2023-2025",
+        "url": "https://www.pro-football-reference.com/players/B/BoutKa00.htm"
+      },
+      {
+        "name": "Willie Bouyer",
+        "yearsActive": "1989-1989",
+        "url": "https://www.pro-football-reference.com/players/B/BouyWi20.htm"
+      },
+      {
+        "name": "Matt Bouza",
+        "yearsActive": "1981-1989",
+        "url": "https://www.pro-football-reference.com/players/B/BouzMa00.htm"
+      },
+      {
+        "name": "Gordon Bowdell",
+        "yearsActive": "1971-1971",
+        "url": "https://www.pro-football-reference.com/players/B/BowdGo00.htm"
+      },
+      {
+        "name": "Lynn Bowden Jr.",
+        "yearsActive": "2020-2023",
+        "url": "https://www.pro-football-reference.com/players/B/BowdLy00.htm"
+      },
+      {
+        "name": "Dwayne Bowe",
+        "yearsActive": "2007-2015",
+        "url": "https://www.pro-football-reference.com/players/B/BoweDw00.htm"
+      },
+      {
+        "name": "Kevin Bowman",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/B/BowmKe21.htm"
+      },
+      {
+        "name": "Fabien Bownes",
+        "yearsActive": "1995-2001",
+        "url": "https://www.pro-football-reference.com/players/B/BownFa00.htm"
+      },
+      {
+        "name": "Josh Boyce",
+        "yearsActive": "2013-2014",
+        "url": "https://www.pro-football-reference.com/players/B/BoycJo00.htm"
+      },
+      {
+        "name": "Elmo Boyd",
+        "yearsActive": "1978-1978",
+        "url": "https://www.pro-football-reference.com/players/B/BoydEl00.htm"
+      },
+      {
+        "name": "LaVell Boyd",
+        "yearsActive": "2000-2000",
+        "url": "https://www.pro-football-reference.com/players/B/BoydLa20.htm"
+      },
+      {
+        "name": "Tommie Boyd",
+        "yearsActive": "1997-1998",
+        "url": "https://www.pro-football-reference.com/players/B/BoydTo00.htm"
+      },
+      {
+        "name": "Tyler Boyd",
+        "yearsActive": "2016-2024",
+        "url": "https://www.pro-football-reference.com/players/B/BoydTy00.htm"
+      },
+      {
+        "name": "Jarrett Boykin",
+        "yearsActive": "2012-2014",
+        "url": "https://www.pro-football-reference.com/players/B/BoykJa00.htm"
+      },
+      {
+        "name": "Miles Boykin",
+        "yearsActive": "2019-2023",
+        "url": "https://www.pro-football-reference.com/players/B/BoykMi00.htm"
+      },
+      {
+        "name": "Jim Boylan",
+        "yearsActive": "1963-1963",
+        "url": "https://www.pro-football-reference.com/players/B/BoylJi00.htm"
+      },
+      {
+        "name": "Corey Bradford",
+        "yearsActive": "1998-2006",
+        "url": "https://www.pro-football-reference.com/players/B/BradCo00.htm"
+      },
+      {
+        "name": "Ja'Marcus Bradley",
+        "yearsActive": "2020-2021",
+        "url": "https://www.pro-football-reference.com/players/B/BradJa01.htm"
+      },
+      {
+        "name": "Mark Bradley",
+        "yearsActive": "2005-2009",
+        "url": "https://www.pro-football-reference.com/players/B/BradMa00.htm"
+      },
+      {
+        "name": "Morris Bradshaw",
+        "yearsActive": "1974-1982",
+        "url": "https://www.pro-football-reference.com/players/B/BradMo00.htm"
+      },
+      {
+        "name": "Cliff Branch",
+        "yearsActive": "1972-1985",
+        "url": "https://www.pro-football-reference.com/players/B/BranCl00.htm"
+      },
+      {
+        "name": "Deion Branch",
+        "yearsActive": "2002-2012",
+        "url": "https://www.pro-football-reference.com/players/B/BranDe00.htm"
+      },
+      {
+        "name": "Chris Brantley",
+        "yearsActive": "1994-1996",
+        "url": "https://www.pro-football-reference.com/players/B/BranCh00.htm"
+      },
+      {
+        "name": "Gene Branton",
+        "yearsActive": "1983-1985",
+        "url": "https://www.pro-football-reference.com/players/B/BranGe21.htm"
+      },
+      {
+        "name": "Daniel Braverman",
+        "yearsActive": "2016-2016",
+        "url": "https://www.pro-football-reference.com/players/B/BravDa00.htm"
+      },
+      {
+        "name": "Quan Bray",
+        "yearsActive": "2015-2017",
+        "url": "https://www.pro-football-reference.com/players/B/BrayQu00.htm"
+      },
+      {
+        "name": "LaVon Brazill",
+        "yearsActive": "2012-2013",
+        "url": "https://www.pro-football-reference.com/players/B/BrazLa00.htm"
+      },
+      {
+        "name": "Chris Brazzell",
+        "yearsActive": "1999-2000",
+        "url": "https://www.pro-football-reference.com/players/B/BrazCh00.htm"
+      },
+      {
+        "name": "Steve Breaston",
+        "yearsActive": "2007-2012",
+        "url": "https://www.pro-football-reference.com/players/B/BreaSt00.htm"
+      },
+      {
+        "name": "Brian Brennan",
+        "yearsActive": "1984-1992",
+        "url": "https://www.pro-football-reference.com/players/B/BrenBr00.htm"
+      },
+      {
+        "name": "K.J. Brent",
+        "yearsActive": "2017-2017",
+        "url": "https://www.pro-football-reference.com/players/B/BrenK.00.htm"
+      },
+      {
+        "name": "Anthony Bright",
+        "yearsActive": "2002-2002",
+        "url": "https://www.pro-football-reference.com/players/B/BrigAn20.htm"
+      },
+      {
+        "name": "James Brim",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/B/BrimJa20.htm"
+      },
+      {
+        "name": "Cookie Brinkman",
+        "yearsActive": "1972-1972",
+        "url": "https://www.pro-football-reference.com/players/B/BrinCh20.htm"
+      },
+      {
+        "name": "Dana Brinson",
+        "yearsActive": "1989-1989",
+        "url": "https://www.pro-football-reference.com/players/B/BrinDa00.htm"
+      },
+      {
+        "name": "Vincent Brisby",
+        "yearsActive": "1993-2000",
+        "url": "https://www.pro-football-reference.com/players/B/BrisVi00.htm"
+      },
+      {
+        "name": "Dezmon Briscoe",
+        "yearsActive": "2010-2012",
+        "url": "https://www.pro-football-reference.com/players/B/BrisDe00.htm"
+      },
+      {
+        "name": "Jessie Britt",
+        "yearsActive": "1986-1986",
+        "url": "https://www.pro-football-reference.com/players/B/BritJe20.htm"
+      },
+      {
+        "name": "Kenny Britt",
+        "yearsActive": "2009-2017",
+        "url": "https://www.pro-football-reference.com/players/B/BritKe00.htm"
+      },
+      {
+        "name": "Fred Brock",
+        "yearsActive": "1997-1998",
+        "url": "https://www.pro-football-reference.com/players/B/BrocFr00.htm"
+      },
+      {
+        "name": "Ben Bronson",
+        "yearsActive": "1995-1995",
+        "url": "https://www.pro-football-reference.com/players/B/BronBe20.htm"
+      },
+      {
+        "name": "Mitchell Brookins",
+        "yearsActive": "1984-1985",
+        "url": "https://www.pro-football-reference.com/players/B/BrooMi00.htm"
+      },
+      {
+        "name": "Bill Brooks",
+        "yearsActive": "1986-1996",
+        "url": "https://www.pro-football-reference.com/players/B/BrooBi00.htm"
+      },
+      {
+        "name": "Billy Brooks",
+        "yearsActive": "1976-1981",
+        "url": "https://www.pro-football-reference.com/players/B/BrooBi01.htm"
+      },
+      {
+        "name": "Chris Brooks",
+        "yearsActive": "2010-2010",
+        "url": "https://www.pro-football-reference.com/players/B/BrooCh21.htm"
+      },
+      {
+        "name": "Ja'Corey Brooks",
+        "yearsActive": "2025-2025",
+        "url": "https://www.pro-football-reference.com/players/B/BrooJa04.htm"
+      },
+      {
+        "name": "Jalen Brooks",
+        "yearsActive": "2023-2025",
+        "url": "https://www.pro-football-reference.com/players/B/BrooJa03.htm"
+      },
+      {
+        "name": "Macey Brooks",
+        "yearsActive": "1999-2000",
+        "url": "https://www.pro-football-reference.com/players/B/BrooMa00.htm"
+      },
+      {
+        "name": "Robert Brooks",
+        "yearsActive": "1992-2000",
+        "url": "https://www.pro-football-reference.com/players/B/BrooRo00.htm"
+      },
+      {
+        "name": "Walter Broughton",
+        "yearsActive": "1986-1988",
+        "url": "https://www.pro-football-reference.com/players/B/BrouWa20.htm"
+      },
+      {
+        "name": "Jamall Broussard",
+        "yearsActive": "2004-2004",
+        "url": "https://www.pro-football-reference.com/players/B/BrouJa20.htm"
+      },
+      {
+        "name": "John Broussard",
+        "yearsActive": "2007-2007",
+        "url": "https://www.pro-football-reference.com/players/B/BrouJo00.htm"
+      },
+      {
+        "name": "A.J. Brown",
+        "yearsActive": "2019-2025",
+        "url": "https://www.pro-football-reference.com/players/B/BrowAJ00.htm"
+      },
+      {
+        "name": "Andre Brown",
+        "yearsActive": "1989-1990",
+        "url": "https://www.pro-football-reference.com/players/B/BrowAn00.htm"
+      },
+      {
+        "name": "Antonio Brown",
+        "yearsActive": "2003-2005",
+        "url": "https://www.pro-football-reference.com/players/B/BrowAn01.htm"
+      },
+      {
+        "name": "Antonio Brown",
+        "yearsActive": "2010-2021",
+        "url": "https://www.pro-football-reference.com/players/B/BrowAn04.htm"
+      },
+      {
+        "name": "Bobby Brown",
+        "yearsActive": "2000-2000",
+        "url": "https://www.pro-football-reference.com/players/B/BrowBo00.htm"
+      },
+      {
+        "name": "Charlie Brown",
+        "yearsActive": "1970-1970",
+        "url": "https://www.pro-football-reference.com/players/B/BrowCh01.htm"
+      },
+      {
+        "name": "Charlie Brown",
+        "yearsActive": "1982-1987",
+        "url": "https://www.pro-football-reference.com/players/B/BrowCh00.htm"
+      },
+      {
+        "name": "Corey Brown",
+        "yearsActive": "2014-2016",
+        "url": "https://www.pro-football-reference.com/players/B/BrowPh00.htm"
+      },
+      {
+        "name": "Dyami Brown",
+        "yearsActive": "2021-2025",
+        "url": "https://www.pro-football-reference.com/players/B/BrowDy00.htm"
+      },
+      {
+        "name": "Eddie Brown",
+        "yearsActive": "1985-1991",
+        "url": "https://www.pro-football-reference.com/players/B/BrowEd00.htm"
+      },
+      {
+        "name": "Eric Brown",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/B/BrowEr20.htm"
+      },
+      {
+        "name": "Fred Brown",
+        "yearsActive": "2019-2020",
+        "url": "https://www.pro-football-reference.com/players/B/BrowFr01.htm"
+      },
+      {
+        "name": "Jaron Brown",
+        "yearsActive": "2013-2019",
+        "url": "https://www.pro-football-reference.com/players/B/BrowJa03.htm"
+      },
+      {
+        "name": "John Brown",
+        "yearsActive": "2014-2022",
+        "url": "https://www.pro-football-reference.com/players/B/BrowJo02.htm"
+      },
+      {
+        "name": "Justin Brown",
+        "yearsActive": "2014-2014",
+        "url": "https://www.pro-football-reference.com/players/B/BrowJu00.htm"
+      },
+      {
+        "name": "Ken Brown",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/B/BrowKe20.htm"
+      },
+      {
+        "name": "Laron Brown",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/B/BrowLa21.htm"
+      },
+      {
+        "name": "Larry Brown",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/B/BrowLa24.htm"
+      },
+      {
+        "name": "Marc Brown",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/B/BrowMa20.htm"
+      },
+      {
+        "name": "Marlon Brown",
+        "yearsActive": "2013-2015",
+        "url": "https://www.pro-football-reference.com/players/B/BrowMa00.htm"
+      },
+      {
+        "name": "Marquise Brown",
+        "yearsActive": "2019-2025",
+        "url": "https://www.pro-football-reference.com/players/B/BrowMa04.htm"
+      },
+      {
+        "name": "Mike Brown",
+        "yearsActive": "2012-2014",
+        "url": "https://www.pro-football-reference.com/players/B/BrowMi00.htm"
+      },
+      {
+        "name": "Na Brown",
+        "yearsActive": "1999-2001",
+        "url": "https://www.pro-football-reference.com/players/B/BrowNa00.htm"
+      },
+      {
+        "name": "Noah Brown",
+        "yearsActive": "2017-2025",
+        "url": "https://www.pro-football-reference.com/players/B/BrowNo00.htm"
+      },
+      {
+        "name": "Preston Brown",
+        "yearsActive": "1980-1984",
+        "url": "https://www.pro-football-reference.com/players/B/BrowPr20.htm"
+      },
+      {
+        "name": "Ray Brown",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/B/BrowRa23.htm"
+      },
+      {
+        "name": "Reggie Brown",
+        "yearsActive": "1993-1994",
+        "url": "https://www.pro-football-reference.com/players/B/BrowRe21.htm"
+      },
+      {
+        "name": "Reggie Brown",
+        "yearsActive": "2005-2009",
+        "url": "https://www.pro-football-reference.com/players/B/BrowRe01.htm"
+      },
+      {
+        "name": "Ron Brown",
+        "yearsActive": "1984-1991",
+        "url": "https://www.pro-football-reference.com/players/B/BrowRo01.htm"
+      },
+      {
+        "name": "Ron Brown",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/B/BrowRo23.htm"
+      },
+      {
+        "name": "Stan Brown",
+        "yearsActive": "1971-1971",
+        "url": "https://www.pro-football-reference.com/players/B/BrowSt20.htm"
+      },
+      {
+        "name": "Tim Brown",
+        "yearsActive": "1988-2004",
+        "url": "https://www.pro-football-reference.com/players/B/BrowTi00.htm"
+      },
+      {
+        "name": "Tom Brown",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/B/BrowTo22.htm"
+      },
+      {
+        "name": "Tony Brown",
+        "yearsActive": "2020-2020",
+        "url": "https://www.pro-football-reference.com/players/B/BrowTo03.htm"
+      },
+      {
+        "name": "Troy Brown",
+        "yearsActive": "1993-2007",
+        "url": "https://www.pro-football-reference.com/players/B/BrowTr00.htm"
+      },
+      {
+        "name": "Tyrone Brown",
+        "yearsActive": "1995-1996",
+        "url": "https://www.pro-football-reference.com/players/B/BrowTy00.htm"
+      },
+      {
+        "name": "Vincent Brown",
+        "yearsActive": "2011-2015",
+        "url": "https://www.pro-football-reference.com/players/B/BrowVi00.htm"
+      },
+      {
+        "name": "Jason Brownlee",
+        "yearsActive": "2023-2025",
+        "url": "https://www.pro-football-reference.com/players/B/BrowJa07.htm"
+      },
+      {
+        "name": "Ryan Broyles",
+        "yearsActive": "2012-2014",
+        "url": "https://www.pro-football-reference.com/players/B/BroyRy00.htm"
+      },
+      {
+        "name": "Arland Bruce",
+        "yearsActive": "2003-2003",
+        "url": "https://www.pro-football-reference.com/players/B/BrucAr20.htm"
+      },
+      {
+        "name": "Isaac Bruce",
+        "yearsActive": "1994-2009",
+        "url": "https://www.pro-football-reference.com/players/B/BrucIs00.htm"
+      },
+      {
+        "name": "Nick Bruckner",
+        "yearsActive": "1983-1985",
+        "url": "https://www.pro-football-reference.com/players/B/BrucNi20.htm"
+      },
+      {
+        "name": "Larry Brunson",
+        "yearsActive": "1974-1980",
+        "url": "https://www.pro-football-reference.com/players/B/BrunLa00.htm"
+      },
+      {
+        "name": "Antonio Bryant",
+        "yearsActive": "2002-2009",
+        "url": "https://www.pro-football-reference.com/players/B/BryaAn00.htm"
+      },
+      {
+        "name": "Dez Bryant",
+        "yearsActive": "2010-2020",
+        "url": "https://www.pro-football-reference.com/players/B/BryaDe01.htm"
+      },
+      {
+        "name": "Hubie Bryant",
+        "yearsActive": "1970-1972",
+        "url": "https://www.pro-football-reference.com/players/B/BryaHu00.htm"
+      },
+      {
+        "name": "Martavis Bryant",
+        "yearsActive": "2014-2018",
+        "url": "https://www.pro-football-reference.com/players/B/BryaMa00.htm"
+      },
+      {
+        "name": "Pat Bryant",
+        "yearsActive": "2025-2025",
+        "url": "https://www.pro-football-reference.com/players/B/BryaPa00.htm"
+      },
+      {
+        "name": "Romby Bryant",
+        "yearsActive": "2005-2005",
+        "url": "https://www.pro-football-reference.com/players/B/BryaRo00.htm"
+      },
+      {
+        "name": "Steve Bryant",
+        "yearsActive": "1982-1987",
+        "url": "https://www.pro-football-reference.com/players/B/BryaSt00.htm"
+      },
+      {
+        "name": "Ventell Bryant",
+        "yearsActive": "2019-2019",
+        "url": "https://www.pro-football-reference.com/players/B/BryaVe00.htm"
+      },
+      {
+        "name": "Richard Buchanan",
+        "yearsActive": "1993-1994",
+        "url": "https://www.pro-football-reference.com/players/B/BuchRi20.htm"
+      },
+      {
+        "name": "Will Buchanon",
+        "yearsActive": "2006-2006",
+        "url": "https://www.pro-football-reference.com/players/B/BuchWi01.htm"
+      },
+      {
+        "name": "Don Buckey",
+        "yearsActive": "1976-1976",
+        "url": "https://www.pro-football-reference.com/players/B/BuckDo00.htm"
+      },
+      {
+        "name": "Frank Budd",
+        "yearsActive": "1962-1963",
+        "url": "https://www.pro-football-reference.com/players/B/BuddFr00.htm"
+      },
+      {
+        "name": "Danny Buggs",
+        "yearsActive": "1975-1979",
+        "url": "https://www.pro-football-reference.com/players/B/BuggDa00.htm"
+      },
+      {
+        "name": "Drew Buie",
+        "yearsActive": "1969-1972",
+        "url": "https://www.pro-football-reference.com/players/B/BuieDr00.htm"
+      },
+      {
+        "name": "Kendricke Bullard",
+        "yearsActive": "1996-1996",
+        "url": "https://www.pro-football-reference.com/players/B/BullKe20.htm"
+      },
+      {
+        "name": "Michael Bumpus",
+        "yearsActive": "2008-2008",
+        "url": "https://www.pro-football-reference.com/players/B/BumpMi00.htm"
+      },
+      {
+        "name": "Marquis Bundy",
+        "yearsActive": "2017-2017",
+        "url": "https://www.pro-football-reference.com/players/B/BundMa00.htm"
+      },
+      {
+        "name": "Cornell Burbage",
+        "yearsActive": "1987-1989",
+        "url": "https://www.pro-football-reference.com/players/B/BurbCo00.htm"
+      },
+      {
+        "name": "Aaron Burbridge",
+        "yearsActive": "2016-2016",
+        "url": "https://www.pro-football-reference.com/players/B/BurbAa00.htm"
+      },
+      {
+        "name": "Luther Burden",
+        "yearsActive": "2025-2025",
+        "url": "https://www.pro-football-reference.com/players/B/BurdLu00.htm"
+      },
+      {
+        "name": "Fernanza Burgess",
+        "yearsActive": "1984-1984",
+        "url": "https://www.pro-football-reference.com/players/B/BurgFe20.htm"
+      },
+      {
+        "name": "Randy Burke",
+        "yearsActive": "1978-1981",
+        "url": "https://www.pro-football-reference.com/players/B/BurkRa00.htm"
+      },
+      {
+        "name": "Chris Burkett",
+        "yearsActive": "1985-1993",
+        "url": "https://www.pro-football-reference.com/players/B/BurkCh00.htm"
+      },
+      {
+        "name": "Dialleo Burks",
+        "yearsActive": "2000-2000",
+        "url": "https://www.pro-football-reference.com/players/B/BurkDi20.htm"
+      },
+      {
+        "name": "Randy Burks",
+        "yearsActive": "1976-1976",
+        "url": "https://www.pro-football-reference.com/players/B/BurkRa01.htm"
+      },
+      {
+        "name": "Steve Burks",
+        "yearsActive": "1975-1977",
+        "url": "https://www.pro-football-reference.com/players/B/BurkSt00.htm"
+      },
+      {
+        "name": "Treylon Burks",
+        "yearsActive": "2022-2025",
+        "url": "https://www.pro-football-reference.com/players/B/BurkTr00.htm"
+      },
+      {
+        "name": "Nate Burleson",
+        "yearsActive": "2003-2013",
+        "url": "https://www.pro-football-reference.com/players/B/BurlNa00.htm"
+      },
+      {
+        "name": "Deontay Burnett",
+        "yearsActive": "2018-2020",
+        "url": "https://www.pro-football-reference.com/players/B/BurnDe00.htm"
+      },
+      {
+        "name": "John Burrell",
+        "yearsActive": "1962-1967",
+        "url": "https://www.pro-football-reference.com/players/B/BurrJo00.htm"
+      },
+      {
+        "name": "Plaxico Burress",
+        "yearsActive": "2000-2012",
+        "url": "https://www.pro-football-reference.com/players/B/BurrPl00.htm"
+      },
+      {
+        "name": "Ken Burrough",
+        "yearsActive": "1970-1981",
+        "url": "https://www.pro-football-reference.com/players/B/BurrKe00.htm"
+      },
+      {
+        "name": "Ken Burrow",
+        "yearsActive": "1971-1975",
+        "url": "https://www.pro-football-reference.com/players/B/BurrKe01.htm"
+      },
+      {
+        "name": "Isaiah Burse",
+        "yearsActive": "2014-2016",
+        "url": "https://www.pro-football-reference.com/players/B/BursIs01.htm"
+      },
+      {
+        "name": "Deante Burton",
+        "yearsActive": "2018-2021",
+        "url": "https://www.pro-football-reference.com/players/B/BurtDe00.htm"
+      },
+      {
+        "name": "Jermaine Burton",
+        "yearsActive": "2024-2024",
+        "url": "https://www.pro-football-reference.com/players/B/BurtJe01.htm"
+      },
+      {
+        "name": "Keenan Burton",
+        "yearsActive": "2008-2009",
+        "url": "https://www.pro-football-reference.com/players/B/BurtKe00.htm"
+      },
+      {
+        "name": "Larry Burton",
+        "yearsActive": "1975-1979",
+        "url": "https://www.pro-football-reference.com/players/B/BurtLa00.htm"
+      },
+      {
+        "name": "Stephen Burton",
+        "yearsActive": "2011-2013",
+        "url": "https://www.pro-football-reference.com/players/B/BurtSt00.htm"
+      },
+      {
+        "name": "Brice Butler",
+        "yearsActive": "2013-2018",
+        "url": "https://www.pro-football-reference.com/players/B/ButlBr00.htm"
+      },
+      {
+        "name": "Deon Butler",
+        "yearsActive": "2009-2012",
+        "url": "https://www.pro-football-reference.com/players/B/ButlDe00.htm"
+      },
+      {
+        "name": "Hakeem Butler",
+        "yearsActive": "2020-2020",
+        "url": "https://www.pro-football-reference.com/players/B/ButlHa00.htm"
+      },
+      {
+        "name": "Jeremy Butler",
+        "yearsActive": "2015-2016",
+        "url": "https://www.pro-football-reference.com/players/B/ButlJe01.htm"
+      },
+      {
+        "name": "Jerry Butler",
+        "yearsActive": "1979-1986",
+        "url": "https://www.pro-football-reference.com/players/B/ButlJe00.htm"
+      },
+      {
+        "name": "Ray Butler",
+        "yearsActive": "1980-1988",
+        "url": "https://www.pro-football-reference.com/players/B/ButlRa00.htm"
+      },
+      {
+        "name": "Reggie Bynum",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/B/BynuRe20.htm"
+      },
+      {
+        "name": "Terrell Bynum",
+        "yearsActive": "2023-2023",
+        "url": "https://www.pro-football-reference.com/players/B/BynuTe00.htm"
+      },
+      {
+        "name": "Damiere Byrd",
+        "yearsActive": "2016-2023",
+        "url": "https://www.pro-football-reference.com/players/B/ByrdDa00.htm"
+      },
+      {
+        "name": "Isaac Byrd",
+        "yearsActive": "1997-2002",
+        "url": "https://www.pro-football-reference.com/players/B/ByrdIs00.htm"
+      },
+      {
+        "name": "LaRon Byrd",
+        "yearsActive": "2012-2014",
+        "url": "https://www.pro-football-reference.com/players/B/ByrdLa00.htm"
+      }
+    ]
+  },
+  "RB": {
+    "pos": "RB",
+    "players": [
+      {
+        "name": "Rick Badanjek",
+        "yearsActive": "1986-1988",
+        "url": "https://www.pro-football-reference.com/players/B/BadaRi00.htm"
+      },
+      {
+        "name": "Tyler Badie",
+        "yearsActive": "2022-2025",
+        "url": "https://www.pro-football-reference.com/players/B/BadiTy00.htm"
+      },
+      {
+        "name": "Clarence Bailey",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/B/BailCl20.htm"
+      },
+      {
+        "name": "Johnny Bailey",
+        "yearsActive": "1990-1995",
+        "url": "https://www.pro-football-reference.com/players/B/BailJo00.htm"
+      },
+      {
+        "name": "Mark Bailey",
+        "yearsActive": "1977-1978",
+        "url": "https://www.pro-football-reference.com/players/B/BailMa00.htm"
+      },
+      {
+        "name": "Teddy Bailey",
+        "yearsActive": "1967-1969",
+        "url": "https://www.pro-football-reference.com/players/B/BailTe20.htm"
+      },
+      {
+        "name": "Tom Bailey",
+        "yearsActive": "1971-1974",
+        "url": "https://www.pro-football-reference.com/players/B/BailTo00.htm"
+      },
+      {
+        "name": "Edwin Baker",
+        "yearsActive": "2013-2014",
+        "url": "https://www.pro-football-reference.com/players/B/BakeEd01.htm"
+      },
+      {
+        "name": "Tony Baker",
+        "yearsActive": "1968-1975",
+        "url": "https://www.pro-football-reference.com/players/B/BakeTo00.htm"
+      },
+      {
+        "name": "Tony Baker",
+        "yearsActive": "1986-1989",
+        "url": "https://www.pro-football-reference.com/players/B/BakeTo20.htm"
+      },
+      {
+        "name": "Randy Baldwin",
+        "yearsActive": "1991-1996",
+        "url": "https://www.pro-football-reference.com/players/B/BaldRa00.htm"
+      },
+      {
+        "name": "Eric Ball",
+        "yearsActive": "1989-1995",
+        "url": "https://www.pro-football-reference.com/players/B/BallEr00.htm"
+      },
+      {
+        "name": "Lance Ball",
+        "yearsActive": "2008-2012",
+        "url": "https://www.pro-football-reference.com/players/B/BallLa00.htm"
+      },
+      {
+        "name": "Montee Ball",
+        "yearsActive": "2013-2014",
+        "url": "https://www.pro-football-reference.com/players/B/BallMo00.htm"
+      },
+      {
+        "name": "Kalen Ballage",
+        "yearsActive": "2018-2021",
+        "url": "https://www.pro-football-reference.com/players/B/BallKa00.htm"
+      },
+      {
+        "name": "Vick Ballard",
+        "yearsActive": "2012-2013",
+        "url": "https://www.pro-football-reference.com/players/B/BallVi00.htm"
+      },
+      {
+        "name": "Pete Banaszak",
+        "yearsActive": "1966-1978",
+        "url": "https://www.pro-football-reference.com/players/B/BanaPe00.htm"
+      },
+      {
+        "name": "Chuck Banks",
+        "yearsActive": "1986-1987",
+        "url": "https://www.pro-football-reference.com/players/B/BankCh00.htm"
+      },
+      {
+        "name": "Estes Banks",
+        "yearsActive": "1967-1968",
+        "url": "https://www.pro-football-reference.com/players/B/BankEs00.htm"
+      },
+      {
+        "name": "Tavian Banks",
+        "yearsActive": "1998-1999",
+        "url": "https://www.pro-football-reference.com/players/B/BankTa00.htm"
+      },
+      {
+        "name": "Joe Banyard",
+        "yearsActive": "2013-2017",
+        "url": "https://www.pro-football-reference.com/players/B/BanyJo00.htm"
+      },
+      {
+        "name": "Kantroy Barber",
+        "yearsActive": "1999-1999",
+        "url": "https://www.pro-football-reference.com/players/B/BarbKa20.htm"
+      },
+      {
+        "name": "Marion Barber Jr.",
+        "yearsActive": "1982-1988",
+        "url": "https://www.pro-football-reference.com/players/B/BarbMa00.htm"
+      },
+      {
+        "name": "Marion Barber III",
+        "yearsActive": "2005-2011",
+        "url": "https://www.pro-football-reference.com/players/B/BarbMa01.htm"
+      },
+      {
+        "name": "Peyton Barber",
+        "yearsActive": "2016-2021",
+        "url": "https://www.pro-football-reference.com/players/B/BarbPe01.htm"
+      },
+      {
+        "name": "Tiki Barber",
+        "yearsActive": "1997-2006",
+        "url": "https://www.pro-football-reference.com/players/B/BarbTi00.htm"
+      },
+      {
+        "name": "Chris Barclay",
+        "yearsActive": "2007-2007",
+        "url": "https://www.pro-football-reference.com/players/B/BarcCh00.htm"
+      },
+      {
+        "name": "Jake Bargas",
+        "yearsActive": "2020-2021",
+        "url": "https://www.pro-football-reference.com/players/B/BargJa00.htm"
+      },
+      {
+        "name": "Saquon Barkley",
+        "yearsActive": "2018-2025",
+        "url": "https://www.pro-football-reference.com/players/B/BarkSa00.htm"
+      },
+      {
+        "name": "Kevan Barlow",
+        "yearsActive": "2001-2006",
+        "url": "https://www.pro-football-reference.com/players/B/BarlKe00.htm"
+      },
+      {
+        "name": "Kenjon Barner",
+        "yearsActive": "2013-2021",
+        "url": "https://www.pro-football-reference.com/players/B/BarnKe00.htm"
+      },
+      {
+        "name": "Larry Barnes",
+        "yearsActive": "1977-1979",
+        "url": "https://www.pro-football-reference.com/players/B/BarnLa00.htm"
+      },
+      {
+        "name": "Marlon Barnes",
+        "yearsActive": "2000-2000",
+        "url": "https://www.pro-football-reference.com/players/B/BarnMa00.htm"
+      },
+      {
+        "name": "Dave Barrett",
+        "yearsActive": "1982-1982",
+        "url": "https://www.pro-football-reference.com/players/B/BarrDa21.htm"
+      },
+      {
+        "name": "Tom Barrington",
+        "yearsActive": "1966-1970",
+        "url": "https://www.pro-football-reference.com/players/B/BarrTo00.htm"
+      },
+      {
+        "name": "Steve Bartalo",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/B/BartSt01.htm"
+      },
+      {
+        "name": "Michael Basnight",
+        "yearsActive": "1999-1999",
+        "url": "https://www.pro-football-reference.com/players/B/BasnMi00.htm"
+      },
+      {
+        "name": "Baron Batch",
+        "yearsActive": "2012-2012",
+        "url": "https://www.pro-football-reference.com/players/B/BatcBa00.htm"
+      },
+      {
+        "name": "Mario Bates",
+        "yearsActive": "1994-2000",
+        "url": "https://www.pro-football-reference.com/players/B/BateMa00.htm"
+      },
+      {
+        "name": "Michael Bates",
+        "yearsActive": "1993-2003",
+        "url": "https://www.pro-football-reference.com/players/B/BateMi00.htm"
+      },
+      {
+        "name": "Jackie Battle",
+        "yearsActive": "2007-2014",
+        "url": "https://www.pro-football-reference.com/players/B/BattJa00.htm"
+      },
+      {
+        "name": "Bobby Batton",
+        "yearsActive": "1980-1980",
+        "url": "https://www.pro-football-reference.com/players/B/BattBo20.htm"
+      },
+      {
+        "name": "Hank Bauer",
+        "yearsActive": "1977-1982",
+        "url": "https://www.pro-football-reference.com/players/B/BaueHa00.htm"
+      },
+      {
+        "name": "Nick Bawden",
+        "yearsActive": "2019-2023",
+        "url": "https://www.pro-football-reference.com/players/B/BawdNi00.htm"
+      },
+      {
+        "name": "Brad Baxter",
+        "yearsActive": "1989-1995",
+        "url": "https://www.pro-football-reference.com/players/B/BaxtBr00.htm"
+      },
+      {
+        "name": "Rick Bayless",
+        "yearsActive": "1989-1989",
+        "url": "https://www.pro-football-reference.com/players/B/BaylRi20.htm"
+      },
+      {
+        "name": "Bubba Bean",
+        "yearsActive": "1976-1979",
+        "url": "https://www.pro-football-reference.com/players/B/BeanBu00.htm"
+      },
+      {
+        "name": "Earl Beecham",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/B/BeecEa20.htm"
+      },
+      {
+        "name": "Gordon Bell",
+        "yearsActive": "1976-1978",
+        "url": "https://www.pro-football-reference.com/players/B/BellGo00.htm"
+      },
+      {
+        "name": "Greg Bell",
+        "yearsActive": "1984-1990",
+        "url": "https://www.pro-football-reference.com/players/B/BellGr00.htm"
+      },
+      {
+        "name": "Joique Bell",
+        "yearsActive": "2010-2016",
+        "url": "https://www.pro-football-reference.com/players/B/BellJo01.htm"
+      },
+      {
+        "name": "Kahlil Bell",
+        "yearsActive": "2009-2013",
+        "url": "https://www.pro-football-reference.com/players/B/BellKa00.htm"
+      },
+      {
+        "name": "Le'Veon Bell",
+        "yearsActive": "2013-2021",
+        "url": "https://www.pro-football-reference.com/players/B/BellLe00.htm"
+      },
+      {
+        "name": "Mike Bell",
+        "yearsActive": "2006-2010",
+        "url": "https://www.pro-football-reference.com/players/B/BellMi00.htm"
+      },
+      {
+        "name": "Nick Bell",
+        "yearsActive": "1991-1993",
+        "url": "https://www.pro-football-reference.com/players/B/BellNi00.htm"
+      },
+      {
+        "name": "Richard Bell",
+        "yearsActive": "1990-1990",
+        "url": "https://www.pro-football-reference.com/players/B/BellRi00.htm"
+      },
+      {
+        "name": "Rick Bell",
+        "yearsActive": "1983-1983",
+        "url": "https://www.pro-football-reference.com/players/B/BellRi20.htm"
+      },
+      {
+        "name": "Ricky Bell",
+        "yearsActive": "1977-1982",
+        "url": "https://www.pro-football-reference.com/players/B/BellRi01.htm"
+      },
+      {
+        "name": "Tatum Bell",
+        "yearsActive": "2004-2008",
+        "url": "https://www.pro-football-reference.com/players/B/BellTa00.htm"
+      },
+      {
+        "name": "William Bell",
+        "yearsActive": "1994-1996",
+        "url": "https://www.pro-football-reference.com/players/B/BellWi20.htm"
+      },
+      {
+        "name": "LeVante Bellamy",
+        "yearsActive": "2020-2020",
+        "url": "https://www.pro-football-reference.com/players/B/BellLe02.htm"
+      },
+      {
+        "name": "Horace Belton",
+        "yearsActive": "1978-1980",
+        "url": "https://www.pro-football-reference.com/players/B/BeltHo00.htm"
+      },
+      {
+        "name": "Willie Belton",
+        "yearsActive": "1971-1974",
+        "url": "https://www.pro-football-reference.com/players/B/BeltWi00.htm"
+      },
+      {
+        "name": "Carey Bender",
+        "yearsActive": "1996-1996",
+        "url": "https://www.pro-football-reference.com/players/B/BendCa20.htm"
+      },
+      {
+        "name": "Wes Bender",
+        "yearsActive": "1994-1997",
+        "url": "https://www.pro-football-reference.com/players/B/BendWe00.htm"
+      },
+      {
+        "name": "Eno Benjamin",
+        "yearsActive": "2021-2022",
+        "url": "https://www.pro-football-reference.com/players/B/BenjEn00.htm"
+      },
+      {
+        "name": "Ryan Benjamin",
+        "yearsActive": "1993-1993",
+        "url": "https://www.pro-football-reference.com/players/B/BenjRy20.htm"
+      },
+      {
+        "name": "Tony Benjamin",
+        "yearsActive": "1977-1979",
+        "url": "https://www.pro-football-reference.com/players/B/BenjTo00.htm"
+      },
+      {
+        "name": "Brandon Bennett",
+        "yearsActive": "1998-2004",
+        "url": "https://www.pro-football-reference.com/players/B/BennBr00.htm"
+      },
+      {
+        "name": "Donnell Bennett",
+        "yearsActive": "1994-2001",
+        "url": "https://www.pro-football-reference.com/players/B/BennDo00.htm"
+      },
+      {
+        "name": "Edgar Bennett",
+        "yearsActive": "1992-1999",
+        "url": "https://www.pro-football-reference.com/players/B/BennEd00.htm"
+      },
+      {
+        "name": "Michael Bennett",
+        "yearsActive": "2001-2010",
+        "url": "https://www.pro-football-reference.com/players/B/BennMi00.htm"
+      },
+      {
+        "name": "Sean Bennett",
+        "yearsActive": "1999-2002",
+        "url": "https://www.pro-football-reference.com/players/B/BennSe00.htm"
+      },
+      {
+        "name": "Woody Bennett",
+        "yearsActive": "1979-1988",
+        "url": "https://www.pro-football-reference.com/players/B/BennWo00.htm"
+      },
+      {
+        "name": "Cedric Benson",
+        "yearsActive": "2005-2012",
+        "url": "https://www.pro-football-reference.com/players/B/BensCe00.htm"
+      },
+      {
+        "name": "Trey Benson",
+        "yearsActive": "2024-2025",
+        "url": "https://www.pro-football-reference.com/players/B/BensTr01.htm"
+      },
+      {
+        "name": "Albert Bentley",
+        "yearsActive": "1985-1992",
+        "url": "https://www.pro-football-reference.com/players/B/BentAl00.htm"
+      },
+      {
+        "name": "Ulysses Bentley",
+        "yearsActive": "2025-2025",
+        "url": "https://www.pro-football-reference.com/players/B/BentUl00.htm"
+      },
+      {
+        "name": "Giovani Bernard",
+        "yearsActive": "2013-2022",
+        "url": "https://www.pro-football-reference.com/players/B/BernGi00.htm"
+      },
+      {
+        "name": "Karl Bernard",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/B/BernKa00.htm"
+      },
+      {
+        "name": "Rick Berns",
+        "yearsActive": "1979-1983",
+        "url": "https://www.pro-football-reference.com/players/B/BernRi00.htm"
+      },
+      {
+        "name": "Jim Bertelsen",
+        "yearsActive": "1972-1976",
+        "url": "https://www.pro-football-reference.com/players/B/BertJi00.htm"
+      },
+      {
+        "name": "Art Best",
+        "yearsActive": "1977-1980",
+        "url": "https://www.pro-football-reference.com/players/B/BestAr20.htm"
+      },
+      {
+        "name": "Jahvid Best",
+        "yearsActive": "2010-2011",
+        "url": "https://www.pro-football-reference.com/players/B/BestJa00.htm"
+      },
+      {
+        "name": "James Betterson",
+        "yearsActive": "1977-1978",
+        "url": "https://www.pro-football-reference.com/players/B/BettJa00.htm"
+      },
+      {
+        "name": "Jerome Bettis",
+        "yearsActive": "1993-2005",
+        "url": "https://www.pro-football-reference.com/players/B/BettJe00.htm"
+      },
+      {
+        "name": "Ladell Betts",
+        "yearsActive": "2002-2010",
+        "url": "https://www.pro-football-reference.com/players/B/BettLa00.htm"
+      },
+      {
+        "name": "Dwight Beverly",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/B/BeveDw20.htm"
+      },
+      {
+        "name": "Tim Biakabutuka",
+        "yearsActive": "1996-2001",
+        "url": "https://www.pro-football-reference.com/players/B/BiakTi00.htm"
+      },
+      {
+        "name": "Frank Bianchini",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/B/BianFr20.htm"
+      },
+      {
+        "name": "Kapri Bibbs",
+        "yearsActive": "2015-2018",
+        "url": "https://www.pro-football-reference.com/players/B/BibbKa00.htm"
+      },
+      {
+        "name": "Erik Bickerstaff",
+        "yearsActive": "2003-2003",
+        "url": "https://www.pro-football-reference.com/players/B/BickEr00.htm"
+      },
+      {
+        "name": "Eric Bieniemy",
+        "yearsActive": "1991-1999",
+        "url": "https://www.pro-football-reference.com/players/B/BienEr00.htm"
+      },
+      {
+        "name": "Tank Bigsby",
+        "yearsActive": "2023-2025",
+        "url": "https://www.pro-football-reference.com/players/B/BigsTa00.htm"
+      },
+      {
+        "name": "Hank Bjorklund",
+        "yearsActive": "1972-1974",
+        "url": "https://www.pro-football-reference.com/players/B/BjorHa00.htm"
+      },
+      {
+        "name": "James Black",
+        "yearsActive": "1984-1984",
+        "url": "https://www.pro-football-reference.com/players/B/BlacJa20.htm"
+      },
+      {
+        "name": "Raheem Blackshear",
+        "yearsActive": "2022-2024",
+        "url": "https://www.pro-football-reference.com/players/B/BlacRa00.htm"
+      },
+      {
+        "name": "Alois Blackwell",
+        "yearsActive": "1978-1979",
+        "url": "https://www.pro-football-reference.com/players/B/BlacAl20.htm"
+      },
+      {
+        "name": "Michael Blair",
+        "yearsActive": "1998-1998",
+        "url": "https://www.pro-football-reference.com/players/B/BlaiMi00.htm"
+      },
+      {
+        "name": "Ricky Blake",
+        "yearsActive": "1991-1991",
+        "url": "https://www.pro-football-reference.com/players/B/BlakRi00.htm"
+      },
+      {
+        "name": "Sid Blanks",
+        "yearsActive": "1964-1970",
+        "url": "https://www.pro-football-reference.com/players/B/BlanSi00.htm"
+      },
+      {
+        "name": "Khari Blasingame",
+        "yearsActive": "2019-2024",
+        "url": "https://www.pro-football-reference.com/players/B/BlasKh00.htm"
+      },
+      {
+        "name": "Derrick Blaylock",
+        "yearsActive": "2002-2006",
+        "url": "https://www.pro-football-reference.com/players/B/BlayDe00.htm"
+      },
+      {
+        "name": "Curtis Bledsoe",
+        "yearsActive": "1981-1982",
+        "url": "https://www.pro-football-reference.com/players/B/BledCu20.htm"
+      },
+      {
+        "name": "Rocky Bleier",
+        "yearsActive": "1968-1980",
+        "url": "https://www.pro-football-reference.com/players/B/BleiRo00.htm"
+      },
+      {
+        "name": "Dennis Bligen",
+        "yearsActive": "1984-1987",
+        "url": "https://www.pro-football-reference.com/players/B/BligDe00.htm"
+      },
+      {
+        "name": "Alvin Blount",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/B/BlouAl20.htm"
+      },
+      {
+        "name": "LeGarrette Blount",
+        "yearsActive": "2010-2018",
+        "url": "https://www.pro-football-reference.com/players/B/BlouLe00.htm"
+      },
+      {
+        "name": "Alfred Blue",
+        "yearsActive": "2014-2018",
+        "url": "https://www.pro-football-reference.com/players/B/BlueAl00.htm"
+      },
+      {
+        "name": "Jaydon Blue",
+        "yearsActive": "2025-2025",
+        "url": "https://www.pro-football-reference.com/players/B/BlueJa01.htm"
+      },
+      {
+        "name": "Ronnie Blye",
+        "yearsActive": "1968-1969",
+        "url": "https://www.pro-football-reference.com/players/B/BlyeRo00.htm"
+      },
+      {
+        "name": "Mack Boatner",
+        "yearsActive": "1986-1986",
+        "url": "https://www.pro-football-reference.com/players/B/BoatMa20.htm"
+      },
+      {
+        "name": "Tony Boddie",
+        "yearsActive": "1986-1987",
+        "url": "https://www.pro-football-reference.com/players/B/BoddTo20.htm"
+      },
+      {
+        "name": "Brandon Bolden",
+        "yearsActive": "2012-2023",
+        "url": "https://www.pro-football-reference.com/players/B/BoldBr00.htm"
+      },
+      {
+        "name": "Brock Bolen",
+        "yearsActive": "2009-2011",
+        "url": "https://www.pro-football-reference.com/players/B/BoleBr00.htm"
+      },
+      {
+        "name": "Andy Bolton",
+        "yearsActive": "1976-1978",
+        "url": "https://www.pro-football-reference.com/players/B/BoltAn00.htm"
+      },
+      {
+        "name": "Reggie Bonnafon",
+        "yearsActive": "2019-2022",
+        "url": "https://www.pro-football-reference.com/players/B/BonnRe00.htm"
+      },
+      {
+        "name": "Glen Bonner",
+        "yearsActive": "1974-1975",
+        "url": "https://www.pro-football-reference.com/players/B/BonnGl00.htm"
+      },
+      {
+        "name": "Devontae Booker",
+        "yearsActive": "2016-2021",
+        "url": "https://www.pro-football-reference.com/players/B/BookDe00.htm"
+      },
+      {
+        "name": "Lorenzo Booker",
+        "yearsActive": "2007-2011",
+        "url": "https://www.pro-football-reference.com/players/B/BookLo00.htm"
+      },
+      {
+        "name": "Greg Boone",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/B/BoonGr20.htm"
+      },
+      {
+        "name": "Mike Boone",
+        "yearsActive": "2018-2024",
+        "url": "https://www.pro-football-reference.com/players/B/BoonMi00.htm"
+      },
+      {
+        "name": "Emerson Boozer",
+        "yearsActive": "1966-1975",
+        "url": "https://www.pro-football-reference.com/players/B/BoozEm00.htm"
+      },
+      {
+        "name": "James Bostic",
+        "yearsActive": "1998-1999",
+        "url": "https://www.pro-football-reference.com/players/B/BostJa00.htm"
+      },
+      {
+        "name": "Lee Bouggess",
+        "yearsActive": "1970-1973",
+        "url": "https://www.pro-football-reference.com/players/B/BougLe00.htm"
+      },
+      {
+        "name": "Kevin Bouie",
+        "yearsActive": "1996-1997",
+        "url": "https://www.pro-football-reference.com/players/B/BouiKe20.htm"
+      },
+      {
+        "name": "R.J. Bowers",
+        "yearsActive": "2001-2003",
+        "url": "https://www.pro-football-reference.com/players/B/BoweRJ00.htm"
+      },
+      {
+        "name": "Larry Bowie",
+        "yearsActive": "1996-1999",
+        "url": "https://www.pro-football-reference.com/players/B/BowiLa00.htm"
+      },
+      {
+        "name": "Cory Boyd",
+        "yearsActive": "2008-2008",
+        "url": "https://www.pro-football-reference.com/players/B/BoydCo01.htm"
+      },
+      {
+        "name": "Greg Boykin",
+        "yearsActive": "1977-1978",
+        "url": "https://www.pro-football-reference.com/players/B/BoykGr00.htm"
+      },
+      {
+        "name": "Allen Bradford",
+        "yearsActive": "2011-2015",
+        "url": "https://www.pro-football-reference.com/players/B/BradAl00.htm"
+      },
+      {
+        "name": "Danny Bradley",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/B/BradDa21.htm"
+      },
+      {
+        "name": "Freddie Bradley",
+        "yearsActive": "1996-1996",
+        "url": "https://www.pro-football-reference.com/players/B/BradFr00.htm"
+      },
+      {
+        "name": "Ahmad Bradshaw",
+        "yearsActive": "2007-2015",
+        "url": "https://www.pro-football-reference.com/players/B/BradAh00.htm"
+      },
+      {
+        "name": "Darius Bradwell",
+        "yearsActive": "2020-2021",
+        "url": "https://www.pro-football-reference.com/players/B/BradDa00.htm"
+      },
+      {
+        "name": "Jamaal Branch",
+        "yearsActive": "2006-2007",
+        "url": "https://www.pro-football-reference.com/players/B/BranJa00.htm"
+      },
+      {
+        "name": "Reggie Branch",
+        "yearsActive": "1985-1989",
+        "url": "https://www.pro-football-reference.com/players/B/BranRe00.htm"
+      },
+      {
+        "name": "Jason Bratton",
+        "yearsActive": "1996-1996",
+        "url": "https://www.pro-football-reference.com/players/B/BratJa20.htm"
+      },
+      {
+        "name": "Mel Bratton",
+        "yearsActive": "1989-1990",
+        "url": "https://www.pro-football-reference.com/players/B/BratMe00.htm"
+      },
+      {
+        "name": "Jim Braxton",
+        "yearsActive": "1971-1978",
+        "url": "https://www.pro-football-reference.com/players/B/BraxJi00.htm"
+      },
+      {
+        "name": "Matt Breida",
+        "yearsActive": "2017-2023",
+        "url": "https://www.pro-football-reference.com/players/B/BreiMa00.htm"
+      },
+      {
+        "name": "Chris Brewer",
+        "yearsActive": "1984-1987",
+        "url": "https://www.pro-football-reference.com/players/B/BrewCh00.htm"
+      },
+      {
+        "name": "Dewell Brewer",
+        "yearsActive": "1994-1994",
+        "url": "https://www.pro-football-reference.com/players/B/BrewDe20.htm"
+      },
+      {
+        "name": "Leon Bright",
+        "yearsActive": "1981-1985",
+        "url": "https://www.pro-football-reference.com/players/B/BrigLe00.htm"
+      },
+      {
+        "name": "Gary Brightwell",
+        "yearsActive": "2021-2025",
+        "url": "https://www.pro-football-reference.com/players/B/BrigGa00.htm"
+      },
+      {
+        "name": "Curtis Brinkley",
+        "yearsActive": "2010-2012",
+        "url": "https://www.pro-football-reference.com/players/B/BrinCu00.htm"
+      },
+      {
+        "name": "Larry Brinson",
+        "yearsActive": "1977-1980",
+        "url": "https://www.pro-football-reference.com/players/B/BrinLa00.htm"
+      },
+      {
+        "name": "John Brockington",
+        "yearsActive": "1971-1977",
+        "url": "https://www.pro-football-reference.com/players/B/BrocJo00.htm"
+      },
+      {
+        "name": "Jason Brookins",
+        "yearsActive": "2001-2001",
+        "url": "https://www.pro-football-reference.com/players/B/BrooJa01.htm"
+      },
+      {
+        "name": "British Brooks",
+        "yearsActive": "2024-2025",
+        "url": "https://www.pro-football-reference.com/players/B/BrooBr01.htm"
+      },
+      {
+        "name": "Chris Brooks",
+        "yearsActive": "2023-2025",
+        "url": "https://www.pro-football-reference.com/players/B/BrooCh00.htm"
+      },
+      {
+        "name": "James Brooks",
+        "yearsActive": "1981-1992",
+        "url": "https://www.pro-football-reference.com/players/B/BrooJa00.htm"
+      },
+      {
+        "name": "Jonathon Brooks",
+        "yearsActive": "2024-2024",
+        "url": "https://www.pro-football-reference.com/players/B/BrooJo02.htm"
+      },
+      {
+        "name": "Reggie Brooks",
+        "yearsActive": "1993-1996",
+        "url": "https://www.pro-football-reference.com/players/B/BrooRe00.htm"
+      },
+      {
+        "name": "Tahj Brooks",
+        "yearsActive": "2025-2025",
+        "url": "https://www.pro-football-reference.com/players/B/BrooTa00.htm"
+      },
+      {
+        "name": "Tony Brooks",
+        "yearsActive": "1992-1992",
+        "url": "https://www.pro-football-reference.com/players/B/BrooTo21.htm"
+      },
+      {
+        "name": "Tony Brooks-James",
+        "yearsActive": "2019-2020",
+        "url": "https://www.pro-football-reference.com/players/B/BrooTo01.htm"
+      },
+      {
+        "name": "A.B. Brown",
+        "yearsActive": "1989-1992",
+        "url": "https://www.pro-football-reference.com/players/B/BrowAB00.htm"
+      },
+      {
+        "name": "Aaron Brown",
+        "yearsActive": "2009-2011",
+        "url": "https://www.pro-football-reference.com/players/B/BrowAa00.htm"
+      },
+      {
+        "name": "Andre Brown",
+        "yearsActive": "2010-2013",
+        "url": "https://www.pro-football-reference.com/players/B/BrowAn03.htm"
+      },
+      {
+        "name": "Bill Brown",
+        "yearsActive": "1961-1974",
+        "url": "https://www.pro-football-reference.com/players/B/BrowBi00.htm"
+      },
+      {
+        "name": "Brittain Brown",
+        "yearsActive": "2022-2025",
+        "url": "https://www.pro-football-reference.com/players/B/BrowBr06.htm"
+      },
+      {
+        "name": "Bryce Brown",
+        "yearsActive": "2012-2015",
+        "url": "https://www.pro-football-reference.com/players/B/BrowBr02.htm"
+      },
+      {
+        "name": "Charlie Brown",
+        "yearsActive": "1967-1968",
+        "url": "https://www.pro-football-reference.com/players/B/BrowCh02.htm"
+      },
+      {
+        "name": "Chase Brown",
+        "yearsActive": "2023-2025",
+        "url": "https://www.pro-football-reference.com/players/B/BrowCh10.htm"
+      },
+      {
+        "name": "Chris Brown",
+        "yearsActive": "2003-2009",
+        "url": "https://www.pro-football-reference.com/players/B/BrowCh03.htm"
+      },
+      {
+        "name": "Curtis Brown",
+        "yearsActive": "1977-1983",
+        "url": "https://www.pro-football-reference.com/players/B/BrowCu00.htm"
+      },
+      {
+        "name": "Dante Brown",
+        "yearsActive": "2004-2004",
+        "url": "https://www.pro-football-reference.com/players/B/BrowDa02.htm"
+      },
+      {
+        "name": "Dee Brown",
+        "yearsActive": "2002-2006",
+        "url": "https://www.pro-football-reference.com/players/B/BrowDe02.htm"
+      },
+      {
+        "name": "Derek Brown",
+        "yearsActive": "1993-1996",
+        "url": "https://www.pro-football-reference.com/players/B/BrowDe01.htm"
+      },
+      {
+        "name": "Donald Brown",
+        "yearsActive": "2009-2015",
+        "url": "https://www.pro-football-reference.com/players/B/BrowDo00.htm"
+      },
+      {
+        "name": "Gary Brown",
+        "yearsActive": "1991-1999",
+        "url": "https://www.pro-football-reference.com/players/B/BrowGa00.htm"
+      },
+      {
+        "name": "Gordon Brown",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/B/BrowGo20.htm"
+      },
+      {
+        "name": "Ivory Lee Brown",
+        "yearsActive": "1992-1992",
+        "url": "https://www.pro-football-reference.com/players/B/BrowIv00.htm"
+      },
+      {
+        "name": "Ken Brown",
+        "yearsActive": "1970-1975",
+        "url": "https://www.pro-football-reference.com/players/B/BrowKe00.htm"
+      },
+      {
+        "name": "Larry Brown",
+        "yearsActive": "1969-1976",
+        "url": "https://www.pro-football-reference.com/players/B/BrowLa01.htm"
+      },
+      {
+        "name": "Mack Brown",
+        "yearsActive": "2016-2017",
+        "url": "https://www.pro-football-reference.com/players/B/BrowMa02.htm"
+      },
+      {
+        "name": "Malcolm Brown",
+        "yearsActive": "2015-2022",
+        "url": "https://www.pro-football-reference.com/players/B/BrowMa03.htm"
+      },
+      {
+        "name": "Reggie Brown",
+        "yearsActive": "1982-1987",
+        "url": "https://www.pro-football-reference.com/players/B/BrowRe20.htm"
+      },
+      {
+        "name": "Reggie Brown",
+        "yearsActive": "1996-2000",
+        "url": "https://www.pro-football-reference.com/players/B/BrowRe00.htm"
+      },
+      {
+        "name": "Ronnie Brown",
+        "yearsActive": "2005-2014",
+        "url": "https://www.pro-football-reference.com/players/B/BrowRo05.htm"
+      },
+      {
+        "name": "Spencer Brown",
+        "yearsActive": "2021-2022",
+        "url": "https://www.pro-football-reference.com/players/B/BrowSp01.htm"
+      },
+      {
+        "name": "Ted Brown",
+        "yearsActive": "1979-1986",
+        "url": "https://www.pro-football-reference.com/players/B/BrowTe00.htm"
+      },
+      {
+        "name": "Theotis Brown",
+        "yearsActive": "1979-1984",
+        "url": "https://www.pro-football-reference.com/players/B/BrowTh00.htm"
+      },
+      {
+        "name": "Timmy Brown",
+        "yearsActive": "1959-1968",
+        "url": "https://www.pro-football-reference.com/players/B/BrowTi01.htm"
+      },
+      {
+        "name": "Tom Brown",
+        "yearsActive": "1987-1989",
+        "url": "https://www.pro-football-reference.com/players/B/BrowTo00.htm"
+      },
+      {
+        "name": "Jim Browne",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/B/BrowJi20.htm"
+      },
+      {
+        "name": "Jim Brumfield",
+        "yearsActive": "1971-1971",
+        "url": "https://www.pro-football-reference.com/players/B/BrumJi20.htm"
+      },
+      {
+        "name": "Bob Brunet",
+        "yearsActive": "1968-1977",
+        "url": "https://www.pro-football-reference.com/players/B/BrunBo00.htm"
+      },
+      {
+        "name": "Mike Brunson",
+        "yearsActive": "1970-1970",
+        "url": "https://www.pro-football-reference.com/players/B/BrunMi00.htm"
+      },
+      {
+        "name": "Beno Bryant",
+        "yearsActive": "1994-1994",
+        "url": "https://www.pro-football-reference.com/players/B/BryaBe20.htm"
+      },
+      {
+        "name": "Charlie Bryant",
+        "yearsActive": "1966-1969",
+        "url": "https://www.pro-football-reference.com/players/B/BryaCh00.htm"
+      },
+      {
+        "name": "Cullen Bryant",
+        "yearsActive": "1973-1987",
+        "url": "https://www.pro-football-reference.com/players/B/BryaCu00.htm"
+      },
+      {
+        "name": "Kelvin Bryant",
+        "yearsActive": "1986-1990",
+        "url": "https://www.pro-football-reference.com/players/B/BryaKe00.htm"
+      },
+      {
+        "name": "Shawn Bryson",
+        "yearsActive": "2000-2006",
+        "url": "https://www.pro-football-reference.com/players/B/BrysSh00.htm"
+      },
+      {
+        "name": "Correll Buckhalter",
+        "yearsActive": "2001-2010",
+        "url": "https://www.pro-football-reference.com/players/B/BuckCo00.htm"
+      },
+      {
+        "name": "Eldra Buckley",
+        "yearsActive": "2009-2011",
+        "url": "https://www.pro-football-reference.com/players/B/BuckEl00.htm"
+      },
+      {
+        "name": "Norm Bulaich",
+        "yearsActive": "1970-1979",
+        "url": "https://www.pro-football-reference.com/players/B/BulaNo00.htm"
+      },
+      {
+        "name": "Ronnie Bull",
+        "yearsActive": "1962-1971",
+        "url": "https://www.pro-football-reference.com/players/B/BullRo00.htm"
+      },
+      {
+        "name": "Joe Burke",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/B/BurkJo20.htm"
+      },
+      {
+        "name": "Rex Burkhead",
+        "yearsActive": "2013-2022",
+        "url": "https://www.pro-football-reference.com/players/B/BurkRe00.htm"
+      },
+      {
+        "name": "Brandon Burks",
+        "yearsActive": "2016-2016",
+        "url": "https://www.pro-football-reference.com/players/B/BurkBr00.htm"
+      },
+      {
+        "name": "Bobby Burnett",
+        "yearsActive": "1966-1969",
+        "url": "https://www.pro-football-reference.com/players/B/BurnBo01.htm"
+      },
+      {
+        "name": "Jason Burns",
+        "yearsActive": "1995-1995",
+        "url": "https://www.pro-football-reference.com/players/B/BurnJa20.htm"
+      },
+      {
+        "name": "Joe Burns",
+        "yearsActive": "2002-2005",
+        "url": "https://www.pro-football-reference.com/players/B/BurnJo00.htm"
+      },
+      {
+        "name": "Leon Burns",
+        "yearsActive": "1971-1972",
+        "url": "https://www.pro-football-reference.com/players/B/BurnLe00.htm"
+      },
+      {
+        "name": "Robert Burns",
+        "yearsActive": "1974-1974",
+        "url": "https://www.pro-football-reference.com/players/B/BurnBo00.htm"
+      },
+      {
+        "name": "Tony Burse",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/B/BursTo20.htm"
+      },
+      {
+        "name": "Michael Bush",
+        "yearsActive": "2008-2013",
+        "url": "https://www.pro-football-reference.com/players/B/BushMi00.htm"
+      },
+      {
+        "name": "Reggie Bush",
+        "yearsActive": "2006-2016",
+        "url": "https://www.pro-football-reference.com/players/B/BushRe00.htm"
+      },
+      {
+        "name": "Dexter Bussey",
+        "yearsActive": "1974-1984",
+        "url": "https://www.pro-football-reference.com/players/B/BussDe00.htm"
+      },
+      {
+        "name": "Bill Butler",
+        "yearsActive": "1972-1974",
+        "url": "https://www.pro-football-reference.com/players/B/ButlBi00.htm"
+      },
+      {
+        "name": "Cannonball Butler",
+        "yearsActive": "1965-1972",
+        "url": "https://www.pro-football-reference.com/players/B/ButlCa00.htm"
+      },
+      {
+        "name": "Jerry Butler",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/B/ButlJe21.htm"
+      },
+      {
+        "name": "Terry Butler",
+        "yearsActive": "2005-2005",
+        "url": "https://www.pro-football-reference.com/players/B/ButlTe20.htm"
+      },
+      {
+        "name": "Marion Butts",
+        "yearsActive": "1989-1995",
+        "url": "https://www.pro-football-reference.com/players/B/ButtMa00.htm"
+      },
+      {
+        "name": "Butler By'not'e",
+        "yearsActive": "1994-1995",
+        "url": "https://www.pro-football-reference.com/players/B/BynoBu20.htm"
+      },
+      {
+        "name": "Earnest Byner",
+        "yearsActive": "1984-1997",
+        "url": "https://www.pro-football-reference.com/players/B/ByneEa00.htm"
+      },
+      {
+        "name": "Kenny Bynum",
+        "yearsActive": "1997-2000",
+        "url": "https://www.pro-football-reference.com/players/B/BynuKe00.htm"
+      },
+      {
+        "name": "Carl Byrum",
+        "yearsActive": "1986-1988",
+        "url": "https://www.pro-football-reference.com/players/B/ByruCa00.htm"
+      }
+    ]
+  },
+  "QB": {
+    "pos": "QB",
+    "players": [
+      {
+        "name": "Richard Badar",
+        "yearsActive": "1967-1967",
+        "url": "https://www.pro-football-reference.com/players/B/BadaRi20.htm"
+      },
+      {
+        "name": "Tyson Bagent",
+        "yearsActive": "2023-2025",
+        "url": "https://www.pro-football-reference.com/players/B/BageTy00.htm"
+      },
+      {
+        "name": "Ed Baker",
+        "yearsActive": "1972-1972",
+        "url": "https://www.pro-football-reference.com/players/B/BakeEd00.htm"
+      },
+      {
+        "name": "Terry Baker",
+        "yearsActive": "1963-1965",
+        "url": "https://www.pro-football-reference.com/players/B/BakeTe00.htm"
+      },
+      {
+        "name": "Tony Banks",
+        "yearsActive": "1996-2005",
+        "url": "https://www.pro-football-reference.com/players/B/BankTo00.htm"
+      },
+      {
+        "name": "Matt Barkley",
+        "yearsActive": "2013-2023",
+        "url": "https://www.pro-football-reference.com/players/B/BarkMa00.htm"
+      },
+      {
+        "name": "Joe Barnes",
+        "yearsActive": "1974-1974",
+        "url": "https://www.pro-football-reference.com/players/B/BarnJo01.htm"
+      },
+      {
+        "name": "Pat Barnes",
+        "yearsActive": "1999-1999",
+        "url": "https://www.pro-football-reference.com/players/B/BarnPa20.htm"
+      },
+      {
+        "name": "Dave Barr",
+        "yearsActive": "1995-1995",
+        "url": "https://www.pro-football-reference.com/players/B/BarrDa20.htm"
+      },
+      {
+        "name": "Richard Bartel",
+        "yearsActive": "2010-2011",
+        "url": "https://www.pro-football-reference.com/players/B/BartRi00.htm"
+      },
+      {
+        "name": "Steve Bartkowski",
+        "yearsActive": "1975-1986",
+        "url": "https://www.pro-football-reference.com/players/B/BartSt00.htm"
+      },
+      {
+        "name": "Greg Barton",
+        "yearsActive": "1969-1969",
+        "url": "https://www.pro-football-reference.com/players/B/BartGr20.htm"
+      },
+      {
+        "name": "Brett Basanez",
+        "yearsActive": "2006-2006",
+        "url": "https://www.pro-football-reference.com/players/B/BasaBr00.htm"
+      },
+      {
+        "name": "Charlie Batch",
+        "yearsActive": "1998-2012",
+        "url": "https://www.pro-football-reference.com/players/B/BatcCh00.htm"
+      },
+      {
+        "name": "C.J. Beathard",
+        "yearsActive": "2017-2023",
+        "url": "https://www.pro-football-reference.com/players/B/BeatC.00.htm"
+      },
+      {
+        "name": "Pete Beathard",
+        "yearsActive": "1964-1973",
+        "url": "https://www.pro-football-reference.com/players/B/BeatPe00.htm"
+      },
+      {
+        "name": "Gary Beban",
+        "yearsActive": "1968-1969",
+        "url": "https://www.pro-football-reference.com/players/B/BebaGa00.htm"
+      },
+      {
+        "name": "John Beck",
+        "yearsActive": "2007-2011",
+        "url": "https://www.pro-football-reference.com/players/B/BeckJo00.htm"
+      },
+      {
+        "name": "Kerwin Bell",
+        "yearsActive": "1996-1996",
+        "url": "https://www.pro-football-reference.com/players/B/BellKe00.htm"
+      },
+      {
+        "name": "Guy Benjamin",
+        "yearsActive": "1978-1983",
+        "url": "https://www.pro-football-reference.com/players/B/BenjGu00.htm"
+      },
+      {
+        "name": "Kurt Benkert",
+        "yearsActive": "2021-2021",
+        "url": "https://www.pro-football-reference.com/players/B/BenkKu01.htm"
+      },
+      {
+        "name": "Fred Benners",
+        "yearsActive": "1952-1952",
+        "url": "https://www.pro-football-reference.com/players/B/BennFr00.htm"
+      },
+      {
+        "name": "Ben Bennett",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/B/BennBe20.htm"
+      },
+      {
+        "name": "Brock Berlin",
+        "yearsActive": "2007-2008",
+        "url": "https://www.pro-football-reference.com/players/B/BerlBr00.htm"
+      },
+      {
+        "name": "Bob Berry",
+        "yearsActive": "1965-1975",
+        "url": "https://www.pro-football-reference.com/players/B/BerrBo00.htm"
+      },
+      {
+        "name": "Angelo Bertelli",
+        "yearsActive": "1946-1948",
+        "url": "https://www.pro-football-reference.com/players/B/BertAn20.htm"
+      },
+      {
+        "name": "Steve Beuerlein",
+        "yearsActive": "1988-2003",
+        "url": "https://www.pro-football-reference.com/players/B/BeueSt00.htm"
+      },
+      {
+        "name": "Michael Bishop",
+        "yearsActive": "2000-2000",
+        "url": "https://www.pro-football-reference.com/players/B/BishMi00.htm"
+      },
+      {
+        "name": "Todd Blackledge",
+        "yearsActive": "1983-1989",
+        "url": "https://www.pro-football-reference.com/players/B/BlacTo00.htm"
+      },
+      {
+        "name": "Jeff Blake",
+        "yearsActive": "1992-2005",
+        "url": "https://www.pro-football-reference.com/players/B/BlakJe00.htm"
+      },
+      {
+        "name": "George Blanda",
+        "yearsActive": "1949-1975",
+        "url": "https://www.pro-football-reference.com/players/B/BlanGe00.htm"
+      },
+      {
+        "name": "Drew Bledsoe",
+        "yearsActive": "1993-2006",
+        "url": "https://www.pro-football-reference.com/players/B/BledDr00.htm"
+      },
+      {
+        "name": "Bob Bleier",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/B/BleiBo20.htm"
+      },
+      {
+        "name": "David Blough",
+        "yearsActive": "2019-2022",
+        "url": "https://www.pro-football-reference.com/players/B/BlouDa00.htm"
+      },
+      {
+        "name": "Ed Blount",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/B/BlouEd20.htm"
+      },
+      {
+        "name": "Jeb Blount",
+        "yearsActive": "1977-1977",
+        "url": "https://www.pro-football-reference.com/players/B/BlouJe00.htm"
+      },
+      {
+        "name": "Matt Blundin",
+        "yearsActive": "1993-1997",
+        "url": "https://www.pro-football-reference.com/players/B/BlunMa00.htm"
+      },
+      {
+        "name": "Kyle Boller",
+        "yearsActive": "2003-2011",
+        "url": "https://www.pro-football-reference.com/players/B/BollKy00.htm"
+      },
+      {
+        "name": "Brooks Bollinger",
+        "yearsActive": "2004-2008",
+        "url": "https://www.pro-football-reference.com/players/B/BollBr00.htm"
+      },
+      {
+        "name": "Steve Bono",
+        "yearsActive": "1985-1999",
+        "url": "https://www.pro-football-reference.com/players/B/BonoSt00.htm"
+      },
+      {
+        "name": "Ian Book",
+        "yearsActive": "2021-2021",
+        "url": "https://www.pro-football-reference.com/players/B/BookIa00.htm"
+      },
+      {
+        "name": "Blake Bortles",
+        "yearsActive": "2014-2019",
+        "url": "https://www.pro-football-reference.com/players/B/BortBl00.htm"
+      },
+      {
+        "name": "John Borton",
+        "yearsActive": "1957-1957",
+        "url": "https://www.pro-football-reference.com/players/B/BortJo20.htm"
+      },
+      {
+        "name": "Mike Boryla",
+        "yearsActive": "1974-1978",
+        "url": "https://www.pro-football-reference.com/players/B/BoryMi00.htm"
+      },
+      {
+        "name": "Todd Bouman",
+        "yearsActive": "2001-2010",
+        "url": "https://www.pro-football-reference.com/players/B/BoumTo00.htm"
+      },
+      {
+        "name": "Trevone Boykin",
+        "yearsActive": "2016-2016",
+        "url": "https://www.pro-football-reference.com/players/B/BoykTr00.htm"
+      },
+      {
+        "name": "Tim Boyle",
+        "yearsActive": "2019-2024",
+        "url": "https://www.pro-football-reference.com/players/B/BoylTi00.htm"
+      },
+      {
+        "name": "Charlie Brackins",
+        "yearsActive": "1955-1955",
+        "url": "https://www.pro-football-reference.com/players/B/BracCh20.htm"
+      },
+      {
+        "name": "Sam Bradford",
+        "yearsActive": "2010-2018",
+        "url": "https://www.pro-football-reference.com/players/B/BradSa00.htm"
+      },
+      {
+        "name": "Steve Bradley",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/B/BradSt20.htm"
+      },
+      {
+        "name": "Craig Bradshaw",
+        "yearsActive": "1980-1980",
+        "url": "https://www.pro-football-reference.com/players/B/BradCr20.htm"
+      },
+      {
+        "name": "Terry Bradshaw",
+        "yearsActive": "1970-1983",
+        "url": "https://www.pro-football-reference.com/players/B/BradTe00.htm"
+      },
+      {
+        "name": "Tom Brady",
+        "yearsActive": "2000-2022",
+        "url": "https://www.pro-football-reference.com/players/B/BradTo00.htm"
+      },
+      {
+        "name": "Tom Brandstater",
+        "yearsActive": "2011-2011",
+        "url": "https://www.pro-football-reference.com/players/B/BranTo00.htm"
+      },
+      {
+        "name": "Zeke Bratkowski",
+        "yearsActive": "1954-1971",
+        "url": "https://www.pro-football-reference.com/players/B/BratZe00.htm"
+      },
+      {
+        "name": "Tyler Bray",
+        "yearsActive": "2017-2020",
+        "url": "https://www.pro-football-reference.com/players/B/BrayTy00.htm"
+      },
+      {
+        "name": "Don Breaux",
+        "yearsActive": "1963-1965",
+        "url": "https://www.pro-football-reference.com/players/B/BreaDo00.htm"
+      },
+      {
+        "name": "Adrian Breen",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/B/BreeAd20.htm"
+      },
+      {
+        "name": "Drew Brees",
+        "yearsActive": "2001-2020",
+        "url": "https://www.pro-football-reference.com/players/B/BreeDr00.htm"
+      },
+      {
+        "name": "Teddy Bridgewater",
+        "yearsActive": "2014-2025",
+        "url": "https://www.pro-football-reference.com/players/B/BridTe00.htm"
+      },
+      {
+        "name": "Walter Briggs",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/B/BrigWa20.htm"
+      },
+      {
+        "name": "Jacoby Brissett",
+        "yearsActive": "2016-2025",
+        "url": "https://www.pro-football-reference.com/players/B/BrisJa00.htm"
+      },
+      {
+        "name": "Bubby Brister",
+        "yearsActive": "1986-2000",
+        "url": "https://www.pro-football-reference.com/players/B/BrisBu00.htm"
+      },
+      {
+        "name": "Jon Brittenum",
+        "yearsActive": "1968-1968",
+        "url": "https://www.pro-football-reference.com/players/B/BritJo00.htm"
+      },
+      {
+        "name": "Dieter Brock",
+        "yearsActive": "1985-1985",
+        "url": "https://www.pro-football-reference.com/players/B/BrocDi00.htm"
+      },
+      {
+        "name": "Bob Brodhead",
+        "yearsActive": "1960-1960",
+        "url": "https://www.pro-football-reference.com/players/B/BrodBo00.htm"
+      },
+      {
+        "name": "John Brodie",
+        "yearsActive": "1957-1973",
+        "url": "https://www.pro-football-reference.com/players/B/BrodJo00.htm"
+      },
+      {
+        "name": "Brian Brohm",
+        "yearsActive": "2009-2010",
+        "url": "https://www.pro-football-reference.com/players/B/BrohBr00.htm"
+      },
+      {
+        "name": "Jeff Brohm",
+        "yearsActive": "1996-1997",
+        "url": "https://www.pro-football-reference.com/players/B/BrohJe00.htm"
+      },
+      {
+        "name": "Aaron Brooks",
+        "yearsActive": "2000-2006",
+        "url": "https://www.pro-football-reference.com/players/B/BrooAa00.htm"
+      },
+      {
+        "name": "Max Brosmer",
+        "yearsActive": "2025-2025",
+        "url": "https://www.pro-football-reference.com/players/B/BrosMa00.htm"
+      },
+      {
+        "name": "Anthony Brown",
+        "yearsActive": "2022-2022",
+        "url": "https://www.pro-football-reference.com/players/B/BrowAn06.htm"
+      },
+      {
+        "name": "Carlos Brown",
+        "yearsActive": "1975-1976",
+        "url": "https://www.pro-football-reference.com/players/B/BrowCa00.htm"
+      },
+      {
+        "name": "Dave Brown",
+        "yearsActive": "1992-2001",
+        "url": "https://www.pro-football-reference.com/players/B/BrowDa00.htm"
+      },
+      {
+        "name": "Ed Brown",
+        "yearsActive": "1954-1965",
+        "url": "https://www.pro-football-reference.com/players/B/BrowEd01.htm"
+      },
+      {
+        "name": "Levi Brown",
+        "yearsActive": "2010-2010",
+        "url": "https://www.pro-football-reference.com/players/B/BrowLe00.htm"
+      },
+      {
+        "name": "Travis Brown",
+        "yearsActive": "2000-2003",
+        "url": "https://www.pro-football-reference.com/players/B/BrowTr01.htm"
+      },
+      {
+        "name": "Jake Browning",
+        "yearsActive": "2023-2025",
+        "url": "https://www.pro-football-reference.com/players/B/BrowJa08.htm"
+      },
+      {
+        "name": "Mark Brunell",
+        "yearsActive": "1994-2011",
+        "url": "https://www.pro-football-reference.com/players/B/BrunMa00.htm"
+      },
+      {
+        "name": "Scott Brunner",
+        "yearsActive": "1980-1985",
+        "url": "https://www.pro-football-reference.com/players/B/BrunSc00.htm"
+      },
+      {
+        "name": "Mike Buck",
+        "yearsActive": "1991-1995",
+        "url": "https://www.pro-football-reference.com/players/B/BuckMi00.htm"
+      },
+      {
+        "name": "Shane Buechele",
+        "yearsActive": "2025-2025",
+        "url": "https://www.pro-football-reference.com/players/B/BuecSh00.htm"
+      },
+      {
+        "name": "Rudy Bukich",
+        "yearsActive": "1953-1968",
+        "url": "https://www.pro-football-reference.com/players/B/BukiRu00.htm"
+      },
+      {
+        "name": "Marc Bulger",
+        "yearsActive": "2002-2009",
+        "url": "https://www.pro-football-reference.com/players/B/BulgMa00.htm"
+      },
+      {
+        "name": "Scott Bull",
+        "yearsActive": "1976-1978",
+        "url": "https://www.pro-football-reference.com/players/B/BullSc00.htm"
+      },
+      {
+        "name": "Adrian Burk",
+        "yearsActive": "1950-1956",
+        "url": "https://www.pro-football-reference.com/players/B/BurkAd00.htm"
+      },
+      {
+        "name": "Ed Burns",
+        "yearsActive": "1979-1980",
+        "url": "https://www.pro-football-reference.com/players/B/BurnEd20.htm"
+      },
+      {
+        "name": "Henry Burris",
+        "yearsActive": "2002-2002",
+        "url": "https://www.pro-football-reference.com/players/B/BurrHe00.htm"
+      },
+      {
+        "name": "Joe Burrow",
+        "yearsActive": "2020-2025",
+        "url": "https://www.pro-football-reference.com/players/B/BurrJo01.htm"
+      },
+      {
+        "name": "Mike Busch",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/B/BuscMi20.htm"
+      },
+      {
+        "name": "Young Bussey",
+        "yearsActive": "1941-1941",
+        "url": "https://www.pro-football-reference.com/players/B/BussYo20.htm"
+      }
+    ]
+  },
+  "FB": {
+    "pos": "FB",
+    "players": [
+      {
+        "name": "Ken Bahnsen",
+        "yearsActive": "1953-1953",
+        "url": "https://www.pro-football-reference.com/players/B/BahnKe00.htm"
+      },
+      {
+        "name": "Art Baker",
+        "yearsActive": "1961-1962",
+        "url": "https://www.pro-football-reference.com/players/B/BakeAr00.htm"
+      },
+      {
+        "name": "Bob Baldwin",
+        "yearsActive": "1966-1966",
+        "url": "https://www.pro-football-reference.com/players/B/BaldBo20.htm"
+      },
+      {
+        "name": "Darian Barnes",
+        "yearsActive": "2002-2008",
+        "url": "https://www.pro-football-reference.com/players/B/BarnDa00.htm"
+      },
+      {
+        "name": "Larry Barnes",
+        "yearsActive": "1957-1960",
+        "url": "https://www.pro-football-reference.com/players/B/BarnLa20.htm"
+      },
+      {
+        "name": "Eddie Barnikow",
+        "yearsActive": "1926-1926",
+        "url": "https://www.pro-football-reference.com/players/B/BarnEd20.htm"
+      },
+      {
+        "name": "John Barsha",
+        "yearsActive": "1920-1920",
+        "url": "https://www.pro-football-reference.com/players/B/BarsJo20.htm"
+      },
+      {
+        "name": "Sam Bartholomew",
+        "yearsActive": "1941-1941",
+        "url": "https://www.pro-football-reference.com/players/B/BartSa20.htm"
+      },
+      {
+        "name": "Maurice Bassett",
+        "yearsActive": "1954-1956",
+        "url": "https://www.pro-football-reference.com/players/B/BassMo00.htm"
+      },
+      {
+        "name": "Pat Batten",
+        "yearsActive": "1964-1964",
+        "url": "https://www.pro-football-reference.com/players/B/BattPa20.htm"
+      },
+      {
+        "name": "Jarrod Baxter",
+        "yearsActive": "2002-2005",
+        "url": "https://www.pro-football-reference.com/players/B/BaxtJa00.htm"
+      },
+      {
+        "name": "Fred Beasley",
+        "yearsActive": "1998-2005",
+        "url": "https://www.pro-football-reference.com/players/B/BeasFr00.htm"
+      },
+      {
+        "name": "Steve Belichick",
+        "yearsActive": "1941-1941",
+        "url": "https://www.pro-football-reference.com/players/B/BeliSt20.htm"
+      },
+      {
+        "name": "Jim Bertoglio",
+        "yearsActive": "1926-1926",
+        "url": "https://www.pro-football-reference.com/players/B/BertJi20.htm"
+      },
+      {
+        "name": "John Bettridge",
+        "yearsActive": "1937-1937",
+        "url": "https://www.pro-football-reference.com/players/B/BettJo20.htm"
+      },
+      {
+        "name": "Stub Blackman",
+        "yearsActive": "1930-1930",
+        "url": "https://www.pro-football-reference.com/players/B/BlacSt21.htm"
+      },
+      {
+        "name": "Jim Blumenstock",
+        "yearsActive": "1947-1947",
+        "url": "https://www.pro-football-reference.com/players/B/BlumJi20.htm"
+      },
+      {
+        "name": "Ping Bodie",
+        "yearsActive": "1921-1921",
+        "url": "https://www.pro-football-reference.com/players/B/BodiPi20.htm"
+      },
+      {
+        "name": "George Bogue",
+        "yearsActive": "1930-1930",
+        "url": "https://www.pro-football-reference.com/players/B/BoguGe20.htm"
+      },
+      {
+        "name": "Tommy Bohanon",
+        "yearsActive": "2013-2018",
+        "url": "https://www.pro-football-reference.com/players/B/BohaTo00.htm"
+      },
+      {
+        "name": "George Bolan",
+        "yearsActive": "1921-1924",
+        "url": "https://www.pro-football-reference.com/players/B/BolaGe20.htm"
+      },
+      {
+        "name": "Bob Books",
+        "yearsActive": "1926-1926",
+        "url": "https://www.pro-football-reference.com/players/B/BookBo20.htm"
+      },
+      {
+        "name": "Don Bosseler",
+        "yearsActive": "1957-1964",
+        "url": "https://www.pro-football-reference.com/players/B/BossDo00.htm"
+      },
+      {
+        "name": "Bill Bowman",
+        "yearsActive": "1954-1957",
+        "url": "https://www.pro-football-reference.com/players/B/BowmBi00.htm"
+      },
+      {
+        "name": "Hezekiah Braxton",
+        "yearsActive": "1962-1963",
+        "url": "https://www.pro-football-reference.com/players/B/BraxHe00.htm"
+      },
+      {
+        "name": "John Brewer",
+        "yearsActive": "1952-1953",
+        "url": "https://www.pro-football-reference.com/players/B/BrewJo21.htm"
+      },
+      {
+        "name": "Bob Briggs",
+        "yearsActive": "1965-1965",
+        "url": "https://www.pro-football-reference.com/players/B/BrigBo00.htm"
+      },
+      {
+        "name": "J.W. Brodnax",
+        "yearsActive": "1960-1960",
+        "url": "https://www.pro-football-reference.com/players/B/BrodJ.00.htm"
+      },
+      {
+        "name": "Bob Brooks",
+        "yearsActive": "1961-1961",
+        "url": "https://www.pro-football-reference.com/players/B/BrooBo00.htm"
+      },
+      {
+        "name": "Nehemiah Broughton",
+        "yearsActive": "2005-2006",
+        "url": "https://www.pro-football-reference.com/players/B/BrouNe00.htm"
+      },
+      {
+        "name": "Jim Brown",
+        "yearsActive": "1957-1965",
+        "url": "https://www.pro-football-reference.com/players/B/BrowJi00.htm"
+      },
+      {
+        "name": "Les Bruckner",
+        "yearsActive": "1945-1945",
+        "url": "https://www.pro-football-reference.com/players/B/BrucLe20.htm"
+      },
+      {
+        "name": "Fred Bukaty",
+        "yearsActive": "1961-1961",
+        "url": "https://www.pro-football-reference.com/players/B/BukaFr00.htm"
+      },
+      {
+        "name": "Jarrod Bunch",
+        "yearsActive": "1991-1994",
+        "url": "https://www.pro-football-reference.com/players/B/BuncJa00.htm"
+      },
+      {
+        "name": "Michael Burton",
+        "yearsActive": "2015-2024",
+        "url": "https://www.pro-football-reference.com/players/B/BurtMi00.htm"
+      }
+    ]
+  }
+}

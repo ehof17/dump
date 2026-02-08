@@ -1,0 +1,3357 @@
+{
+  "QB": {
+    "pos": "QB",
+    "players": [
+      {
+        "name": "Tony Sacca",
+        "yearsActive": "1992-1992",
+        "url": "https://www.pro-football-reference.com/players/S/SaccTo00.htm"
+      },
+      {
+        "name": "Nick Sacrinty",
+        "yearsActive": "1947-1947",
+        "url": "https://www.pro-football-reference.com/players/S/SacrNi20.htm"
+      },
+      {
+        "name": "Sean Salisbury",
+        "yearsActive": "1987-1996",
+        "url": "https://www.pro-football-reference.com/players/S/SaliSe00.htm"
+      },
+      {
+        "name": "Mark Sanchez",
+        "yearsActive": "2009-2018",
+        "url": "https://www.pro-football-reference.com/players/S/SancMa00.htm"
+      },
+      {
+        "name": "Shedeur Sanders",
+        "yearsActive": "2025-2025",
+        "url": "https://www.pro-football-reference.com/players/S/SandSh00.htm"
+      },
+      {
+        "name": "Frank Santora",
+        "yearsActive": "1944-1944",
+        "url": "https://www.pro-football-reference.com/players/S/SantFr20.htm"
+      },
+      {
+        "name": "Charley Sarratt",
+        "yearsActive": "1948-1948",
+        "url": "https://www.pro-football-reference.com/players/S/SarrCh20.htm"
+      },
+      {
+        "name": "Cory Sauter",
+        "yearsActive": "2002-2002",
+        "url": "https://www.pro-football-reference.com/players/S/SautCo00.htm"
+      },
+      {
+        "name": "Tom Savage",
+        "yearsActive": "2014-2017",
+        "url": "https://www.pro-football-reference.com/players/S/SavaTo00.htm"
+      },
+      {
+        "name": "Jack Scarbath",
+        "yearsActive": "1953-1956",
+        "url": "https://www.pro-football-reference.com/players/S/ScarJa20.htm"
+      },
+      {
+        "name": "Matt Schaub",
+        "yearsActive": "2004-2020",
+        "url": "https://www.pro-football-reference.com/players/S/SchaMa00.htm"
+      },
+      {
+        "name": "Henry Schichtle",
+        "yearsActive": "1964-1964",
+        "url": "https://www.pro-football-reference.com/players/S/SchiHe20.htm"
+      },
+      {
+        "name": "Art Schlichter",
+        "yearsActive": "1982-1985",
+        "url": "https://www.pro-football-reference.com/players/S/SchlAr00.htm"
+      },
+      {
+        "name": "Turk Schonert",
+        "yearsActive": "1981-1989",
+        "url": "https://www.pro-football-reference.com/players/S/SchoTu00.htm"
+      },
+      {
+        "name": "Jay Schroeder",
+        "yearsActive": "1985-1994",
+        "url": "https://www.pro-football-reference.com/players/S/SchrJa00.htm"
+      },
+      {
+        "name": "Bob Schweickert",
+        "yearsActive": "1965-1967",
+        "url": "https://www.pro-football-reference.com/players/S/SchwBo00.htm"
+      },
+      {
+        "name": "Bobby Scott",
+        "yearsActive": "1973-1981",
+        "url": "https://www.pro-football-reference.com/players/S/ScotBo00.htm"
+      },
+      {
+        "name": "Bob Scrabis",
+        "yearsActive": "1960-1962",
+        "url": "https://www.pro-football-reference.com/players/S/ScraBo00.htm"
+      },
+      {
+        "name": "Nick Sebek",
+        "yearsActive": "1950-1950",
+        "url": "https://www.pro-football-reference.com/players/S/SebeNi20.htm"
+      },
+      {
+        "name": "Scott Secules",
+        "yearsActive": "1989-1993",
+        "url": "https://www.pro-football-reference.com/players/S/SecuSc00.htm"
+      },
+      {
+        "name": "Frank Seurer",
+        "yearsActive": "1986-1987",
+        "url": "https://www.pro-football-reference.com/players/S/SeurFr00.htm"
+      },
+      {
+        "name": "Connor Shaw",
+        "yearsActive": "2014-2014",
+        "url": "https://www.pro-football-reference.com/players/S/ShawCo00.htm"
+      },
+      {
+        "name": "Dennis Shaw",
+        "yearsActive": "1970-1975",
+        "url": "https://www.pro-football-reference.com/players/S/ShawDe00.htm"
+      },
+      {
+        "name": "George Shaw",
+        "yearsActive": "1955-1962",
+        "url": "https://www.pro-football-reference.com/players/S/ShawGe00.htm"
+      },
+      {
+        "name": "Allie Sherman",
+        "yearsActive": "1943-1947",
+        "url": "https://www.pro-football-reference.com/players/S/SherAl20.htm"
+      },
+      {
+        "name": "Solly Sherman",
+        "yearsActive": "1939-1940",
+        "url": "https://www.pro-football-reference.com/players/S/SherSo20.htm"
+      },
+      {
+        "name": "Tom Sherman",
+        "yearsActive": "1968-1969",
+        "url": "https://www.pro-football-reference.com/players/S/SherTo00.htm"
+      },
+      {
+        "name": "Joe Shield",
+        "yearsActive": "1986-1986",
+        "url": "https://www.pro-football-reference.com/players/S/ShieJo20.htm"
+      },
+      {
+        "name": "Dick Shiner",
+        "yearsActive": "1964-1974",
+        "url": "https://www.pro-football-reference.com/players/S/ShinDi00.htm"
+      },
+      {
+        "name": "Tyler Shough",
+        "yearsActive": "2025-2025",
+        "url": "https://www.pro-football-reference.com/players/S/ShouTy00.htm"
+      },
+      {
+        "name": "Heath Shuler",
+        "yearsActive": "1994-1997",
+        "url": "https://www.pro-football-reference.com/players/S/ShulHe00.htm"
+      },
+      {
+        "name": "Trevor Siemian",
+        "yearsActive": "2015-2023",
+        "url": "https://www.pro-football-reference.com/players/S/SiemTr00.htm"
+      },
+      {
+        "name": "Chris Simms",
+        "yearsActive": "2004-2009",
+        "url": "https://www.pro-football-reference.com/players/S/SimmCh00.htm"
+      },
+      {
+        "name": "Matt Simms",
+        "yearsActive": "2013-2014",
+        "url": "https://www.pro-football-reference.com/players/S/SimmMa00.htm"
+      },
+      {
+        "name": "Phil Simms",
+        "yearsActive": "1979-1993",
+        "url": "https://www.pro-football-reference.com/players/S/SimmPh00.htm"
+      },
+      {
+        "name": "Brian Sipe",
+        "yearsActive": "1974-1983",
+        "url": "https://www.pro-football-reference.com/players/S/SipeBr00.htm"
+      },
+      {
+        "name": "John Skelton",
+        "yearsActive": "2010-2012",
+        "url": "https://www.pro-football-reference.com/players/S/SkelJo00.htm"
+      },
+      {
+        "name": "Mickey Slaughter",
+        "yearsActive": "1963-1966",
+        "url": "https://www.pro-football-reference.com/players/S/SlauMi00.htm"
+      },
+      {
+        "name": "Steve Sloan",
+        "yearsActive": "1966-1967",
+        "url": "https://www.pro-football-reference.com/players/S/SloaSt00.htm"
+      },
+      {
+        "name": "Kedon Slovis",
+        "yearsActive": "2025-2025",
+        "url": "https://www.pro-football-reference.com/players/S/SlovKe00.htm"
+      },
+      {
+        "name": "Akili Smith",
+        "yearsActive": "1999-2002",
+        "url": "https://www.pro-football-reference.com/players/S/SmitAk00.htm"
+      },
+      {
+        "name": "Alex Smith",
+        "yearsActive": "2005-2020",
+        "url": "https://www.pro-football-reference.com/players/S/SmitAl03.htm"
+      },
+      {
+        "name": "Geno Smith",
+        "yearsActive": "2013-2025",
+        "url": "https://www.pro-football-reference.com/players/S/SmitGe00.htm"
+      },
+      {
+        "name": "Ron Smith",
+        "yearsActive": "1965-1966",
+        "url": "https://www.pro-football-reference.com/players/S/SmitRo03.htm"
+      },
+      {
+        "name": "Rusty Smith",
+        "yearsActive": "2010-2012",
+        "url": "https://www.pro-football-reference.com/players/S/SmitRu01.htm"
+      },
+      {
+        "name": "Troy Smith",
+        "yearsActive": "2007-2010",
+        "url": "https://www.pro-football-reference.com/players/S/SmitTr02.htm"
+      },
+      {
+        "name": "Norm Snead",
+        "yearsActive": "1961-1976",
+        "url": "https://www.pro-football-reference.com/players/S/SneaNo00.htm"
+      },
+      {
+        "name": "Loren Snyder",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/S/SnydLo20.htm"
+      },
+      {
+        "name": "Butch Songin",
+        "yearsActive": "1960-1962",
+        "url": "https://www.pro-football-reference.com/players/S/SongBu00.htm"
+      },
+      {
+        "name": "Jim Sorgi",
+        "yearsActive": "2004-2009",
+        "url": "https://www.pro-football-reference.com/players/S/SorgJi00.htm"
+      },
+      {
+        "name": "Dennis Sproul",
+        "yearsActive": "1978-1978",
+        "url": "https://www.pro-football-reference.com/players/S/SproDe20.htm"
+      },
+      {
+        "name": "Brian St. Pierre",
+        "yearsActive": "2004-2010",
+        "url": "https://www.pro-football-reference.com/players/S/St.PBr20.htm"
+      },
+      {
+        "name": "Ken Stabler",
+        "yearsActive": "1970-1984",
+        "url": "https://www.pro-football-reference.com/players/S/StabKe00.htm"
+      },
+      {
+        "name": "Matthew Stafford",
+        "yearsActive": "2009-2025",
+        "url": "https://www.pro-football-reference.com/players/S/StafMa00.htm"
+      },
+      {
+        "name": "Scott Stankavage",
+        "yearsActive": "1984-1987",
+        "url": "https://www.pro-football-reference.com/players/S/StanSc00.htm"
+      },
+      {
+        "name": "Drew Stanton",
+        "yearsActive": "2008-2017",
+        "url": "https://www.pro-football-reference.com/players/S/StanDr00.htm"
+      },
+      {
+        "name": "Bart Starr",
+        "yearsActive": "1956-1971",
+        "url": "https://www.pro-football-reference.com/players/S/StarBa00.htm"
+      },
+      {
+        "name": "Roger Staubach",
+        "yearsActive": "1969-1979",
+        "url": "https://www.pro-football-reference.com/players/S/StauRo00.htm"
+      },
+      {
+        "name": "Steve Stenstrom",
+        "yearsActive": "1996-1999",
+        "url": "https://www.pro-football-reference.com/players/S/StenSt00.htm"
+      },
+      {
+        "name": "Harold Stephens",
+        "yearsActive": "1962-1962",
+        "url": "https://www.pro-football-reference.com/players/S/StepHa00.htm"
+      },
+      {
+        "name": "Kay Stephenson",
+        "yearsActive": "1967-1968",
+        "url": "https://www.pro-football-reference.com/players/S/StepKa00.htm"
+      },
+      {
+        "name": "Billy Stevens",
+        "yearsActive": "1968-1969",
+        "url": "https://www.pro-football-reference.com/players/S/StevBi00.htm"
+      },
+      {
+        "name": "Mark Stevens",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/S/StevMa20.htm"
+      },
+      {
+        "name": "Matt Stevens",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/S/StevMa21.htm"
+      },
+      {
+        "name": "Tommy Stevens",
+        "yearsActive": "2020-2020",
+        "url": "https://www.pro-football-reference.com/players/S/StevTo01.htm"
+      },
+      {
+        "name": "Kordell Stewart",
+        "yearsActive": "1995-2005",
+        "url": "https://www.pro-football-reference.com/players/S/StewKo00.htm"
+      },
+      {
+        "name": "Easton Stick",
+        "yearsActive": "2020-2023",
+        "url": "https://www.pro-football-reference.com/players/S/SticEa00.htm"
+      },
+      {
+        "name": "Jarrett Stidham",
+        "yearsActive": "2019-2025",
+        "url": "https://www.pro-football-reference.com/players/S/StidJa00.htm"
+      },
+      {
+        "name": "Clint Stoerner",
+        "yearsActive": "2000-2001",
+        "url": "https://www.pro-football-reference.com/players/S/StoeCl00.htm"
+      },
+      {
+        "name": "John Stofa",
+        "yearsActive": "1966-1970",
+        "url": "https://www.pro-football-reference.com/players/S/StofJo00.htm"
+      },
+      {
+        "name": "Cliff Stoudt",
+        "yearsActive": "1980-1989",
+        "url": "https://www.pro-football-reference.com/players/S/StouCl00.htm"
+      },
+      {
+        "name": "Kelly Stouffer",
+        "yearsActive": "1988-1992",
+        "url": "https://www.pro-football-reference.com/players/S/StouKe00.htm"
+      },
+      {
+        "name": "Chris Streveler",
+        "yearsActive": "2020-2022",
+        "url": "https://www.pro-football-reference.com/players/S/StreCh00.htm"
+      },
+      {
+        "name": "Don Strock",
+        "yearsActive": "1974-1988",
+        "url": "https://www.pro-football-reference.com/players/S/StroDo00.htm"
+      },
+      {
+        "name": "Rick Strom",
+        "yearsActive": "1989-1991",
+        "url": "https://www.pro-football-reference.com/players/S/StroRi00.htm"
+      },
+      {
+        "name": "C.J. Stroud",
+        "yearsActive": "2023-2025",
+        "url": "https://www.pro-football-reference.com/players/S/StroCJ00.htm"
+      },
+      {
+        "name": "Nate Sudfeld",
+        "yearsActive": "2017-2022",
+        "url": "https://www.pro-football-reference.com/players/S/SudfNa00.htm"
+      },
+      {
+        "name": "Pat Sullivan",
+        "yearsActive": "1972-1975",
+        "url": "https://www.pro-football-reference.com/players/S/SullPa00.htm"
+      },
+      {
+        "name": "Carl Summerell",
+        "yearsActive": "1974-1975",
+        "url": "https://www.pro-football-reference.com/players/S/SummCa00.htm"
+      },
+      {
+        "name": "Kevin Sweeney",
+        "yearsActive": "1987-1988",
+        "url": "https://www.pro-football-reference.com/players/S/SweeKe00.htm"
+      },
+      {
+        "name": "Karl Sweetan",
+        "yearsActive": "1966-1970",
+        "url": "https://www.pro-football-reference.com/players/S/SweeKa00.htm"
+      }
+    ]
+  },
+  "FB": {
+    "pos": "FB",
+    "players": [
+      {
+        "name": "Steve Sader",
+        "yearsActive": "1943-1943",
+        "url": "https://www.pro-football-reference.com/players/S/SadeSt20.htm"
+      },
+      {
+        "name": "Chuck Sample",
+        "yearsActive": "1942-1945",
+        "url": "https://www.pro-football-reference.com/players/S/SampCh20.htm"
+      },
+      {
+        "name": "Art Sampson",
+        "yearsActive": "1921-1923",
+        "url": "https://www.pro-football-reference.com/players/S/SampEb20.htm"
+      },
+      {
+        "name": "Dick Sandefur",
+        "yearsActive": "1936-1937",
+        "url": "https://www.pro-football-reference.com/players/S/SandDi20.htm"
+      },
+      {
+        "name": "Russ Saunders",
+        "yearsActive": "1931-1931",
+        "url": "https://www.pro-football-reference.com/players/S/SaunRu20.htm"
+      },
+      {
+        "name": "Joe Savoldi",
+        "yearsActive": "1930-1930",
+        "url": "https://www.pro-football-reference.com/players/S/SavoJo20.htm"
+      },
+      {
+        "name": "James Saxon",
+        "yearsActive": "1988-1995",
+        "url": "https://www.pro-football-reference.com/players/S/SaxoJa00.htm"
+      },
+      {
+        "name": "Don Schaefer",
+        "yearsActive": "1956-1956",
+        "url": "https://www.pro-football-reference.com/players/S/SchaDo20.htm"
+      },
+      {
+        "name": "Cory Schlesinger",
+        "yearsActive": "1995-2006",
+        "url": "https://www.pro-football-reference.com/players/S/SchlCo00.htm"
+      },
+      {
+        "name": "Walt Schlinkman",
+        "yearsActive": "1946-1949",
+        "url": "https://www.pro-football-reference.com/players/S/SchlWa20.htm"
+      },
+      {
+        "name": "Art Schmaehl",
+        "yearsActive": "1921-1921",
+        "url": "https://www.pro-football-reference.com/players/S/SchmAr20.htm"
+      },
+      {
+        "name": "Karl Schuelke",
+        "yearsActive": "1939-1939",
+        "url": "https://www.pro-football-reference.com/players/S/SchuKa20.htm"
+      },
+      {
+        "name": "Pete Schultz",
+        "yearsActive": "1920-1922",
+        "url": "https://www.pro-football-reference.com/players/S/SchuPe20.htm"
+      },
+      {
+        "name": "Harry Seltzer",
+        "yearsActive": "1942-1942",
+        "url": "https://www.pro-football-reference.com/players/S/SeltHa20.htm"
+      },
+      {
+        "name": "Glenn Shaw",
+        "yearsActive": "1960-1964",
+        "url": "https://www.pro-football-reference.com/players/S/ShawGl00.htm"
+      },
+      {
+        "name": "John Shelburne",
+        "yearsActive": "1922-1922",
+        "url": "https://www.pro-football-reference.com/players/S/ShelJo20.htm"
+      },
+      {
+        "name": "Daimon Shelton",
+        "yearsActive": "1997-2006",
+        "url": "https://www.pro-football-reference.com/players/S/ShelDa00.htm"
+      },
+      {
+        "name": "Gerry Sherry",
+        "yearsActive": "1926-1926",
+        "url": "https://www.pro-football-reference.com/players/S/SherGe20.htm"
+      },
+      {
+        "name": "Willie Simpson",
+        "yearsActive": "1962-1962",
+        "url": "https://www.pro-football-reference.com/players/S/SimpWi00.htm"
+      },
+      {
+        "name": "Marvin Sims",
+        "yearsActive": "1980-1981",
+        "url": "https://www.pro-football-reference.com/players/S/SimsMa00.htm"
+      },
+      {
+        "name": "Gil Skeate",
+        "yearsActive": "1927-1927",
+        "url": "https://www.pro-football-reference.com/players/S/SkeaGi20.htm"
+      },
+      {
+        "name": "Howie Slater",
+        "yearsActive": "1926-1926",
+        "url": "https://www.pro-football-reference.com/players/S/SlatHo20.htm"
+      },
+      {
+        "name": "Bob Smith",
+        "yearsActive": "1953-1954",
+        "url": "https://www.pro-football-reference.com/players/S/SmitBo22.htm"
+      },
+      {
+        "name": "Carl Smith",
+        "yearsActive": "1960-1960",
+        "url": "https://www.pro-football-reference.com/players/S/SmitCa00.htm"
+      },
+      {
+        "name": "Cedric Smith",
+        "yearsActive": "1990-1997",
+        "url": "https://www.pro-football-reference.com/players/S/SmitCe00.htm"
+      },
+      {
+        "name": "Dave Smith",
+        "yearsActive": "1960-1964",
+        "url": "https://www.pro-football-reference.com/players/S/SmitDa02.htm"
+      },
+      {
+        "name": "Pat Smith",
+        "yearsActive": "1920-1923",
+        "url": "https://www.pro-football-reference.com/players/S/SmitPa20.htm"
+      },
+      {
+        "name": "Shane Smith",
+        "yearsActive": "2017-2018",
+        "url": "https://www.pro-football-reference.com/players/S/SmitSh02.htm"
+      },
+      {
+        "name": "Terrelle Smith",
+        "yearsActive": "2000-2009",
+        "url": "https://www.pro-football-reference.com/players/S/SmitTe00.htm"
+      },
+      {
+        "name": "Matt Snider",
+        "yearsActive": "1999-2001",
+        "url": "https://www.pro-football-reference.com/players/S/SnidMa21.htm"
+      },
+      {
+        "name": "Jerald Sowell",
+        "yearsActive": "1997-2006",
+        "url": "https://www.pro-football-reference.com/players/S/SoweJe00.htm"
+      },
+      {
+        "name": "Charles Stackhouse",
+        "yearsActive": "2002-2003",
+        "url": "https://www.pro-football-reference.com/players/S/StacCh00.htm"
+      },
+      {
+        "name": "Jack Stackpool",
+        "yearsActive": "1942-1942",
+        "url": "https://www.pro-football-reference.com/players/S/StacJa20.htm"
+      },
+      {
+        "name": "Matt Stanley",
+        "yearsActive": "2004-2004",
+        "url": "https://www.pro-football-reference.com/players/S/StanMa20.htm"
+      },
+      {
+        "name": "Johnny Stanton",
+        "yearsActive": "2020-2021",
+        "url": "https://www.pro-football-reference.com/players/S/StanJo02.htm"
+      },
+      {
+        "name": "Jeremy Stewart",
+        "yearsActive": "2012-2014",
+        "url": "https://www.pro-football-reference.com/players/S/StewJe00.htm"
+      },
+      {
+        "name": "Bishop Strickland",
+        "yearsActive": "1951-1951",
+        "url": "https://www.pro-football-reference.com/players/S/StriBi22.htm"
+      },
+      {
+        "name": "Mack Strong",
+        "yearsActive": "1994-2007",
+        "url": "https://www.pro-football-reference.com/players/S/StroMa00.htm"
+      },
+      {
+        "name": "Sullivan",
+        "yearsActive": "1920-1920",
+        "url": "https://www.pro-football-reference.com/players/S/Sullxx20.htm"
+      },
+      {
+        "name": "Jack Sullivan",
+        "yearsActive": "1921-1921",
+        "url": "https://www.pro-football-reference.com/players/S/SullJa21.htm"
+      },
+      {
+        "name": "Bob Sykes",
+        "yearsActive": "1952-1952",
+        "url": "https://www.pro-football-reference.com/players/S/SykeBo20.htm"
+      }
+    ]
+  },
+  "TE": {
+    "pos": "TE",
+    "players": [
+      {
+        "name": "Troy Sadowski",
+        "yearsActive": "1990-1998",
+        "url": "https://www.pro-football-reference.com/players/S/SadoTr00.htm"
+      },
+      {
+        "name": "Ken Sager",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/S/SageKe20.htm"
+      },
+      {
+        "name": "Drew Sample",
+        "yearsActive": "2019-2025",
+        "url": "https://www.pro-football-reference.com/players/S/SampDr00.htm"
+      },
+      {
+        "name": "Lawrence Sampleton",
+        "yearsActive": "1982-1987",
+        "url": "https://www.pro-football-reference.com/players/S/SampLa20.htm"
+      },
+      {
+        "name": "Terry Samuels",
+        "yearsActive": "1994-1995",
+        "url": "https://www.pro-football-reference.com/players/S/SamuTe20.htm"
+      },
+      {
+        "name": "Tony Samuels",
+        "yearsActive": "1977-1980",
+        "url": "https://www.pro-football-reference.com/players/S/SamuTo00.htm"
+      },
+      {
+        "name": "Charlie Sanders",
+        "yearsActive": "1968-1977",
+        "url": "https://www.pro-football-reference.com/players/S/SandCh01.htm"
+      },
+      {
+        "name": "Darnell Sanders",
+        "yearsActive": "2002-2004",
+        "url": "https://www.pro-football-reference.com/players/S/SandDa00.htm"
+      },
+      {
+        "name": "Ja'Tavion Sanders",
+        "yearsActive": "2024-2025",
+        "url": "https://www.pro-football-reference.com/players/S/SandJa01.htm"
+      },
+      {
+        "name": "Tom Santi",
+        "yearsActive": "2008-2009",
+        "url": "https://www.pro-football-reference.com/players/S/SantTo00.htm"
+      },
+      {
+        "name": "O.J. Santiago",
+        "yearsActive": "1997-2003",
+        "url": "https://www.pro-football-reference.com/players/S/SantO.00.htm"
+      },
+      {
+        "name": "Eric Saubert",
+        "yearsActive": "2017-2025",
+        "url": "https://www.pro-football-reference.com/players/S/SaubEr00.htm"
+      },
+      {
+        "name": "Cedric Saunders",
+        "yearsActive": "1995-1995",
+        "url": "https://www.pro-football-reference.com/players/S/SaunCe20.htm"
+      },
+      {
+        "name": "Weslye Saunders",
+        "yearsActive": "2011-2014",
+        "url": "https://www.pro-football-reference.com/players/S/SaunWe00.htm"
+      },
+      {
+        "name": "Nick Savoie",
+        "yearsActive": "1997-1997",
+        "url": "https://www.pro-football-reference.com/players/S/SavoNi20.htm"
+      },
+      {
+        "name": "John Sawyer",
+        "yearsActive": "1975-1984",
+        "url": "https://www.pro-football-reference.com/players/S/SawyJo00.htm"
+      },
+      {
+        "name": "Brian Saxton",
+        "yearsActive": "1996-1997",
+        "url": "https://www.pro-football-reference.com/players/S/SaxtBr00.htm"
+      },
+      {
+        "name": "Wes Saxton",
+        "yearsActive": "2015-2015",
+        "url": "https://www.pro-football-reference.com/players/S/SaxtWe01.htm"
+      },
+      {
+        "name": "Bo Scaife",
+        "yearsActive": "2005-2010",
+        "url": "https://www.pro-football-reference.com/players/S/ScaiBo00.htm"
+      },
+      {
+        "name": "Greg Scales",
+        "yearsActive": "1988-1991",
+        "url": "https://www.pro-football-reference.com/players/S/ScalGr00.htm"
+      },
+      {
+        "name": "Tony Scheffler",
+        "yearsActive": "2006-2013",
+        "url": "https://www.pro-football-reference.com/players/S/ScheTo00.htm"
+      },
+      {
+        "name": "Ed Schenk",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/S/ScheEd20.htm"
+      },
+      {
+        "name": "Matt Schobel",
+        "yearsActive": "2002-2008",
+        "url": "https://www.pro-football-reference.com/players/S/SchoMa00.htm"
+      },
+      {
+        "name": "Luke Schoonmaker",
+        "yearsActive": "2023-2025",
+        "url": "https://www.pro-football-reference.com/players/S/SchoLu00.htm"
+      },
+      {
+        "name": "Mason Schreck",
+        "yearsActive": "2018-2022",
+        "url": "https://www.pro-football-reference.com/players/S/SchrMa00.htm"
+      },
+      {
+        "name": "Dalton Schultz",
+        "yearsActive": "2018-2025",
+        "url": "https://www.pro-football-reference.com/players/S/SchuDa00.htm"
+      },
+      {
+        "name": "Malcolm Scott",
+        "yearsActive": "1983-1987",
+        "url": "https://www.pro-football-reference.com/players/S/ScotMa00.htm"
+      },
+      {
+        "name": "Willie Scott",
+        "yearsActive": "1981-1988",
+        "url": "https://www.pro-football-reference.com/players/S/ScotWi00.htm"
+      },
+      {
+        "name": "Paul Seal",
+        "yearsActive": "1974-1979",
+        "url": "https://www.pro-football-reference.com/players/S/SealPa00.htm"
+      },
+      {
+        "name": "Austin Seferian-Jenkins",
+        "yearsActive": "2014-2018",
+        "url": "https://www.pro-football-reference.com/players/S/SefeAu00.htm"
+      },
+      {
+        "name": "Mike Seidman",
+        "yearsActive": "2003-2006",
+        "url": "https://www.pro-football-reference.com/players/S/SeidMi00.htm"
+      },
+      {
+        "name": "Joe Senser",
+        "yearsActive": "1980-1984",
+        "url": "https://www.pro-football-reference.com/players/S/SensJo00.htm"
+      },
+      {
+        "name": "Paul Seymour",
+        "yearsActive": "1973-1977",
+        "url": "https://www.pro-football-reference.com/players/S/SeymPa00.htm"
+      },
+      {
+        "name": "Adam Shaheen",
+        "yearsActive": "2017-2021",
+        "url": "https://www.pro-football-reference.com/players/S/ShahAd00.htm"
+      },
+      {
+        "name": "Dan Sharp",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/S/SharDa20.htm"
+      },
+      {
+        "name": "Shannon Sharpe",
+        "yearsActive": "1990-2003",
+        "url": "https://www.pro-football-reference.com/players/S/SharSh00.htm"
+      },
+      {
+        "name": "Aaron Shea",
+        "yearsActive": "2000-2005",
+        "url": "https://www.pro-football-reference.com/players/S/SheaAa00.htm"
+      },
+      {
+        "name": "John Samuel Shenker",
+        "yearsActive": "2024-2024",
+        "url": "https://www.pro-football-reference.com/players/S/ShenJo00.htm"
+      },
+      {
+        "name": "Tim Sherwin",
+        "yearsActive": "1981-1988",
+        "url": "https://www.pro-football-reference.com/players/S/SherTi00.htm"
+      },
+      {
+        "name": "Visanthe Shiancoe",
+        "yearsActive": "2003-2013",
+        "url": "https://www.pro-football-reference.com/players/S/ShiaVi00.htm"
+      },
+      {
+        "name": "Joe Shipp",
+        "yearsActive": "1979-1979",
+        "url": "https://www.pro-football-reference.com/players/S/ShipJo20.htm"
+      },
+      {
+        "name": "Gary Shirk",
+        "yearsActive": "1976-1982",
+        "url": "https://www.pro-football-reference.com/players/S/ShirGa00.htm"
+      },
+      {
+        "name": "Jeremy Shockey",
+        "yearsActive": "2002-2011",
+        "url": "https://www.pro-football-reference.com/players/S/ShocJe00.htm"
+      },
+      {
+        "name": "Mickey Shuler",
+        "yearsActive": "1978-1991",
+        "url": "https://www.pro-football-reference.com/players/S/ShulMi00.htm"
+      },
+      {
+        "name": "Mickey Shuler",
+        "yearsActive": "2010-2015",
+        "url": "https://www.pro-football-reference.com/players/S/ShulMi01.htm"
+      },
+      {
+        "name": "Eric Sievers",
+        "yearsActive": "1981-1990",
+        "url": "https://www.pro-football-reference.com/players/S/SievEr00.htm"
+      },
+      {
+        "name": "Rich Siler",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/S/SileRi20.htm"
+      },
+      {
+        "name": "Joe Silipo",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/S/SiliJo20.htm"
+      },
+      {
+        "name": "Cleo Simmons",
+        "yearsActive": "1983-1983",
+        "url": "https://www.pro-football-reference.com/players/S/SimmCl20.htm"
+      },
+      {
+        "name": "Scott Simonson",
+        "yearsActive": "2014-2019",
+        "url": "https://www.pro-football-reference.com/players/S/SimoSc00.htm"
+      },
+      {
+        "name": "Ben Sims",
+        "yearsActive": "2023-2025",
+        "url": "https://www.pro-football-reference.com/players/S/SimsBe00.htm"
+      },
+      {
+        "name": "Dion Sims",
+        "yearsActive": "2013-2018",
+        "url": "https://www.pro-football-reference.com/players/S/SimsDi00.htm"
+      },
+      {
+        "name": "Reggie Sims",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/S/SimsRe20.htm"
+      },
+      {
+        "name": "Kaseem Sinceno",
+        "yearsActive": "1998-2000",
+        "url": "https://www.pro-football-reference.com/players/S/SincKa00.htm"
+      },
+      {
+        "name": "Ben Sinnott",
+        "yearsActive": "2024-2025",
+        "url": "https://www.pro-football-reference.com/players/S/SinnBe00.htm"
+      },
+      {
+        "name": "David Sloan",
+        "yearsActive": "1995-2003",
+        "url": "https://www.pro-football-reference.com/players/S/SloaDa00.htm"
+      },
+      {
+        "name": "Scott Slutzker",
+        "yearsActive": "1996-1999",
+        "url": "https://www.pro-football-reference.com/players/S/SlutSc00.htm"
+      },
+      {
+        "name": "Stone Smartt",
+        "yearsActive": "2022-2025",
+        "url": "https://www.pro-football-reference.com/players/S/SmarSt00.htm"
+      },
+      {
+        "name": "Brad Smelley",
+        "yearsActive": "2012-2013",
+        "url": "https://www.pro-football-reference.com/players/S/SmelBr00.htm"
+      },
+      {
+        "name": "Alex Smith",
+        "yearsActive": "2005-2015",
+        "url": "https://www.pro-football-reference.com/players/S/SmitAl02.htm"
+      },
+      {
+        "name": "Andre Smith",
+        "yearsActive": "2013-2013",
+        "url": "https://www.pro-football-reference.com/players/S/SmitAn02.htm"
+      },
+      {
+        "name": "Ed Smith",
+        "yearsActive": "1997-1999",
+        "url": "https://www.pro-football-reference.com/players/S/SmitEd00.htm"
+      },
+      {
+        "name": "Gordie Smith",
+        "yearsActive": "1961-1965",
+        "url": "https://www.pro-football-reference.com/players/S/SmitGo00.htm"
+      },
+      {
+        "name": "Hayden Smith",
+        "yearsActive": "2012-2012",
+        "url": "https://www.pro-football-reference.com/players/S/SmitHa01.htm"
+      },
+      {
+        "name": "Irv Smith",
+        "yearsActive": "1993-1999",
+        "url": "https://www.pro-football-reference.com/players/S/SmitIr00.htm"
+      },
+      {
+        "name": "Irv Smith Jr.",
+        "yearsActive": "2019-2024",
+        "url": "https://www.pro-football-reference.com/players/S/SmitIr01.htm"
+      },
+      {
+        "name": "Jackie Smith",
+        "yearsActive": "1963-1978",
+        "url": "https://www.pro-football-reference.com/players/S/SmitJa00.htm"
+      },
+      {
+        "name": "Jeff Smith",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/S/SmitJe22.htm"
+      },
+      {
+        "name": "Jonnu Smith",
+        "yearsActive": "2017-2025",
+        "url": "https://www.pro-football-reference.com/players/S/SmitJo01.htm"
+      },
+      {
+        "name": "Kaden Smith",
+        "yearsActive": "2019-2021",
+        "url": "https://www.pro-football-reference.com/players/S/SmitKa00.htm"
+      },
+      {
+        "name": "Ken Smith",
+        "yearsActive": "1973-1973",
+        "url": "https://www.pro-football-reference.com/players/S/SmitKe21.htm"
+      },
+      {
+        "name": "Kevin Smith",
+        "yearsActive": "1992-1996",
+        "url": "https://www.pro-football-reference.com/players/S/SmitKe24.htm"
+      },
+      {
+        "name": "L.J. Smith",
+        "yearsActive": "2003-2009",
+        "url": "https://www.pro-football-reference.com/players/S/SmitL.00.htm"
+      },
+      {
+        "name": "Lee Smith",
+        "yearsActive": "2011-2021",
+        "url": "https://www.pro-football-reference.com/players/S/SmitLe00.htm"
+      },
+      {
+        "name": "Ralph Smith",
+        "yearsActive": "1962-1969",
+        "url": "https://www.pro-football-reference.com/players/S/SmitRa00.htm"
+      },
+      {
+        "name": "Trent Smith",
+        "yearsActive": "2005-2005",
+        "url": "https://www.pro-football-reference.com/players/S/SmitTr01.htm"
+      },
+      {
+        "name": "Willie Smith",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/S/SmitWi22.htm"
+      },
+      {
+        "name": "Isaac Smolko",
+        "yearsActive": "2007-2007",
+        "url": "https://www.pro-football-reference.com/players/S/SmolIs00.htm"
+      },
+      {
+        "name": "Durham Smythe",
+        "yearsActive": "2018-2025",
+        "url": "https://www.pro-football-reference.com/players/S/SmytDu00.htm"
+      },
+      {
+        "name": "Matt Snorton",
+        "yearsActive": "1964-1964",
+        "url": "https://www.pro-football-reference.com/players/S/SnorMa20.htm"
+      },
+      {
+        "name": "Justin Snow",
+        "yearsActive": "2000-2012",
+        "url": "https://www.pro-football-reference.com/players/S/SnowJu00.htm"
+      },
+      {
+        "name": "Matt Sokol",
+        "yearsActive": "2020-2023",
+        "url": "https://www.pro-football-reference.com/players/S/SokoMa00.htm"
+      },
+      {
+        "name": "Stephen Spach",
+        "yearsActive": "2005-2012",
+        "url": "https://www.pro-football-reference.com/players/S/SpacSt00.htm"
+      },
+      {
+        "name": "Matt Spaeth",
+        "yearsActive": "2007-2015",
+        "url": "https://www.pro-football-reference.com/players/S/SpaeMa00.htm"
+      },
+      {
+        "name": "John Spagnola",
+        "yearsActive": "1979-1989",
+        "url": "https://www.pro-football-reference.com/players/S/SpagJo00.htm"
+      },
+      {
+        "name": "Brevyn Spann-Ford",
+        "yearsActive": "2024-2025",
+        "url": "https://www.pro-football-reference.com/players/S/SpanBr00.htm"
+      },
+      {
+        "name": "Jeff Spek",
+        "yearsActive": "1986-1986",
+        "url": "https://www.pro-football-reference.com/players/S/SpekJe20.htm"
+      },
+      {
+        "name": "Blake Spence",
+        "yearsActive": "1998-2000",
+        "url": "https://www.pro-football-reference.com/players/S/SpenBl00.htm"
+      },
+      {
+        "name": "Kory Sperry",
+        "yearsActive": "2009-2013",
+        "url": "https://www.pro-football-reference.com/players/S/SperKo00.htm"
+      },
+      {
+        "name": "Jeremy Sprinkle",
+        "yearsActive": "2017-2021",
+        "url": "https://www.pro-football-reference.com/players/S/SpriJe00.htm"
+      },
+      {
+        "name": "Brad St. Louis",
+        "yearsActive": "2000-2009",
+        "url": "https://www.pro-football-reference.com/players/S/StLoBr00.htm"
+      },
+      {
+        "name": "Dave Stachelski",
+        "yearsActive": "2000-2001",
+        "url": "https://www.pro-football-reference.com/players/S/StacDa00.htm"
+      },
+      {
+        "name": "Robert Stallings",
+        "yearsActive": "1986-1986",
+        "url": "https://www.pro-football-reference.com/players/S/StalRo20.htm"
+      },
+      {
+        "name": "Ben Steele",
+        "yearsActive": "2004-2005",
+        "url": "https://www.pro-football-reference.com/players/S/SteeBe00.htm"
+      },
+      {
+        "name": "Leonard Stephens",
+        "yearsActive": "2002-2002",
+        "url": "https://www.pro-football-reference.com/players/S/StepLe00.htm"
+      },
+      {
+        "name": "Steve Stephens",
+        "yearsActive": "1981-1981",
+        "url": "https://www.pro-football-reference.com/players/S/StepSt20.htm"
+      },
+      {
+        "name": "Jace Sternberger",
+        "yearsActive": "2019-2020",
+        "url": "https://www.pro-football-reference.com/players/S/SterJa00.htm"
+      },
+      {
+        "name": "Craig Stevens",
+        "yearsActive": "2008-2015",
+        "url": "https://www.pro-football-reference.com/players/S/StevCr00.htm"
+      },
+      {
+        "name": "Jerramy Stevens",
+        "yearsActive": "2002-2010",
+        "url": "https://www.pro-football-reference.com/players/S/StevJe00.htm"
+      },
+      {
+        "name": "Tony Stewart",
+        "yearsActive": "2001-2009",
+        "url": "https://www.pro-football-reference.com/players/S/StewTo00.htm"
+      },
+      {
+        "name": "Wayne Stewart",
+        "yearsActive": "1969-1974",
+        "url": "https://www.pro-football-reference.com/players/S/StewWa00.htm"
+      },
+      {
+        "name": "Luke Stocker",
+        "yearsActive": "2011-2021",
+        "url": "https://www.pro-football-reference.com/players/S/StocLu00.htm"
+      },
+      {
+        "name": "Eric Stocz",
+        "yearsActive": "1996-1997",
+        "url": "https://www.pro-football-reference.com/players/S/StocEr00.htm"
+      },
+      {
+        "name": "Terry Stoepel",
+        "yearsActive": "1967-1970",
+        "url": "https://www.pro-football-reference.com/players/S/StoeTe20.htm"
+      },
+      {
+        "name": "Jack Stoll",
+        "yearsActive": "2021-2025",
+        "url": "https://www.pro-football-reference.com/players/S/StolJa00.htm"
+      },
+      {
+        "name": "Jake Stoneburner",
+        "yearsActive": "2013-2015",
+        "url": "https://www.pro-football-reference.com/players/S/StonJa01.htm"
+      },
+      {
+        "name": "Cade Stover",
+        "yearsActive": "2024-2025",
+        "url": "https://www.pro-football-reference.com/players/S/StovCa00.htm"
+      },
+      {
+        "name": "Tommie Stowers",
+        "yearsActive": "1992-1994",
+        "url": "https://www.pro-football-reference.com/players/S/StowTo20.htm"
+      },
+      {
+        "name": "Tim Stracka",
+        "yearsActive": "1983-1984",
+        "url": "https://www.pro-football-reference.com/players/S/StraTi20.htm"
+      },
+      {
+        "name": "John Strada",
+        "yearsActive": "1974-1974",
+        "url": "https://www.pro-football-reference.com/players/S/StraJo00.htm"
+      },
+      {
+        "name": "Brenton Strange",
+        "yearsActive": "2023-2025",
+        "url": "https://www.pro-football-reference.com/players/S/StraBr00.htm"
+      },
+      {
+        "name": "Darrell Strong",
+        "yearsActive": "2008-2008",
+        "url": "https://www.pro-football-reference.com/players/S/StroDa20.htm"
+      },
+      {
+        "name": "Morris Stroud",
+        "yearsActive": "1969-1974",
+        "url": "https://www.pro-football-reference.com/players/S/StroMo00.htm"
+      },
+      {
+        "name": "Art Strozier",
+        "yearsActive": "1970-1971",
+        "url": "https://www.pro-football-reference.com/players/S/StroAr00.htm"
+      },
+      {
+        "name": "Wilbur Strozier",
+        "yearsActive": "1987-1988",
+        "url": "https://www.pro-football-reference.com/players/S/StroWi21.htm"
+      },
+      {
+        "name": "Jonathan Stupar",
+        "yearsActive": "2009-2010",
+        "url": "https://www.pro-football-reference.com/players/S/StupJo00.htm"
+      },
+      {
+        "name": "Boone Stutz",
+        "yearsActive": "2006-2007",
+        "url": "https://www.pro-football-reference.com/players/S/StutBo00.htm"
+      },
+      {
+        "name": "Zach Sudfeld",
+        "yearsActive": "2013-2014",
+        "url": "https://www.pro-football-reference.com/players/S/SudfZa00.htm"
+      },
+      {
+        "name": "Stephen Sullivan",
+        "yearsActive": "2020-2024",
+        "url": "https://www.pro-football-reference.com/players/S/SullSt00.htm"
+      },
+      {
+        "name": "Don Summers",
+        "yearsActive": "1984-1987",
+        "url": "https://www.pro-football-reference.com/players/S/SummDo20.htm"
+      },
+      {
+        "name": "Phillip Supernaw",
+        "yearsActive": "2013-2017",
+        "url": "https://www.pro-football-reference.com/players/S/SupePh00.htm"
+      },
+      {
+        "name": "Geoff Swaim",
+        "yearsActive": "2015-2024",
+        "url": "https://www.pro-football-reference.com/players/S/SwaiGe00.htm"
+      },
+      {
+        "name": "Tommy Sweeney",
+        "yearsActive": "2019-2022",
+        "url": "https://www.pro-football-reference.com/players/S/SweeTo00.htm"
+      },
+      {
+        "name": "Tony Sweet",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/S/SweeTo20.htm"
+      },
+      {
+        "name": "Justin Swift",
+        "yearsActive": "1999-2002",
+        "url": "https://www.pro-football-reference.com/players/S/SwifJu00.htm"
+      },
+      {
+        "name": "Erik Swoope",
+        "yearsActive": "2015-2018",
+        "url": "https://www.pro-football-reference.com/players/S/SwooEr00.htm"
+      },
+      {
+        "name": "Tyrone Swoopes",
+        "yearsActive": "2017-2019",
+        "url": "https://www.pro-football-reference.com/players/S/SwooTy00.htm"
+      },
+      {
+        "name": "Rudy Sylvan",
+        "yearsActive": "2007-2007",
+        "url": "https://www.pro-football-reference.com/players/S/SylvRu00.htm"
+      },
+      {
+        "name": "Quinn Sypniewski",
+        "yearsActive": "2006-2007",
+        "url": "https://www.pro-football-reference.com/players/S/SypnQu00.htm"
+      }
+    ]
+  },
+  "RB": {
+    "pos": "RB",
+    "players": [
+      {
+        "name": "Brandon Saine",
+        "yearsActive": "2011-2012",
+        "url": "https://www.pro-football-reference.com/players/S/SainBr00.htm"
+      },
+      {
+        "name": "Rashaan Salaam",
+        "yearsActive": "1995-1999",
+        "url": "https://www.pro-football-reference.com/players/S/SalaRa00.htm"
+      },
+      {
+        "name": "Dylan Sampson",
+        "yearsActive": "2025-2025",
+        "url": "https://www.pro-football-reference.com/players/S/SampDy00.htm"
+      },
+      {
+        "name": "B.J. Sams",
+        "yearsActive": "2004-2008",
+        "url": "https://www.pro-football-reference.com/players/S/SamsB.00.htm"
+      },
+      {
+        "name": "Chris Samuels",
+        "yearsActive": "1991-1991",
+        "url": "https://www.pro-football-reference.com/players/S/SamuCh20.htm"
+      },
+      {
+        "name": "Jaylen Samuels",
+        "yearsActive": "2018-2021",
+        "url": "https://www.pro-football-reference.com/players/S/SamuJa00.htm"
+      },
+      {
+        "name": "Barry Sanders",
+        "yearsActive": "1989-1998",
+        "url": "https://www.pro-football-reference.com/players/S/SandBa00.htm"
+      },
+      {
+        "name": "Chuck Sanders",
+        "yearsActive": "1986-1987",
+        "url": "https://www.pro-football-reference.com/players/S/SandCh21.htm"
+      },
+      {
+        "name": "Miles Sanders",
+        "yearsActive": "2019-2025",
+        "url": "https://www.pro-football-reference.com/players/S/SandMi01.htm"
+      },
+      {
+        "name": "Raheim Sanders",
+        "yearsActive": "2025-2025",
+        "url": "https://www.pro-football-reference.com/players/S/SandRa00.htm"
+      },
+      {
+        "name": "Thomas Sanders",
+        "yearsActive": "1985-1991",
+        "url": "https://www.pro-football-reference.com/players/S/SandTh00.htm"
+      },
+      {
+        "name": "Reggie Sanderson",
+        "yearsActive": "1973-1973",
+        "url": "https://www.pro-football-reference.com/players/S/SandRe00.htm"
+      },
+      {
+        "name": "Bishop Sankey",
+        "yearsActive": "2014-2015",
+        "url": "https://www.pro-football-reference.com/players/S/SankBi00.htm"
+      },
+      {
+        "name": "Cecil Sapp",
+        "yearsActive": "2003-2008",
+        "url": "https://www.pro-football-reference.com/players/S/SappCe00.htm"
+      },
+      {
+        "name": "Broderick Sargent",
+        "yearsActive": "1986-1989",
+        "url": "https://www.pro-football-reference.com/players/S/SargBr00.htm"
+      },
+      {
+        "name": "Mekhi Sargent",
+        "yearsActive": "2021-2021",
+        "url": "https://www.pro-football-reference.com/players/S/SargMe00.htm"
+      },
+      {
+        "name": "Martin Sartin",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/S/SartMa20.htm"
+      },
+      {
+        "name": "Brian Satterfield",
+        "yearsActive": "1996-1996",
+        "url": "https://www.pro-football-reference.com/players/S/SattBr20.htm"
+      },
+      {
+        "name": "Dantrell Savage",
+        "yearsActive": "2008-2009",
+        "url": "https://www.pro-football-reference.com/players/S/SavaDa20.htm"
+      },
+      {
+        "name": "Gale Sayers",
+        "yearsActive": "1965-1971",
+        "url": "https://www.pro-football-reference.com/players/S/SayeGa00.htm"
+      },
+      {
+        "name": "Ron Sayers",
+        "yearsActive": "1969-1969",
+        "url": "https://www.pro-football-reference.com/players/S/SayeRo00.htm"
+      },
+      {
+        "name": "Jacob Saylors",
+        "yearsActive": "2025-2025",
+        "url": "https://www.pro-football-reference.com/players/S/SaylJa00.htm"
+      },
+      {
+        "name": "Sam Scarber",
+        "yearsActive": "1975-1976",
+        "url": "https://www.pro-football-reference.com/players/S/ScarSa00.htm"
+      },
+      {
+        "name": "Bo Scarbrough",
+        "yearsActive": "2019-2020",
+        "url": "https://www.pro-football-reference.com/players/S/ScarBo01.htm"
+      },
+      {
+        "name": "Jordan Scarlett",
+        "yearsActive": "2019-2021",
+        "url": "https://www.pro-football-reference.com/players/S/ScarJo00.htm"
+      },
+      {
+        "name": "Owen Schmitt",
+        "yearsActive": "2008-2012",
+        "url": "https://www.pro-football-reference.com/players/S/SchmOw00.htm"
+      },
+      {
+        "name": "Steven Schnarr",
+        "yearsActive": "1975-1975",
+        "url": "https://www.pro-football-reference.com/players/S/SchnSt20.htm"
+      },
+      {
+        "name": "Cody Schrader",
+        "yearsActive": "2024-2025",
+        "url": "https://www.pro-football-reference.com/players/S/SchrCo00.htm"
+      },
+      {
+        "name": "Larry Schreiber",
+        "yearsActive": "1971-1976",
+        "url": "https://www.pro-football-reference.com/players/S/SchrLa00.htm"
+      },
+      {
+        "name": "Randy Schultz",
+        "yearsActive": "1966-1968",
+        "url": "https://www.pro-football-reference.com/players/S/ShulRa00.htm"
+      },
+      {
+        "name": "Josh Scobey",
+        "yearsActive": "2003-2007",
+        "url": "https://www.pro-football-reference.com/players/S/ScobJo00.htm"
+      },
+      {
+        "name": "Bernard Scott",
+        "yearsActive": "2009-2013",
+        "url": "https://www.pro-football-reference.com/players/S/ScotBe00.htm"
+      },
+      {
+        "name": "Bo Scott",
+        "yearsActive": "1969-1974",
+        "url": "https://www.pro-football-reference.com/players/S/ScotBo01.htm"
+      },
+      {
+        "name": "Boston Scott",
+        "yearsActive": "2018-2023",
+        "url": "https://www.pro-football-reference.com/players/S/ScotBo02.htm"
+      },
+      {
+        "name": "Da'Rel Scott",
+        "yearsActive": "2011-2013",
+        "url": "https://www.pro-football-reference.com/players/S/ScotDa01.htm"
+      },
+      {
+        "name": "Kevin Scott",
+        "yearsActive": "1988-1989",
+        "url": "https://www.pro-football-reference.com/players/S/ScotKe20.htm"
+      },
+      {
+        "name": "Ronald Scott",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/S/ScotRo20.htm"
+      },
+      {
+        "name": "Zavier Scott",
+        "yearsActive": "2025-2025",
+        "url": "https://www.pro-football-reference.com/players/S/ScotZa00.htm"
+      },
+      {
+        "name": "Rob Scribner",
+        "yearsActive": "1973-1976",
+        "url": "https://www.pro-football-reference.com/players/S/ScriRo00.htm"
+      },
+      {
+        "name": "Trey Sermon",
+        "yearsActive": "2021-2025",
+        "url": "https://www.pro-football-reference.com/players/S/SermTr00.htm"
+      },
+      {
+        "name": "John Settle",
+        "yearsActive": "1987-1990",
+        "url": "https://www.pro-football-reference.com/players/S/SettJo00.htm"
+      },
+      {
+        "name": "Aaron Shampklin",
+        "yearsActive": "2024-2024",
+        "url": "https://www.pro-football-reference.com/players/S/ShamAa00.htm"
+      },
+      {
+        "name": "Harold Shaw",
+        "yearsActive": "1998-2000",
+        "url": "https://www.pro-football-reference.com/players/S/ShawHa00.htm"
+      },
+      {
+        "name": "Sedrick Shaw",
+        "yearsActive": "1997-1999",
+        "url": "https://www.pro-football-reference.com/players/S/ShawSe00.htm"
+      },
+      {
+        "name": "Kory Sheets",
+        "yearsActive": "2009-2009",
+        "url": "https://www.pro-football-reference.com/players/S/SheeKo00.htm"
+      },
+      {
+        "name": "Rashaan Shehee",
+        "yearsActive": "1998-1999",
+        "url": "https://www.pro-football-reference.com/players/S/ShehRa00.htm"
+      },
+      {
+        "name": "Willie Shelby",
+        "yearsActive": "1976-1978",
+        "url": "https://www.pro-football-reference.com/players/S/ShelWi00.htm"
+      },
+      {
+        "name": "Eric Shelton",
+        "yearsActive": "2006-2006",
+        "url": "https://www.pro-football-reference.com/players/S/ShelEr00.htm"
+      },
+      {
+        "name": "Johnny Shepherd",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/S/ShepJo20.htm"
+      },
+      {
+        "name": "Anthony Sherman",
+        "yearsActive": "2011-2020",
+        "url": "https://www.pro-football-reference.com/players/S/SherAn00.htm"
+      },
+      {
+        "name": "Heath Sherman",
+        "yearsActive": "1989-1993",
+        "url": "https://www.pro-football-reference.com/players/S/SherHe00.htm"
+      },
+      {
+        "name": "Paul Shields",
+        "yearsActive": "1999-2000",
+        "url": "https://www.pro-football-reference.com/players/S/ShiePa00.htm"
+      },
+      {
+        "name": "Will Shipley",
+        "yearsActive": "2024-2025",
+        "url": "https://www.pro-football-reference.com/players/S/ShipWi00.htm"
+      },
+      {
+        "name": "Marcel Shipp",
+        "yearsActive": "2001-2007",
+        "url": "https://www.pro-football-reference.com/players/S/ShipMa00.htm"
+      },
+      {
+        "name": "Roy Shivers",
+        "yearsActive": "1966-1972",
+        "url": "https://www.pro-football-reference.com/players/S/ShivRo00.htm"
+      },
+      {
+        "name": "Don Shy",
+        "yearsActive": "1967-1973",
+        "url": "https://www.pro-football-reference.com/players/S/ShyxDo00.htm"
+      },
+      {
+        "name": "Les Shy",
+        "yearsActive": "1966-1970",
+        "url": "https://www.pro-football-reference.com/players/S/ShyxLe00.htm"
+      },
+      {
+        "name": "Jimmy Sidle",
+        "yearsActive": "1966-1966",
+        "url": "https://www.pro-football-reference.com/players/S/SidlJi00.htm"
+      },
+      {
+        "name": "Vai Sikahema",
+        "yearsActive": "1986-1993",
+        "url": "https://www.pro-football-reference.com/players/S/SikaVa00.htm"
+      },
+      {
+        "name": "John Simon",
+        "yearsActive": "2002-2003",
+        "url": "https://www.pro-football-reference.com/players/S/SimoJo00.htm"
+      },
+      {
+        "name": "Ken Simonton",
+        "yearsActive": "2003-2003",
+        "url": "https://www.pro-football-reference.com/players/S/SimoKe00.htm"
+      },
+      {
+        "name": "Chad Simpson",
+        "yearsActive": "2008-2010",
+        "url": "https://www.pro-football-reference.com/players/S/SimpCh00.htm"
+      },
+      {
+        "name": "Nate Simpson",
+        "yearsActive": "1977-1979",
+        "url": "https://www.pro-football-reference.com/players/S/SimpNa20.htm"
+      },
+      {
+        "name": "O.J. Simpson",
+        "yearsActive": "1969-1979",
+        "url": "https://www.pro-football-reference.com/players/S/SimpO.00.htm"
+      },
+      {
+        "name": "Billy Sims",
+        "yearsActive": "1980-1984",
+        "url": "https://www.pro-football-reference.com/players/S/SimsBi00.htm"
+      },
+      {
+        "name": "Charles Sims",
+        "yearsActive": "2014-2017",
+        "url": "https://www.pro-football-reference.com/players/S/SimsCh00.htm"
+      },
+      {
+        "name": "David Sims",
+        "yearsActive": "1977-1979",
+        "url": "https://www.pro-football-reference.com/players/S/SimsDa00.htm"
+      },
+      {
+        "name": "James Sims",
+        "yearsActive": "2006-2006",
+        "url": "https://www.pro-football-reference.com/players/S/SimsJa00.htm"
+      },
+      {
+        "name": "Devin Singletary",
+        "yearsActive": "2019-2025",
+        "url": "https://www.pro-football-reference.com/players/S/SingDe00.htm"
+      },
+      {
+        "name": "Cam Skattebo",
+        "yearsActive": "2025-2025",
+        "url": "https://www.pro-football-reference.com/players/S/SkatCa00.htm"
+      },
+      {
+        "name": "John Skibinski",
+        "yearsActive": "1978-1981",
+        "url": "https://www.pro-football-reference.com/players/S/SkibJo21.htm"
+      },
+      {
+        "name": "Steve Slaton",
+        "yearsActive": "2008-2011",
+        "url": "https://www.pro-football-reference.com/players/S/SlatSt00.htm"
+      },
+      {
+        "name": "Leroy Sledge",
+        "yearsActive": "1971-1971",
+        "url": "https://www.pro-football-reference.com/players/S/SledLe00.htm"
+      },
+      {
+        "name": "Kiero Small",
+        "yearsActive": "2014-2014",
+        "url": "https://www.pro-football-reference.com/players/S/SmalKi00.htm"
+      },
+      {
+        "name": "Wendell Smallwood",
+        "yearsActive": "2016-2021",
+        "url": "https://www.pro-football-reference.com/players/S/SmalWe00.htm"
+      },
+      {
+        "name": "Ian Smart",
+        "yearsActive": "2004-2004",
+        "url": "https://www.pro-football-reference.com/players/S/SmarIa00.htm"
+      },
+      {
+        "name": "Rod Smart",
+        "yearsActive": "2001-2005",
+        "url": "https://www.pro-football-reference.com/players/S/SmarRo00.htm"
+      },
+      {
+        "name": "Tommie Smiley",
+        "yearsActive": "1968-1970",
+        "url": "https://www.pro-football-reference.com/players/S/SmilTo00.htm"
+      },
+      {
+        "name": "Alfonso Smith",
+        "yearsActive": "2010-2014",
+        "url": "https://www.pro-football-reference.com/players/S/SmitAl22.htm"
+      },
+      {
+        "name": "Allen Smith",
+        "yearsActive": "1966-1967",
+        "url": "https://www.pro-football-reference.com/players/S/SmitAl00.htm"
+      },
+      {
+        "name": "Antone Smith",
+        "yearsActive": "2010-2016",
+        "url": "https://www.pro-football-reference.com/players/S/SmitAn01.htm"
+      },
+      {
+        "name": "Antowain Smith",
+        "yearsActive": "1997-2005",
+        "url": "https://www.pro-football-reference.com/players/S/SmitAn00.htm"
+      },
+      {
+        "name": "Armond Smith",
+        "yearsActive": "2011-2013",
+        "url": "https://www.pro-football-reference.com/players/S/SmitAr00.htm"
+      },
+      {
+        "name": "Barty Smith",
+        "yearsActive": "1974-1980",
+        "url": "https://www.pro-football-reference.com/players/S/SmitBa00.htm"
+      },
+      {
+        "name": "Brashard Smith",
+        "yearsActive": "2025-2025",
+        "url": "https://www.pro-football-reference.com/players/S/SmitBr09.htm"
+      },
+      {
+        "name": "Charlie Smith",
+        "yearsActive": "1968-1975",
+        "url": "https://www.pro-football-reference.com/players/S/SmitCh01.htm"
+      },
+      {
+        "name": "Chris Smith",
+        "yearsActive": "1986-1987",
+        "url": "https://www.pro-football-reference.com/players/S/SmitCh22.htm"
+      },
+      {
+        "name": "Clifton Smith",
+        "yearsActive": "2008-2010",
+        "url": "https://www.pro-football-reference.com/players/S/SmitCl22.htm"
+      },
+      {
+        "name": "Dave Smith",
+        "yearsActive": "1970-1970",
+        "url": "https://www.pro-football-reference.com/players/S/SmitDa01.htm"
+      },
+      {
+        "name": "De'Veon Smith",
+        "yearsActive": "2017-2017",
+        "url": "https://www.pro-football-reference.com/players/S/SmitDe06.htm"
+      },
+      {
+        "name": "Dennis Smith",
+        "yearsActive": "1990-1990",
+        "url": "https://www.pro-football-reference.com/players/S/SmitDe20.htm"
+      },
+      {
+        "name": "Detron Smith",
+        "yearsActive": "1996-2003",
+        "url": "https://www.pro-football-reference.com/players/S/SmitDe00.htm"
+      },
+      {
+        "name": "Dreamius Smith",
+        "yearsActive": "2015-2015",
+        "url": "https://www.pro-football-reference.com/players/S/SmitDr02.htm"
+      },
+      {
+        "name": "Emmitt Smith",
+        "yearsActive": "1990-2004",
+        "url": "https://www.pro-football-reference.com/players/S/SmitEm00.htm"
+      },
+      {
+        "name": "Ito Smith",
+        "yearsActive": "2018-2021",
+        "url": "https://www.pro-football-reference.com/players/S/SmitIt00.htm"
+      },
+      {
+        "name": "Jeff Smith",
+        "yearsActive": "1985-1988",
+        "url": "https://www.pro-football-reference.com/players/S/SmitJe00.htm"
+      },
+      {
+        "name": "Jerome Smith",
+        "yearsActive": "2014-2014",
+        "url": "https://www.pro-football-reference.com/players/S/SmitJe02.htm"
+      },
+      {
+        "name": "Jimmy Smith",
+        "yearsActive": "1984-1987",
+        "url": "https://www.pro-football-reference.com/players/S/SmitJi23.htm"
+      },
+      {
+        "name": "Kevin Smith",
+        "yearsActive": "2008-2012",
+        "url": "https://www.pro-football-reference.com/players/S/SmitKe02.htm"
+      },
+      {
+        "name": "Kolby Smith",
+        "yearsActive": "2007-2009",
+        "url": "https://www.pro-football-reference.com/players/S/SmitKo00.htm"
+      },
+      {
+        "name": "Lamar Smith",
+        "yearsActive": "1994-2003",
+        "url": "https://www.pro-football-reference.com/players/S/SmitLa00.htm"
+      },
+      {
+        "name": "Larry Smith",
+        "yearsActive": "1969-1974",
+        "url": "https://www.pro-football-reference.com/players/S/SmitLa02.htm"
+      },
+      {
+        "name": "Laverne Smith",
+        "yearsActive": "1977-1977",
+        "url": "https://www.pro-football-reference.com/players/S/SmitLa01.htm"
+      },
+      {
+        "name": "Maurice Smith",
+        "yearsActive": "2000-2002",
+        "url": "https://www.pro-football-reference.com/players/S/SmitMa00.htm"
+      },
+      {
+        "name": "Michael Smith",
+        "yearsActive": "2012-2012",
+        "url": "https://www.pro-football-reference.com/players/S/SmitMi01.htm"
+      },
+      {
+        "name": "Musa Smith",
+        "yearsActive": "2003-2007",
+        "url": "https://www.pro-football-reference.com/players/S/SmitMu00.htm"
+      },
+      {
+        "name": "Onterrio Smith",
+        "yearsActive": "2003-2004",
+        "url": "https://www.pro-football-reference.com/players/S/SmitOn00.htm"
+      },
+      {
+        "name": "Oscar Smith",
+        "yearsActive": "1986-1986",
+        "url": "https://www.pro-football-reference.com/players/S/SmitOs20.htm"
+      },
+      {
+        "name": "Paul Smith",
+        "yearsActive": "2000-2007",
+        "url": "https://www.pro-football-reference.com/players/S/SmitPa00.htm"
+      },
+      {
+        "name": "Robert Smith",
+        "yearsActive": "1993-2000",
+        "url": "https://www.pro-football-reference.com/players/S/SmitRo00.htm"
+      },
+      {
+        "name": "Rod Smith",
+        "yearsActive": "2015-2019",
+        "url": "https://www.pro-football-reference.com/players/S/SmitRo06.htm"
+      },
+      {
+        "name": "Rodney Smith",
+        "yearsActive": "2020-2021",
+        "url": "https://www.pro-football-reference.com/players/S/SmitRo08.htm"
+      },
+      {
+        "name": "Russ Smith",
+        "yearsActive": "1967-1970",
+        "url": "https://www.pro-football-reference.com/players/S/SmitRu00.htm"
+      },
+      {
+        "name": "Sammie Smith",
+        "yearsActive": "1989-1992",
+        "url": "https://www.pro-football-reference.com/players/S/SmitSa00.htm"
+      },
+      {
+        "name": "Sherman Smith",
+        "yearsActive": "1976-1983",
+        "url": "https://www.pro-football-reference.com/players/S/SmitSh00.htm"
+      },
+      {
+        "name": "Steve Smith",
+        "yearsActive": "1987-1995",
+        "url": "https://www.pro-football-reference.com/players/S/SmitSt00.htm"
+      },
+      {
+        "name": "Thomas Smith",
+        "yearsActive": "1973-1973",
+        "url": "https://www.pro-football-reference.com/players/S/SmitTh20.htm"
+      },
+      {
+        "name": "Timmy Smith",
+        "yearsActive": "1987-1990",
+        "url": "https://www.pro-football-reference.com/players/S/SmitTi00.htm"
+      },
+      {
+        "name": "Tony Smith",
+        "yearsActive": "1992-1994",
+        "url": "https://www.pro-football-reference.com/players/S/SmitTo00.htm"
+      },
+      {
+        "name": "Benny Snell Jr.",
+        "yearsActive": "2019-2022",
+        "url": "https://www.pro-football-reference.com/players/S/SnelBe00.htm"
+      },
+      {
+        "name": "Matt Snell",
+        "yearsActive": "1964-1972",
+        "url": "https://www.pro-football-reference.com/players/S/SnelMa00.htm"
+      },
+      {
+        "name": "Jason Snelling",
+        "yearsActive": "2007-2013",
+        "url": "https://www.pro-football-reference.com/players/S/SnelJa00.htm"
+      },
+      {
+        "name": "Olaniyi Sobomehin",
+        "yearsActive": "2008-2008",
+        "url": "https://www.pro-football-reference.com/players/S/SoboOl00.htm"
+      },
+      {
+        "name": "Chad Spann",
+        "yearsActive": "2011-2013",
+        "url": "https://www.pro-football-reference.com/players/S/SpanCh00.htm"
+      },
+      {
+        "name": "Tyjae Spears",
+        "yearsActive": "2023-2025",
+        "url": "https://www.pro-football-reference.com/players/S/SpeaTy00.htm"
+      },
+      {
+        "name": "Tim Spencer",
+        "yearsActive": "1985-1990",
+        "url": "https://www.pro-football-reference.com/players/S/SpenTi00.htm"
+      },
+      {
+        "name": "Todd Spencer",
+        "yearsActive": "1984-1987",
+        "url": "https://www.pro-football-reference.com/players/S/SpenTo00.htm"
+      },
+      {
+        "name": "Willie Spencer",
+        "yearsActive": "1976-1978",
+        "url": "https://www.pro-football-reference.com/players/S/SpenWi00.htm"
+      },
+      {
+        "name": "Irving Spikes",
+        "yearsActive": "1994-1997",
+        "url": "https://www.pro-football-reference.com/players/S/SpikIr00.htm"
+      },
+      {
+        "name": "C.J. Spiller",
+        "yearsActive": "2010-2017",
+        "url": "https://www.pro-football-reference.com/players/S/SpilC.00.htm"
+      },
+      {
+        "name": "Isaiah Spiller",
+        "yearsActive": "2022-2023",
+        "url": "https://www.pro-football-reference.com/players/S/SpilIs00.htm"
+      },
+      {
+        "name": "Ron Springs",
+        "yearsActive": "1979-1986",
+        "url": "https://www.pro-football-reference.com/players/S/SpriRo00.htm"
+      },
+      {
+        "name": "Darren Sproles",
+        "yearsActive": "2005-2019",
+        "url": "https://www.pro-football-reference.com/players/S/SproDa00.htm"
+      },
+      {
+        "name": "Siran Stacy",
+        "yearsActive": "1992-1992",
+        "url": "https://www.pro-football-reference.com/players/S/StacSi20.htm"
+      },
+      {
+        "name": "Zac Stacy",
+        "yearsActive": "2013-2015",
+        "url": "https://www.pro-football-reference.com/players/S/StacZa00.htm"
+      },
+      {
+        "name": "Duce Staley",
+        "yearsActive": "1997-2006",
+        "url": "https://www.pro-football-reference.com/players/S/StalDu00.htm"
+      },
+      {
+        "name": "Haskel Stanback",
+        "yearsActive": "1974-1979",
+        "url": "https://www.pro-football-reference.com/players/S/StanHa00.htm"
+      },
+      {
+        "name": "Jeff Stanciel",
+        "yearsActive": "1969-1969",
+        "url": "https://www.pro-football-reference.com/players/S/StanJe00.htm"
+      },
+      {
+        "name": "Ed Stansbury",
+        "yearsActive": "2002-2002",
+        "url": "https://www.pro-football-reference.com/players/S/StanEd20.htm"
+      },
+      {
+        "name": "Ken Starch",
+        "yearsActive": "1976-1976",
+        "url": "https://www.pro-football-reference.com/players/S/StarKe20.htm"
+      },
+      {
+        "name": "Chad Stark",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/S/StarCh20.htm"
+      },
+      {
+        "name": "James Starks",
+        "yearsActive": "2010-2016",
+        "url": "https://www.pro-football-reference.com/players/S/StarJa00.htm"
+      },
+      {
+        "name": "Robert Staten",
+        "yearsActive": "1996-1996",
+        "url": "https://www.pro-football-reference.com/players/S/StatRo20.htm"
+      },
+      {
+        "name": "Scott Stauch",
+        "yearsActive": "1981-1981",
+        "url": "https://www.pro-football-reference.com/players/S/StauSc20.htm"
+      },
+      {
+        "name": "Aaron Stecker",
+        "yearsActive": "2000-2009",
+        "url": "https://www.pro-football-reference.com/players/S/StecAa00.htm"
+      },
+      {
+        "name": "Carson Steele",
+        "yearsActive": "2024-2024",
+        "url": "https://www.pro-football-reference.com/players/S/SteeCa00.htm"
+      },
+      {
+        "name": "Anthony Steels",
+        "yearsActive": "1985-1987",
+        "url": "https://www.pro-football-reference.com/players/S/SteeAn20.htm"
+      },
+      {
+        "name": "Larry Stegent",
+        "yearsActive": "1971-1971",
+        "url": "https://www.pro-football-reference.com/players/S/StegLa00.htm"
+      },
+      {
+        "name": "John Stephens",
+        "yearsActive": "1988-1993",
+        "url": "https://www.pro-football-reference.com/players/S/StepJo00.htm"
+      },
+      {
+        "name": "Travis Stephens",
+        "yearsActive": "2002-2002",
+        "url": "https://www.pro-football-reference.com/players/S/StepTr01.htm"
+      },
+      {
+        "name": "Tremayne Stephens",
+        "yearsActive": "1998-1999",
+        "url": "https://www.pro-football-reference.com/players/S/StepTr00.htm"
+      },
+      {
+        "name": "LaRod Stephens-Howling",
+        "yearsActive": "2009-2013",
+        "url": "https://www.pro-football-reference.com/players/S/StepLa00.htm"
+      },
+      {
+        "name": "John Sterling",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/S/SterJo20.htm"
+      },
+      {
+        "name": "Howard Stevens",
+        "yearsActive": "1973-1977",
+        "url": "https://www.pro-football-reference.com/players/S/StevHo00.htm"
+      },
+      {
+        "name": "Rhamondre Stevenson",
+        "yearsActive": "2021-2025",
+        "url": "https://www.pro-football-reference.com/players/S/StevRh00.htm"
+      },
+      {
+        "name": "Curtis Stewart",
+        "yearsActive": "1989-1989",
+        "url": "https://www.pro-football-reference.com/players/S/StewCu20.htm"
+      },
+      {
+        "name": "James Stewart",
+        "yearsActive": "1995-1995",
+        "url": "https://www.pro-football-reference.com/players/S/StewJa20.htm"
+      },
+      {
+        "name": "James Stewart",
+        "yearsActive": "1995-2002",
+        "url": "https://www.pro-football-reference.com/players/S/StewJa00.htm"
+      },
+      {
+        "name": "Jonathan Stewart",
+        "yearsActive": "2008-2018",
+        "url": "https://www.pro-football-reference.com/players/S/StewJo00.htm"
+      },
+      {
+        "name": "Shyrone Stith",
+        "yearsActive": "2000-2002",
+        "url": "https://www.pro-football-reference.com/players/S/StitSh00.htm"
+      },
+      {
+        "name": "Ralph Stockemer",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/S/StocRa20.htm"
+      },
+      {
+        "name": "Byron Storer",
+        "yearsActive": "2007-2008",
+        "url": "https://www.pro-football-reference.com/players/S/StorBy00.htm"
+      },
+      {
+        "name": "Mike Strachan",
+        "yearsActive": "1975-1980",
+        "url": "https://www.pro-football-reference.com/players/S/StraMi00.htm"
+      },
+      {
+        "name": "Steve Strachan",
+        "yearsActive": "1985-1989",
+        "url": "https://www.pro-football-reference.com/players/S/StraSt00.htm"
+      },
+      {
+        "name": "Les Strayhorn",
+        "yearsActive": "1973-1974",
+        "url": "https://www.pro-football-reference.com/players/S/StraLe00.htm"
+      },
+      {
+        "name": "Jim Strong",
+        "yearsActive": "1970-1972",
+        "url": "https://www.pro-football-reference.com/players/S/StroJi00.htm"
+      },
+      {
+        "name": "Pierre Strong",
+        "yearsActive": "2022-2024",
+        "url": "https://www.pro-football-reference.com/players/S/StroPi00.htm"
+      },
+      {
+        "name": "Ray Strong",
+        "yearsActive": "1978-1982",
+        "url": "https://www.pro-football-reference.com/players/S/StroRa00.htm"
+      },
+      {
+        "name": "Deon Strother",
+        "yearsActive": "1994-1994",
+        "url": "https://www.pro-football-reference.com/players/S/StroDe20.htm"
+      },
+      {
+        "name": "Nicky Sualua",
+        "yearsActive": "1997-1998",
+        "url": "https://www.pro-football-reference.com/players/S/SualNi00.htm"
+      },
+      {
+        "name": "Lee Suggs",
+        "yearsActive": "2003-2006",
+        "url": "https://www.pro-football-reference.com/players/S/SuggLe00.htm"
+      },
+      {
+        "name": "Matt Suhey",
+        "yearsActive": "1980-1989",
+        "url": "https://www.pro-football-reference.com/players/S/SuheMa00.htm"
+      },
+      {
+        "name": "Tom Sullivan",
+        "yearsActive": "1972-1978",
+        "url": "https://www.pro-football-reference.com/players/S/SullTo00.htm"
+      },
+      {
+        "name": "Frank Summers",
+        "yearsActive": "2009-2014",
+        "url": "https://www.pro-football-reference.com/players/S/SummFr00.htm"
+      },
+      {
+        "name": "Tyrell Sutton",
+        "yearsActive": "2009-2010",
+        "url": "https://www.pro-football-reference.com/players/S/SuttTy00.htm"
+      },
+      {
+        "name": "George Swarn",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/S/SwarGe20.htm"
+      },
+      {
+        "name": "D'Andre Swift",
+        "yearsActive": "2020-2025",
+        "url": "https://www.pro-football-reference.com/players/S/SwifDA00.htm"
+      },
+      {
+        "name": "Harry Sydney",
+        "yearsActive": "1987-1992",
+        "url": "https://www.pro-football-reference.com/players/S/SydnHa00.htm"
+      }
+    ]
+  },
+  "WR": {
+    "pos": "WR",
+    "players": [
+      {
+        "name": "Greg Salas",
+        "yearsActive": "2011-2016",
+        "url": "https://www.pro-football-reference.com/players/S/SalaGr00.htm"
+      },
+      {
+        "name": "P.K. Sam",
+        "yearsActive": "2004-2004",
+        "url": "https://www.pro-football-reference.com/players/S/SamxP.20.htm"
+      },
+      {
+        "name": "Clint Sampson",
+        "yearsActive": "1983-1986",
+        "url": "https://www.pro-football-reference.com/players/S/SampCl00.htm"
+      },
+      {
+        "name": "DeMarco Sampson",
+        "yearsActive": "2011-2011",
+        "url": "https://www.pro-football-reference.com/players/S/SampDe00.htm"
+      },
+      {
+        "name": "Curtis Samuel",
+        "yearsActive": "2017-2025",
+        "url": "https://www.pro-football-reference.com/players/S/SamuCu00.htm"
+      },
+      {
+        "name": "Deebo Samuel",
+        "yearsActive": "2019-2025",
+        "url": "https://www.pro-football-reference.com/players/S/SamuDe00.htm"
+      },
+      {
+        "name": "Ace Sanders",
+        "yearsActive": "2013-2014",
+        "url": "https://www.pro-football-reference.com/players/S/SandAc00.htm"
+      },
+      {
+        "name": "Braylon Sanders",
+        "yearsActive": "2022-2022",
+        "url": "https://www.pro-football-reference.com/players/S/SandBr00.htm"
+      },
+      {
+        "name": "Chris Sanders",
+        "yearsActive": "1995-2001",
+        "url": "https://www.pro-football-reference.com/players/S/SandCh00.htm"
+      },
+      {
+        "name": "Chris Sanders",
+        "yearsActive": "1997-1997",
+        "url": "https://www.pro-football-reference.com/players/S/SandCh20.htm"
+      },
+      {
+        "name": "Emmanuel Sanders",
+        "yearsActive": "2010-2021",
+        "url": "https://www.pro-football-reference.com/players/S/SandEm00.htm"
+      },
+      {
+        "name": "Frank Sanders",
+        "yearsActive": "1995-2003",
+        "url": "https://www.pro-football-reference.com/players/S/SandFr00.htm"
+      },
+      {
+        "name": "Ricky Sanders",
+        "yearsActive": "1986-1995",
+        "url": "https://www.pro-football-reference.com/players/S/SandRi00.htm"
+      },
+      {
+        "name": "Steve Sanders",
+        "yearsActive": "2008-2008",
+        "url": "https://www.pro-football-reference.com/players/S/SandSt20.htm"
+      },
+      {
+        "name": "Mohamed Sanu",
+        "yearsActive": "2012-2021",
+        "url": "https://www.pro-football-reference.com/players/S/SanuMo00.htm"
+      },
+      {
+        "name": "Dane Sanzenbacher",
+        "yearsActive": "2011-2014",
+        "url": "https://www.pro-football-reference.com/players/S/SanzDa00.htm"
+      },
+      {
+        "name": "Howard Satterwhite",
+        "yearsActive": "1976-1977",
+        "url": "https://www.pro-football-reference.com/players/S/SattHo00.htm"
+      },
+      {
+        "name": "C.J. Saunders",
+        "yearsActive": "2021-2021",
+        "url": "https://www.pro-football-reference.com/players/S/SaunCJ00.htm"
+      },
+      {
+        "name": "Jalen Saunders",
+        "yearsActive": "2014-2014",
+        "url": "https://www.pro-football-reference.com/players/S/SaunJa00.htm"
+      },
+      {
+        "name": "Dwight Scales",
+        "yearsActive": "1976-1984",
+        "url": "https://www.pro-football-reference.com/players/S/ScalDw00.htm"
+      },
+      {
+        "name": "Jake Schifino",
+        "yearsActive": "2003-2004",
+        "url": "https://www.pro-football-reference.com/players/S/SchiJa20.htm"
+      },
+      {
+        "name": "Chaz Schilens",
+        "yearsActive": "2008-2012",
+        "url": "https://www.pro-football-reference.com/players/S/SchiCh00.htm"
+      },
+      {
+        "name": "Andy Schillinger",
+        "yearsActive": "1988-1988",
+        "url": "https://www.pro-football-reference.com/players/S/SchiAn20.htm"
+      },
+      {
+        "name": "Spencer Schnell",
+        "yearsActive": "2019-2019",
+        "url": "https://www.pro-football-reference.com/players/S/SchnSp00.htm"
+      },
+      {
+        "name": "Bill Schroeder",
+        "yearsActive": "1997-2004",
+        "url": "https://www.pro-football-reference.com/players/S/SchrBi00.htm"
+      },
+      {
+        "name": "Steve Schubert",
+        "yearsActive": "1974-1979",
+        "url": "https://www.pro-football-reference.com/players/S/SchuSt00.htm"
+      },
+      {
+        "name": "John Schultz",
+        "yearsActive": "1976-1978",
+        "url": "https://www.pro-football-reference.com/players/S/SchuJo00.htm"
+      },
+      {
+        "name": "Anthony Schwartz",
+        "yearsActive": "2021-2022",
+        "url": "https://www.pro-football-reference.com/players/S/SchwAn00.htm"
+      },
+      {
+        "name": "Scott Schwedes",
+        "yearsActive": "1987-1990",
+        "url": "https://www.pro-football-reference.com/players/S/SchwSc00.htm"
+      },
+      {
+        "name": "Glenn Scolnik",
+        "yearsActive": "1973-1973",
+        "url": "https://www.pro-football-reference.com/players/S/ScolGl20.htm"
+      },
+      {
+        "name": "Chuck Scott",
+        "yearsActive": "1986-1987",
+        "url": "https://www.pro-football-reference.com/players/S/ScotCh22.htm"
+      },
+      {
+        "name": "Da'Mari Scott",
+        "yearsActive": "2018-2019",
+        "url": "https://www.pro-football-reference.com/players/S/ScotDa02.htm"
+      },
+      {
+        "name": "Darnay Scott",
+        "yearsActive": "1994-2002",
+        "url": "https://www.pro-football-reference.com/players/S/ScotDa00.htm"
+      },
+      {
+        "name": "Freddie Scott",
+        "yearsActive": "1974-1983",
+        "url": "https://www.pro-football-reference.com/players/S/ScotFr01.htm"
+      },
+      {
+        "name": "Freddie Scott",
+        "yearsActive": "1996-1998",
+        "url": "https://www.pro-football-reference.com/players/S/ScotFr00.htm"
+      },
+      {
+        "name": "Gari Scott",
+        "yearsActive": "2001-2001",
+        "url": "https://www.pro-football-reference.com/players/S/ScotGa00.htm"
+      },
+      {
+        "name": "Jaleel Scott",
+        "yearsActive": "2019-2020",
+        "url": "https://www.pro-football-reference.com/players/S/ScotJa02.htm"
+      },
+      {
+        "name": "James Scott",
+        "yearsActive": "1976-1983",
+        "url": "https://www.pro-football-reference.com/players/S/ScotJa00.htm"
+      },
+      {
+        "name": "Lindsay Scott",
+        "yearsActive": "1982-1985",
+        "url": "https://www.pro-football-reference.com/players/S/ScotLi00.htm"
+      },
+      {
+        "name": "Patrick Scott",
+        "yearsActive": "1987-1988",
+        "url": "https://www.pro-football-reference.com/players/S/ScotPa00.htm"
+      },
+      {
+        "name": "Rashawn Scott",
+        "yearsActive": "2016-2017",
+        "url": "https://www.pro-football-reference.com/players/S/ScotRa01.htm"
+      },
+      {
+        "name": "Tyler Scott",
+        "yearsActive": "2023-2024",
+        "url": "https://www.pro-football-reference.com/players/S/ScotTy00.htm"
+      },
+      {
+        "name": "Ricky Seals-Jones",
+        "yearsActive": "2017-2021",
+        "url": "https://www.pro-football-reference.com/players/S/SealRi00.htm"
+      },
+      {
+        "name": "Mark Seay",
+        "yearsActive": "1993-1997",
+        "url": "https://www.pro-football-reference.com/players/S/SeayMa00.htm"
+      },
+      {
+        "name": "Virgil Seay",
+        "yearsActive": "1981-1984",
+        "url": "https://www.pro-football-reference.com/players/S/SeayVi00.htm"
+      },
+      {
+        "name": "Ron Sellers",
+        "yearsActive": "1969-1973",
+        "url": "https://www.pro-football-reference.com/players/S/SellRo00.htm"
+      },
+      {
+        "name": "Jim Seymour",
+        "yearsActive": "1970-1972",
+        "url": "https://www.pro-football-reference.com/players/S/SeymJi00.htm"
+      },
+      {
+        "name": "Rashid Shaheed",
+        "yearsActive": "2022-2025",
+        "url": "https://www.pro-football-reference.com/players/S/ShahRa00.htm"
+      },
+      {
+        "name": "Stanley Shakespeare",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/S/ShakSt20.htm"
+      },
+      {
+        "name": "Khalil Shakir",
+        "yearsActive": "2022-2025",
+        "url": "https://www.pro-football-reference.com/players/S/ShakKh00.htm"
+      },
+      {
+        "name": "Ron Shanklin",
+        "yearsActive": "1970-1976",
+        "url": "https://www.pro-football-reference.com/players/S/ShanRo00.htm"
+      },
+      {
+        "name": "Larry Shannon",
+        "yearsActive": "1999-1999",
+        "url": "https://www.pro-football-reference.com/players/S/ShanLa20.htm"
+      },
+      {
+        "name": "Hunter Sharp",
+        "yearsActive": "2017-2017",
+        "url": "https://www.pro-football-reference.com/players/S/SharHu01.htm"
+      },
+      {
+        "name": "Sterling Sharpe",
+        "yearsActive": "1988-1994",
+        "url": "https://www.pro-football-reference.com/players/S/SharSt00.htm"
+      },
+      {
+        "name": "Tajae Sharpe",
+        "yearsActive": "2016-2021",
+        "url": "https://www.pro-football-reference.com/players/S/SharTa00.htm"
+      },
+      {
+        "name": "Tyrell Shavers",
+        "yearsActive": "2024-2025",
+        "url": "https://www.pro-football-reference.com/players/S/ShavTy00.htm"
+      },
+      {
+        "name": "Tyrone Shavers",
+        "yearsActive": "1991-1991",
+        "url": "https://www.pro-football-reference.com/players/S/ShavTy20.htm"
+      },
+      {
+        "name": "Bob Shaw",
+        "yearsActive": "1970-1970",
+        "url": "https://www.pro-football-reference.com/players/S/ShawBo01.htm"
+      },
+      {
+        "name": "Bobby Shaw",
+        "yearsActive": "1999-2004",
+        "url": "https://www.pro-football-reference.com/players/S/ShawBo00.htm"
+      },
+      {
+        "name": "Kenny Shedd",
+        "yearsActive": "1996-2000",
+        "url": "https://www.pro-football-reference.com/players/S/ShedKe00.htm"
+      },
+      {
+        "name": "Laviska Shenault Jr.",
+        "yearsActive": "2020-2024",
+        "url": "https://www.pro-football-reference.com/players/S/ShenLa00.htm"
+      },
+      {
+        "name": "Derrick Shepard",
+        "yearsActive": "1987-1991",
+        "url": "https://www.pro-football-reference.com/players/S/ShepDe00.htm"
+      },
+      {
+        "name": "Russell Shepard",
+        "yearsActive": "2013-2019",
+        "url": "https://www.pro-football-reference.com/players/S/ShepRu00.htm"
+      },
+      {
+        "name": "Sterling Shepard",
+        "yearsActive": "2016-2025",
+        "url": "https://www.pro-football-reference.com/players/S/ShepSt00.htm"
+      },
+      {
+        "name": "Darrius Shepherd",
+        "yearsActive": "2019-2020",
+        "url": "https://www.pro-football-reference.com/players/S/ShepDa00.htm"
+      },
+      {
+        "name": "Edell Shepherd",
+        "yearsActive": "2003-2006",
+        "url": "https://www.pro-football-reference.com/players/S/ShepEd00.htm"
+      },
+      {
+        "name": "Leslie Shepherd",
+        "yearsActive": "1994-2000",
+        "url": "https://www.pro-football-reference.com/players/S/ShepLe00.htm"
+      },
+      {
+        "name": "Trent Sherfield",
+        "yearsActive": "2018-2025",
+        "url": "https://www.pro-football-reference.com/players/S/SherTr00.htm"
+      },
+      {
+        "name": "Bob Sherlag",
+        "yearsActive": "1966-1966",
+        "url": "https://www.pro-football-reference.com/players/S/SherBo00.htm"
+      },
+      {
+        "name": "Mike Sherrard",
+        "yearsActive": "1986-1996",
+        "url": "https://www.pro-football-reference.com/players/S/SherMi00.htm"
+      },
+      {
+        "name": "James Shibest",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/S/ShibJa20.htm"
+      },
+      {
+        "name": "Jordan Shipley",
+        "yearsActive": "2010-2012",
+        "url": "https://www.pro-football-reference.com/players/S/ShipJo00.htm"
+      },
+      {
+        "name": "Justin Shorter",
+        "yearsActive": "2024-2025",
+        "url": "https://www.pro-football-reference.com/players/S/ShorJu00.htm"
+      },
+      {
+        "name": "George Shorthose",
+        "yearsActive": "1985-1985",
+        "url": "https://www.pro-football-reference.com/players/S/ShorGe20.htm"
+      },
+      {
+        "name": "Cecil Shorts",
+        "yearsActive": "2011-2016",
+        "url": "https://www.pro-football-reference.com/players/S/ShorCe00.htm"
+      },
+      {
+        "name": "David Shula",
+        "yearsActive": "1981-1981",
+        "url": "https://www.pro-football-reference.com/players/S/ShulDa20.htm"
+      },
+      {
+        "name": "Mike Shumann",
+        "yearsActive": "1978-1983",
+        "url": "https://www.pro-football-reference.com/players/S/ShumMi00.htm"
+      },
+      {
+        "name": "Mike Siani",
+        "yearsActive": "1972-1980",
+        "url": "https://www.pro-football-reference.com/players/S/SianMi00.htm"
+      },
+      {
+        "name": "Mike Siano",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/S/SianMi20.htm"
+      },
+      {
+        "name": "David Sills V",
+        "yearsActive": "2021-2025",
+        "url": "https://www.pro-football-reference.com/players/S/SillDa01.htm"
+      },
+      {
+        "name": "Nilo Silvan",
+        "yearsActive": "1996-1996",
+        "url": "https://www.pro-football-reference.com/players/S/SilvNi20.htm"
+      },
+      {
+        "name": "Jeff Simmons",
+        "yearsActive": "1983-1983",
+        "url": "https://www.pro-football-reference.com/players/S/SimmJe20.htm"
+      },
+      {
+        "name": "Sam Simmons",
+        "yearsActive": "2003-2003",
+        "url": "https://www.pro-football-reference.com/players/S/SimmSa20.htm"
+      },
+      {
+        "name": "Stacey Simmons",
+        "yearsActive": "1990-1990",
+        "url": "https://www.pro-football-reference.com/players/S/SimmSt20.htm"
+      },
+      {
+        "name": "Tony Simmons",
+        "yearsActive": "1998-2002",
+        "url": "https://www.pro-football-reference.com/players/S/SimmTo00.htm"
+      },
+      {
+        "name": "Jerome Simpson",
+        "yearsActive": "2008-2015",
+        "url": "https://www.pro-football-reference.com/players/S/SimpJe00.htm"
+      },
+      {
+        "name": "Cam Sims",
+        "yearsActive": "2018-2022",
+        "url": "https://www.pro-football-reference.com/players/S/SimsCa00.htm"
+      },
+      {
+        "name": "Steven Sims",
+        "yearsActive": "2019-2025",
+        "url": "https://www.pro-football-reference.com/players/S/SimsSt00.htm"
+      },
+      {
+        "name": "Mike Sims-Walker",
+        "yearsActive": "2008-2011",
+        "url": "https://www.pro-football-reference.com/players/W/WalkMi01.htm"
+      },
+      {
+        "name": "Nate Singleton",
+        "yearsActive": "1993-1997",
+        "url": "https://www.pro-football-reference.com/players/S/SingNa00.htm"
+      },
+      {
+        "name": "Bobby Sippio",
+        "yearsActive": "2007-2007",
+        "url": "https://www.pro-football-reference.com/players/S/SippBo00.htm"
+      },
+      {
+        "name": "Justin Skaggs",
+        "yearsActive": "2002-2002",
+        "url": "https://www.pro-football-reference.com/players/S/SkagJu20.htm"
+      },
+      {
+        "name": "Paul Skansi",
+        "yearsActive": "1983-1991",
+        "url": "https://www.pro-football-reference.com/players/S/SkanPa00.htm"
+      },
+      {
+        "name": "Quentin Skinner",
+        "yearsActive": "2025-2025",
+        "url": "https://www.pro-football-reference.com/players/S/SkinQu00.htm"
+      },
+      {
+        "name": "Ben Skowronek",
+        "yearsActive": "2021-2025",
+        "url": "https://www.pro-football-reference.com/players/S/SkowBe00.htm"
+      },
+      {
+        "name": "Matthew Slater",
+        "yearsActive": "2008-2023",
+        "url": "https://www.pro-football-reference.com/players/S/SlatMa00.htm"
+      },
+      {
+        "name": "Webster Slaughter",
+        "yearsActive": "1986-1998",
+        "url": "https://www.pro-football-reference.com/players/S/SlauWe00.htm"
+      },
+      {
+        "name": "Darius Slayton",
+        "yearsActive": "2019-2025",
+        "url": "https://www.pro-football-reference.com/players/S/SlayDa01.htm"
+      },
+      {
+        "name": "O.J. Small",
+        "yearsActive": "2005-2005",
+        "url": "https://www.pro-football-reference.com/players/S/SmalO.00.htm"
+      },
+      {
+        "name": "Torrance Small",
+        "yearsActive": "1992-2001",
+        "url": "https://www.pro-football-reference.com/players/S/SmalTo00.htm"
+      },
+      {
+        "name": "DeAndre Smelter",
+        "yearsActive": "2016-2016",
+        "url": "https://www.pro-football-reference.com/players/S/SmelDe00.htm"
+      },
+      {
+        "name": "Ainias Smith",
+        "yearsActive": "2024-2024",
+        "url": "https://www.pro-football-reference.com/players/S/SmitAi00.htm"
+      },
+      {
+        "name": "Arian Smith",
+        "yearsActive": "2025-2025",
+        "url": "https://www.pro-football-reference.com/players/S/SmitAr01.htm"
+      },
+      {
+        "name": "Barry Smith",
+        "yearsActive": "1973-1976",
+        "url": "https://www.pro-football-reference.com/players/S/SmitBa01.htm"
+      },
+      {
+        "name": "Brad Smith",
+        "yearsActive": "2006-2014",
+        "url": "https://www.pro-football-reference.com/players/S/SmitBr01.htm"
+      },
+      {
+        "name": "Brandon Smith",
+        "yearsActive": "2024-2025",
+        "url": "https://www.pro-football-reference.com/players/S/SmitBr07.htm"
+      },
+      {
+        "name": "Charlie Smith",
+        "yearsActive": "1974-1981",
+        "url": "https://www.pro-football-reference.com/players/S/SmitCh00.htm"
+      },
+      {
+        "name": "Dave Smith",
+        "yearsActive": "1970-1973",
+        "url": "https://www.pro-football-reference.com/players/S/SmitDa00.htm"
+      },
+      {
+        "name": "Devin Smith",
+        "yearsActive": "2015-2021",
+        "url": "https://www.pro-football-reference.com/players/S/SmitDe04.htm"
+      },
+      {
+        "name": "DeVonta Smith",
+        "yearsActive": "2021-2025",
+        "url": "https://www.pro-football-reference.com/players/S/SmitDe07.htm"
+      },
+      {
+        "name": "Emanuel Smith",
+        "yearsActive": "2000-2000",
+        "url": "https://www.pro-football-reference.com/players/S/SmitEm20.htm"
+      },
+      {
+        "name": "Eric Smith",
+        "yearsActive": "1997-1997",
+        "url": "https://www.pro-football-reference.com/players/S/SmitEr21.htm"
+      },
+      {
+        "name": "Holden Smith",
+        "yearsActive": "1982-1982",
+        "url": "https://www.pro-football-reference.com/players/S/SmitHo20.htm"
+      },
+      {
+        "name": "Hugh Smith",
+        "yearsActive": "1962-1962",
+        "url": "https://www.pro-football-reference.com/players/S/SmitHu20.htm"
+      },
+      {
+        "name": "J.T. Smith",
+        "yearsActive": "1978-1990",
+        "url": "https://www.pro-football-reference.com/players/S/SmitJT00.htm"
+      },
+      {
+        "name": "Jeff Smith",
+        "yearsActive": "2019-2022",
+        "url": "https://www.pro-football-reference.com/players/S/SmitJe03.htm"
+      },
+      {
+        "name": "Jim Smith",
+        "yearsActive": "1977-1985",
+        "url": "https://www.pro-football-reference.com/players/S/SmitJi01.htm"
+      },
+      {
+        "name": "Jimmy Smith",
+        "yearsActive": "1992-2005",
+        "url": "https://www.pro-football-reference.com/players/S/SmitJi00.htm"
+      },
+      {
+        "name": "Joey Smith",
+        "yearsActive": "1991-1992",
+        "url": "https://www.pro-football-reference.com/players/S/SmitJo21.htm"
+      },
+      {
+        "name": "John Smith",
+        "yearsActive": "1979-1979",
+        "url": "https://www.pro-football-reference.com/players/S/SmitJo23.htm"
+      },
+      {
+        "name": "Jonathan Smith",
+        "yearsActive": "2004-2006",
+        "url": "https://www.pro-football-reference.com/players/S/SmitJo00.htm"
+      },
+      {
+        "name": "Kendal Smith",
+        "yearsActive": "1989-1990",
+        "url": "https://www.pro-football-reference.com/players/S/SmitKe00.htm"
+      },
+      {
+        "name": "Kevin Smith",
+        "yearsActive": "2015-2015",
+        "url": "https://www.pro-football-reference.com/players/S/SmitKe04.htm"
+      },
+      {
+        "name": "Marcus Smith",
+        "yearsActive": "2008-2010",
+        "url": "https://www.pro-football-reference.com/players/S/SmitMa01.htm"
+      },
+      {
+        "name": "Michael Smith",
+        "yearsActive": "1992-1992",
+        "url": "https://www.pro-football-reference.com/players/S/SmitMi20.htm"
+      },
+      {
+        "name": "Mike Smith",
+        "yearsActive": "1980-1980",
+        "url": "https://www.pro-football-reference.com/players/S/SmitMi23.htm"
+      },
+      {
+        "name": "Noland Smith",
+        "yearsActive": "1967-1969",
+        "url": "https://www.pro-football-reference.com/players/S/SmitNo00.htm"
+      },
+      {
+        "name": "Ollie Smith",
+        "yearsActive": "1973-1977",
+        "url": "https://www.pro-football-reference.com/players/S/SmitOl00.htm"
+      },
+      {
+        "name": "Phil Smith",
+        "yearsActive": "1983-1987",
+        "url": "https://www.pro-football-reference.com/players/S/SmitPh20.htm"
+      },
+      {
+        "name": "Quintin Smith",
+        "yearsActive": "1990-1990",
+        "url": "https://www.pro-football-reference.com/players/S/SmitQu20.htm"
+      },
+      {
+        "name": "Reggie Smith",
+        "yearsActive": "1980-1987",
+        "url": "https://www.pro-football-reference.com/players/S/SmitRe21.htm"
+      },
+      {
+        "name": "Richard Smith",
+        "yearsActive": "2004-2004",
+        "url": "https://www.pro-football-reference.com/players/S/SmitRi20.htm"
+      },
+      {
+        "name": "Rico Smith",
+        "yearsActive": "1992-1995",
+        "url": "https://www.pro-football-reference.com/players/S/SmitRi00.htm"
+      },
+      {
+        "name": "Rod Smith",
+        "yearsActive": "1995-2006",
+        "url": "https://www.pro-football-reference.com/players/S/SmitRo01.htm"
+      },
+      {
+        "name": "Rodney Smith",
+        "yearsActive": "2013-2014",
+        "url": "https://www.pro-football-reference.com/players/S/SmitRo05.htm"
+      },
+      {
+        "name": "Ron Smith",
+        "yearsActive": "1978-1983",
+        "url": "https://www.pro-football-reference.com/players/S/SmitRo02.htm"
+      },
+      {
+        "name": "Shi Smith",
+        "yearsActive": "2021-2022",
+        "url": "https://www.pro-football-reference.com/players/S/SmitSh03.htm"
+      },
+      {
+        "name": "Steve Smith Sr.",
+        "yearsActive": "2001-2016",
+        "url": "https://www.pro-football-reference.com/players/S/SmitSt01.htm"
+      },
+      {
+        "name": "Steve Smith",
+        "yearsActive": "2007-2012",
+        "url": "https://www.pro-football-reference.com/players/S/SmitSt02.htm"
+      },
+      {
+        "name": "Taj Smith",
+        "yearsActive": "2010-2010",
+        "url": "https://www.pro-football-reference.com/players/S/SmitTa00.htm"
+      },
+      {
+        "name": "Tevaun Smith",
+        "yearsActive": "2016-2016",
+        "url": "https://www.pro-football-reference.com/players/S/SmitTe03.htm"
+      },
+      {
+        "name": "Tim Smith",
+        "yearsActive": "1980-1986",
+        "url": "https://www.pro-football-reference.com/players/S/SmitTi01.htm"
+      },
+      {
+        "name": "Tommie Smith",
+        "yearsActive": "1969-1969",
+        "url": "https://www.pro-football-reference.com/players/S/SmitTo01.htm"
+      },
+      {
+        "name": "Torrey Smith",
+        "yearsActive": "2011-2018",
+        "url": "https://www.pro-football-reference.com/players/S/SmitTo02.htm"
+      },
+      {
+        "name": "Tre'Quan Smith",
+        "yearsActive": "2018-2023",
+        "url": "https://www.pro-football-reference.com/players/S/SmitTr03.htm"
+      },
+      {
+        "name": "Troy Smith",
+        "yearsActive": "1999-1999",
+        "url": "https://www.pro-football-reference.com/players/S/SmitTr00.htm"
+      },
+      {
+        "name": "Vyncint Smith",
+        "yearsActive": "2018-2021",
+        "url": "https://www.pro-football-reference.com/players/S/SmitVy00.htm"
+      },
+      {
+        "name": "Waddell Smith",
+        "yearsActive": "1984-1984",
+        "url": "https://www.pro-football-reference.com/players/S/SmitWa20.htm"
+      },
+      {
+        "name": "Wes Smith",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/S/SmitWe21.htm"
+      },
+      {
+        "name": "Xavier Smith",
+        "yearsActive": "2024-2025",
+        "url": "https://www.pro-football-reference.com/players/S/SmitXa00.htm"
+      },
+      {
+        "name": "Zuriel Smith",
+        "yearsActive": "2003-2003",
+        "url": "https://www.pro-football-reference.com/players/S/SmitZu00.htm"
+      },
+      {
+        "name": "Ihmir Smith-Marsette",
+        "yearsActive": "2021-2024",
+        "url": "https://www.pro-football-reference.com/players/S/SmitIh00.htm"
+      },
+      {
+        "name": "Jaxon Smith-Njigba",
+        "yearsActive": "2023-2025",
+        "url": "https://www.pro-football-reference.com/players/S/SmitJa06.htm"
+      },
+      {
+        "name": "JuJu Smith-Schuster",
+        "yearsActive": "2017-2025",
+        "url": "https://www.pro-football-reference.com/players/S/SmitJu00.htm"
+      },
+      {
+        "name": "Willie Snead",
+        "yearsActive": "2015-2023",
+        "url": "https://www.pro-football-reference.com/players/S/SneaWi00.htm"
+      },
+      {
+        "name": "Donald Snell",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/S/SnelDo20.htm"
+      },
+      {
+        "name": "Al Snyder",
+        "yearsActive": "1964-1966",
+        "url": "https://www.pro-football-reference.com/players/S/SnydAl00.htm"
+      },
+      {
+        "name": "Todd Snyder",
+        "yearsActive": "1970-1972",
+        "url": "https://www.pro-football-reference.com/players/S/SnydTo00.htm"
+      },
+      {
+        "name": "Kurt Sohn",
+        "yearsActive": "1981-1988",
+        "url": "https://www.pro-football-reference.com/players/S/SohnKu00.htm"
+      },
+      {
+        "name": "Jake Soliday",
+        "yearsActive": "2002-2002",
+        "url": "https://www.pro-football-reference.com/players/S/SoliJa00.htm"
+      },
+      {
+        "name": "Freddie Solomon",
+        "yearsActive": "1996-1998",
+        "url": "https://www.pro-football-reference.com/players/S/SoloFr00.htm"
+      },
+      {
+        "name": "Tom Southard",
+        "yearsActive": "1978-1978",
+        "url": "https://www.pro-football-reference.com/players/S/SoutTo20.htm"
+      },
+      {
+        "name": "R. Jay Soward",
+        "yearsActive": "2000-2000",
+        "url": "https://www.pro-football-reference.com/players/S/SowaR.00.htm"
+      },
+      {
+        "name": "Ryan Spadola",
+        "yearsActive": "2013-2013",
+        "url": "https://www.pro-football-reference.com/players/S/SpadRy00.htm"
+      },
+      {
+        "name": "Darryl Spencer",
+        "yearsActive": "1994-1995",
+        "url": "https://www.pro-football-reference.com/players/S/SpenDa20.htm"
+      },
+      {
+        "name": "Diontae Spencer",
+        "yearsActive": "2019-2021",
+        "url": "https://www.pro-football-reference.com/players/S/SpenDi00.htm"
+      },
+      {
+        "name": "Evan Spencer",
+        "yearsActive": "2015-2015",
+        "url": "https://www.pro-football-reference.com/players/S/SpenEv00.htm"
+      },
+      {
+        "name": "Cotton Speyrer",
+        "yearsActive": "1972-1975",
+        "url": "https://www.pro-football-reference.com/players/S/SpeyCo00.htm"
+      },
+      {
+        "name": "John Spilis",
+        "yearsActive": "1969-1971",
+        "url": "https://www.pro-football-reference.com/players/S/SpilJo00.htm"
+      },
+      {
+        "name": "Sebron Spivey",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/S/SpivSe20.htm"
+      },
+      {
+        "name": "Micheal Spurlock",
+        "yearsActive": "2006-2014",
+        "url": "https://www.pro-football-reference.com/players/S/SpurMi00.htm"
+      },
+      {
+        "name": "Amon-Ra St. Brown",
+        "yearsActive": "2021-2025",
+        "url": "https://www.pro-football-reference.com/players/S/StxxAm00.htm"
+      },
+      {
+        "name": "Equanimeous St. Brown",
+        "yearsActive": "2018-2024",
+        "url": "https://www.pro-football-reference.com/players/S/St.BEq00.htm"
+      },
+      {
+        "name": "Brian Stablein",
+        "yearsActive": "1995-2000",
+        "url": "https://www.pro-football-reference.com/players/S/StabBr00.htm"
+      },
+      {
+        "name": "Jon Staggers",
+        "yearsActive": "1970-1975",
+        "url": "https://www.pro-football-reference.com/players/S/StagJo00.htm"
+      },
+      {
+        "name": "Donte' Stallworth",
+        "yearsActive": "2002-2012",
+        "url": "https://www.pro-football-reference.com/players/S/StalDo00.htm"
+      },
+      {
+        "name": "John Stallworth",
+        "yearsActive": "1974-1987",
+        "url": "https://www.pro-football-reference.com/players/S/StalJo00.htm"
+      },
+      {
+        "name": "Tim Stallworth",
+        "yearsActive": "1990-1990",
+        "url": "https://www.pro-football-reference.com/players/S/StalTi20.htm"
+      },
+      {
+        "name": "Isaiah Stanback",
+        "yearsActive": "2007-2012",
+        "url": "https://www.pro-football-reference.com/players/S/StanIs00.htm"
+      },
+      {
+        "name": "John Standeford",
+        "yearsActive": "2008-2009",
+        "url": "https://www.pro-football-reference.com/players/S/StanJo00.htm"
+      },
+      {
+        "name": "Derek Stanley",
+        "yearsActive": "2007-2009",
+        "url": "https://www.pro-football-reference.com/players/S/StanDe00.htm"
+      },
+      {
+        "name": "Walter Stanley",
+        "yearsActive": "1985-1992",
+        "url": "https://www.pro-football-reference.com/players/S/StanWa00.htm"
+      },
+      {
+        "name": "Kendrick Starling",
+        "yearsActive": "2004-2004",
+        "url": "https://www.pro-football-reference.com/players/S/StarKe21.htm"
+      },
+      {
+        "name": "Paul Staroba",
+        "yearsActive": "1972-1973",
+        "url": "https://www.pro-football-reference.com/players/S/StarPa00.htm"
+      },
+      {
+        "name": "Stephen Starring",
+        "yearsActive": "1983-1988",
+        "url": "https://www.pro-football-reference.com/players/S/StarSt00.htm"
+      },
+      {
+        "name": "Robert Steele",
+        "yearsActive": "1978-1979",
+        "url": "https://www.pro-football-reference.com/players/S/SteeRo20.htm"
+      },
+      {
+        "name": "Milt Stegall",
+        "yearsActive": "1992-1994",
+        "url": "https://www.pro-football-reference.com/players/S/StegMi00.htm"
+      },
+      {
+        "name": "Bruce Stephens",
+        "yearsActive": "1978-1978",
+        "url": "https://www.pro-football-reference.com/players/S/StepBr20.htm"
+      },
+      {
+        "name": "Jack Steptoe",
+        "yearsActive": "1978-1978",
+        "url": "https://www.pro-football-reference.com/players/S/StepJa21.htm"
+      },
+      {
+        "name": "Syndric Steptoe",
+        "yearsActive": "2008-2008",
+        "url": "https://www.pro-football-reference.com/players/S/StepSy20.htm"
+      },
+      {
+        "name": "Neal Sterling",
+        "yearsActive": "2015-2018",
+        "url": "https://www.pro-football-reference.com/players/S/SterNe00.htm"
+      },
+      {
+        "name": "Marquez Stevenson",
+        "yearsActive": "2021-2021",
+        "url": "https://www.pro-football-reference.com/players/S/StevMa00.htm"
+      },
+      {
+        "name": "ArDarius Stewart",
+        "yearsActive": "2017-2017",
+        "url": "https://www.pro-football-reference.com/players/S/StewAr00.htm"
+      },
+      {
+        "name": "Joe Stewart",
+        "yearsActive": "1978-1979",
+        "url": "https://www.pro-football-reference.com/players/S/StewJo20.htm"
+      },
+      {
+        "name": "Bryan Still",
+        "yearsActive": "1996-1999",
+        "url": "https://www.pro-football-reference.com/players/S/StilBr00.htm"
+      },
+      {
+        "name": "Kenny Stills",
+        "yearsActive": "2013-2021",
+        "url": "https://www.pro-football-reference.com/players/S/StilKe00.htm"
+      },
+      {
+        "name": "Darryl Stingley",
+        "yearsActive": "1973-1977",
+        "url": "https://www.pro-football-reference.com/players/S/StinDa00.htm"
+      },
+      {
+        "name": "Mark Stock",
+        "yearsActive": "1989-1996",
+        "url": "https://www.pro-football-reference.com/players/S/StocMa20.htm"
+      },
+      {
+        "name": "J.J. Stokes",
+        "yearsActive": "1995-2003",
+        "url": "https://www.pro-football-reference.com/players/S/StokJ.00.htm"
+      },
+      {
+        "name": "Sims Stokes",
+        "yearsActive": "1967-1967",
+        "url": "https://www.pro-football-reference.com/players/S/StokSi20.htm"
+      },
+      {
+        "name": "Brandon Stokley",
+        "yearsActive": "1999-2013",
+        "url": "https://www.pro-football-reference.com/players/S/StokBr00.htm"
+      },
+      {
+        "name": "John Stone",
+        "yearsActive": "2003-2004",
+        "url": "https://www.pro-football-reference.com/players/S/StonJo00.htm"
+      },
+      {
+        "name": "Dillon Stoner",
+        "yearsActive": "2021-2021",
+        "url": "https://www.pro-football-reference.com/players/S/StonDi00.htm"
+      },
+      {
+        "name": "Maurice Stovall",
+        "yearsActive": "2006-2012",
+        "url": "https://www.pro-football-reference.com/players/S/StovMa00.htm"
+      },
+      {
+        "name": "Otto Stowe",
+        "yearsActive": "1971-1974",
+        "url": "https://www.pro-football-reference.com/players/S/StowOt00.htm"
+      },
+      {
+        "name": "Mike Strachan",
+        "yearsActive": "2021-2023",
+        "url": "https://www.pro-football-reference.com/players/S/StraMi03.htm"
+      },
+      {
+        "name": "Eric Streater",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/S/StreEr20.htm"
+      },
+      {
+        "name": "Rod Streater",
+        "yearsActive": "2012-2018",
+        "url": "https://www.pro-football-reference.com/players/S/StreRo00.htm"
+      },
+      {
+        "name": "Devin Street",
+        "yearsActive": "2014-2016",
+        "url": "https://www.pro-football-reference.com/players/S/StreDe00.htm"
+      },
+      {
+        "name": "Tommy Streeter",
+        "yearsActive": "2014-2014",
+        "url": "https://www.pro-football-reference.com/players/S/StreTo00.htm"
+      },
+      {
+        "name": "Tai Streets",
+        "yearsActive": "1999-2004",
+        "url": "https://www.pro-football-reference.com/players/S/StreTa00.htm"
+      },
+      {
+        "name": "Jaelen Strong",
+        "yearsActive": "2015-2017",
+        "url": "https://www.pro-football-reference.com/players/S/StroJa01.htm"
+      },
+      {
+        "name": "Sammie Stroughter",
+        "yearsActive": "2009-2012",
+        "url": "https://www.pro-football-reference.com/players/S/StroSa00.htm"
+      },
+      {
+        "name": "Chansi Stuckey",
+        "yearsActive": "2008-2011",
+        "url": "https://www.pro-football-reference.com/players/S/StucCh20.htm"
+      },
+      {
+        "name": "Vern Studdard",
+        "yearsActive": "1971-1971",
+        "url": "https://www.pro-football-reference.com/players/S/StudVe20.htm"
+      },
+      {
+        "name": "Dave Sullivan",
+        "yearsActive": "1973-1974",
+        "url": "https://www.pro-football-reference.com/players/S/SullDa00.htm"
+      },
+      {
+        "name": "Vinny Sutherland",
+        "yearsActive": "2001-2002",
+        "url": "https://www.pro-football-reference.com/players/S/SuthVi00.htm"
+      },
+      {
+        "name": "Courtland Sutton",
+        "yearsActive": "2018-2025",
+        "url": "https://www.pro-football-reference.com/players/S/SuttCo00.htm"
+      },
+      {
+        "name": "Brett Swain",
+        "yearsActive": "2009-2011",
+        "url": "https://www.pro-football-reference.com/players/S/SwaiBr00.htm"
+      },
+      {
+        "name": "Freddie Swain",
+        "yearsActive": "2020-2022",
+        "url": "https://www.pro-football-reference.com/players/S/SwaiFr00.htm"
+      },
+      {
+        "name": "Charles Swann",
+        "yearsActive": "1994-1994",
+        "url": "https://www.pro-football-reference.com/players/S/SwanCh20.htm"
+      },
+      {
+        "name": "Lynn Swann",
+        "yearsActive": "1974-1982",
+        "url": "https://www.pro-football-reference.com/players/S/SwanLy00.htm"
+      },
+      {
+        "name": "Eric Swanson",
+        "yearsActive": "1986-1986",
+        "url": "https://www.pro-football-reference.com/players/S/SwanEr20.htm"
+      },
+      {
+        "name": "Shane Swanson",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/S/SwanSh20.htm"
+      },
+      {
+        "name": "Kevin Swayne",
+        "yearsActive": "2001-2003",
+        "url": "https://www.pro-football-reference.com/players/S/SwayKe00.htm"
+      },
+      {
+        "name": "Limas Sweed",
+        "yearsActive": "2008-2009",
+        "url": "https://www.pro-football-reference.com/players/S/SweeLi00.htm"
+      },
+      {
+        "name": "Calvin Sweeney",
+        "yearsActive": "1980-1987",
+        "url": "https://www.pro-football-reference.com/players/S/SweeCa00.htm"
+      },
+      {
+        "name": "Neal Sweeney",
+        "yearsActive": "1967-1967",
+        "url": "https://www.pro-football-reference.com/players/S/SweeNe00.htm"
+      },
+      {
+        "name": "Steve Sweeney",
+        "yearsActive": "1973-1973",
+        "url": "https://www.pro-football-reference.com/players/S/SweeSt00.htm"
+      },
+      {
+        "name": "Joe Sweet",
+        "yearsActive": "1972-1975",
+        "url": "https://www.pro-football-reference.com/players/S/SweeJo00.htm"
+      },
+      {
+        "name": "Reggie Swinton",
+        "yearsActive": "2001-2005",
+        "url": "https://www.pro-football-reference.com/players/S/SwinRe00.htm"
+      },
+      {
+        "name": "Ryan Switzer",
+        "yearsActive": "2017-2019",
+        "url": "https://www.pro-football-reference.com/players/S/SwitRy00.htm"
+      },
+      {
+        "name": "Jeff Sydner",
+        "yearsActive": "1992-1995",
+        "url": "https://www.pro-football-reference.com/players/S/SyndJe00.htm"
+      },
+      {
+        "name": "Willie Sydnor",
+        "yearsActive": "1982-1982",
+        "url": "https://www.pro-football-reference.com/players/S/SydnWi20.htm"
+      },
+      {
+        "name": "Alfred Sykes",
+        "yearsActive": "1971-1971",
+        "url": "https://www.pro-football-reference.com/players/S/SykeAl00.htm"
+      },
+      {
+        "name": "John Sykes",
+        "yearsActive": "1972-1972",
+        "url": "https://www.pro-football-reference.com/players/S/SykeJo21.htm"
+      },
+      {
+        "name": "Dave Szymakowski",
+        "yearsActive": "1968-1968",
+        "url": "https://www.pro-football-reference.com/players/S/SzymDa20.htm"
+      }
+    ]
+  }
+}

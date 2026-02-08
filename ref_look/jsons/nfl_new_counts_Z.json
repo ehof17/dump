@@ -1,0 +1,122 @@
+{
+  "WR": {
+    "pos": "WR",
+    "players": [
+      {
+        "name": "Olamide Zaccheaus",
+        "yearsActive": "2019-2025",
+        "url": "https://www.pro-football-reference.com/players/Z/ZaccOl01.htm"
+      },
+      {
+        "name": "Paul Zaeske",
+        "yearsActive": "1969-1970",
+        "url": "https://www.pro-football-reference.com/players/Z/ZaesPa20.htm"
+      },
+      {
+        "name": "Dominique Zeigler",
+        "yearsActive": "2008-2010",
+        "url": "https://www.pro-football-reference.com/players/Z/ZiegDo00.htm"
+      },
+      {
+        "name": "Coleman Zeno",
+        "yearsActive": "1971-1971",
+        "url": "https://www.pro-football-reference.com/players/Z/ZenoCo00.htm"
+      },
+      {
+        "name": "Don Zimmerman",
+        "yearsActive": "1973-1976",
+        "url": "https://www.pro-football-reference.com/players/Z/ZimmDo00.htm"
+      },
+      {
+        "name": "Isaiah Zuber",
+        "yearsActive": "2020-2020",
+        "url": "https://www.pro-football-reference.com/players/Z/ZubeIs00.htm"
+      },
+      {
+        "name": "Brandon Zylstra",
+        "yearsActive": "2018-2022",
+        "url": "https://www.pro-football-reference.com/players/Z/ZylsBr00.htm"
+      }
+    ]
+  },
+  "RB": {
+    "pos": "RB",
+    "players": [
+      {
+        "name": "Ken Zachary",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/Z/ZachKe20.htm"
+      },
+      {
+        "name": "Ray Zellars",
+        "yearsActive": "1995-1998",
+        "url": "https://www.pro-football-reference.com/players/Z/ZellRa00.htm"
+      },
+      {
+        "name": "Zach Zenner",
+        "yearsActive": "2015-2019",
+        "url": "https://www.pro-football-reference.com/players/Z/ZennZa00.htm"
+      },
+      {
+        "name": "Amos Zereoue",
+        "yearsActive": "1999-2005",
+        "url": "https://www.pro-football-reference.com/players/Z/ZereAm00.htm"
+      },
+      {
+        "name": "Mickey Zofko",
+        "yearsActive": "1971-1974",
+        "url": "https://www.pro-football-reference.com/players/Z/ZofkMi00.htm"
+      }
+    ]
+  },
+  "QB": {
+    "pos": "QB",
+    "players": [
+      {
+        "name": "Bailey Zappe",
+        "yearsActive": "2022-2024",
+        "url": "https://www.pro-football-reference.com/players/Z/ZappBa00.htm"
+      },
+      {
+        "name": "Eric Zeier",
+        "yearsActive": "1995-2000",
+        "url": "https://www.pro-football-reference.com/players/Z/ZeieEr00.htm"
+      },
+      {
+        "name": "Scott Zolak",
+        "yearsActive": "1992-1999",
+        "url": "https://www.pro-football-reference.com/players/Z/ZolaSc00.htm"
+      },
+      {
+        "name": "Jim Zorn",
+        "yearsActive": "1976-1987",
+        "url": "https://www.pro-football-reference.com/players/Z/ZornJi00.htm"
+      }
+    ]
+  },
+  "TE": {
+    "pos": "TE",
+    "players": [
+      {
+        "name": "Jerry Zawadzkas",
+        "yearsActive": "1967-1967",
+        "url": "https://www.pro-football-reference.com/players/Z/ZawaJe20.htm"
+      },
+      {
+        "name": "Geno Zimmerlink",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/Z/ZimmGe20.htm"
+      },
+      {
+        "name": "Keith Zinger",
+        "yearsActive": "2009-2009",
+        "url": "https://www.pro-football-reference.com/players/Z/ZingKe20.htm"
+      },
+      {
+        "name": "Shane Zylstra",
+        "yearsActive": "2021-2025",
+        "url": "https://www.pro-football-reference.com/players/Z/ZylsSh00.htm"
+      }
+    ]
+  }
+}

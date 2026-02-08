@@ -1,0 +1,18 @@
+{
+  "devDependencies": {
+    "@types/amqplib": "^0.10.8",
+    "@types/cheerio": "^0.22.35",
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.0.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@thesephist/tsqdm": "^0.1.1",
+    "amqplib": "^0.10.9",
+    "cheerio": "^1.1.2",
+    "cli-progress": "^3.12.0",
+    "express": "^5.2.1",
+    "puppeteer": "^24.34.0"
+  }
+}

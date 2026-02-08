@@ -1,0 +1,87 @@
+{
+  "QB": {
+    "pos": "QB",
+    "players": [
+      {
+        "name": "Bernard Quarles",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/Q/QuarBe20.htm"
+      },
+      {
+        "name": "Brady Quinn",
+        "yearsActive": "2007-2012",
+        "url": "https://www.pro-football-reference.com/players/Q/QuinBr00.htm"
+      },
+      {
+        "name": "Jonathan Quinn",
+        "yearsActive": "1998-2004",
+        "url": "https://www.pro-football-reference.com/players/Q/QuinJo00.htm"
+      },
+      {
+        "name": "Mike Quinn",
+        "yearsActive": "1997-1998",
+        "url": "https://www.pro-football-reference.com/players/Q/QuinMi00.htm"
+      }
+    ]
+  },
+  "TE": {
+    "pos": "TE",
+    "players": [
+      {
+        "name": "Andrew Quarless",
+        "yearsActive": "2010-2015",
+        "url": "https://www.pro-football-reference.com/players/Q/QuarAn00.htm"
+      },
+      {
+        "name": "Paul Quessenberry",
+        "yearsActive": "2021-2021",
+        "url": "https://www.pro-football-reference.com/players/Q/QuesPa00.htm"
+      },
+      {
+        "name": "Richard Quinn",
+        "yearsActive": "2009-2011",
+        "url": "https://www.pro-football-reference.com/players/Q/QuinRi00.htm"
+      },
+      {
+        "name": "Teagan Quitoriano",
+        "yearsActive": "2022-2025",
+        "url": "https://www.pro-football-reference.com/players/Q/QuitTe00.htm"
+      }
+    ]
+  },
+  "RB": {
+    "pos": "RB",
+    "players": [
+      {
+        "name": "Frank Quayle",
+        "yearsActive": "1969-1969",
+        "url": "https://www.pro-football-reference.com/players/Q/QuayFr00.htm"
+      }
+    ]
+  },
+  "WR": {
+    "pos": "WR",
+    "players": [
+      {
+        "name": "Jeff Query",
+        "yearsActive": "1989-1995",
+        "url": "https://www.pro-football-reference.com/players/Q/QuerJe00.htm"
+      },
+      {
+        "name": "Brian Quick",
+        "yearsActive": "2012-2018",
+        "url": "https://www.pro-football-reference.com/players/Q/QuicBr00.htm"
+      },
+      {
+        "name": "Mike Quick",
+        "yearsActive": "1982-1990",
+        "url": "https://www.pro-football-reference.com/players/Q/QuicMi00.htm"
+      },
+      {
+        "name": "Trey Quinn",
+        "yearsActive": "2018-2020",
+        "url": "https://www.pro-football-reference.com/players/Q/QuinTr00.htm"
+      }
+    ]
+  }
+}

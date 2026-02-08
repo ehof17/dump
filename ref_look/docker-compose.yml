@@ -1,0 +1,14 @@
+version: "3.9"
+
+services:
+  scraper_api:
+    build: .
+    container_name: scraper_api
+    restart: unless-stopped
+    ports:
+      - "4320:4320"
+    volumes:
+      - ./cache:/app/cache
+    environment:
+      - NODE_ENV=production
+      - PORT=4320

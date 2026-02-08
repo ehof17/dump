@@ -1,0 +1,527 @@
+{
+  "QB": {
+    "pos": "QB",
+    "players": [
+      {
+        "name": "Ken O'Brien",
+        "yearsActive": "1984-1993",
+        "url": "https://www.pro-football-reference.com/players/O/OBriKe00.htm"
+      },
+      {
+        "name": "Aidan O'Connell",
+        "yearsActive": "2023-2025",
+        "url": "https://www.pro-football-reference.com/players/O/OConAi00.htm"
+      },
+      {
+        "name": "Kevin O'Connell",
+        "yearsActive": "2008-2008",
+        "url": "https://www.pro-football-reference.com/players/O/OConKe00.htm"
+      },
+      {
+        "name": "Tommy O'Connell",
+        "yearsActive": "1953-1961",
+        "url": "https://www.pro-football-reference.com/players/O/OConTo00.htm"
+      },
+      {
+        "name": "Neil O'Donnell",
+        "yearsActive": "1991-2003",
+        "url": "https://www.pro-football-reference.com/players/O/ODonNe00.htm"
+      },
+      {
+        "name": "Tom O'Malley",
+        "yearsActive": "1950-1950",
+        "url": "https://www.pro-football-reference.com/players/O/OMalTo20.htm"
+      },
+      {
+        "name": "Charlie O'Rourke",
+        "yearsActive": "1942-1949",
+        "url": "https://www.pro-football-reference.com/players/O/ORouCh20.htm"
+      },
+      {
+        "name": "J.T. O'Sullivan",
+        "yearsActive": "2004-2009",
+        "url": "https://www.pro-football-reference.com/players/O/OSulJ.00.htm"
+      },
+      {
+        "name": "Chris Oladokun",
+        "yearsActive": "2024-2025",
+        "url": "https://www.pro-football-reference.com/players/O/OladCh00.htm"
+      },
+      {
+        "name": "Cliff Olander",
+        "yearsActive": "1977-1979",
+        "url": "https://www.pro-football-reference.com/players/O/OlanCl00.htm"
+      },
+      {
+        "name": "Vince Oliver",
+        "yearsActive": "1945-1945",
+        "url": "https://www.pro-football-reference.com/players/O/OlivVi20.htm"
+      },
+      {
+        "name": "Dan Orlovsky",
+        "yearsActive": "2005-2015",
+        "url": "https://www.pro-football-reference.com/players/O/OrloDa00.htm"
+      },
+      {
+        "name": "Kyle Orton",
+        "yearsActive": "2005-2014",
+        "url": "https://www.pro-football-reference.com/players/O/OrtoKy00.htm"
+      },
+      {
+        "name": "Sandy Osiecki",
+        "yearsActive": "1984-1984",
+        "url": "https://www.pro-football-reference.com/players/O/OsieSa20.htm"
+      },
+      {
+        "name": "Brock Osweiler",
+        "yearsActive": "2012-2018",
+        "url": "https://www.pro-football-reference.com/players/O/OsweBr00.htm"
+      },
+      {
+        "name": "Tom Owen",
+        "yearsActive": "1974-1981",
+        "url": "https://www.pro-football-reference.com/players/O/OwenTo00.htm"
+      }
+    ]
+  },
+  "TE": {
+    "pos": "TE",
+    "players": [
+      {
+        "name": "John O'Callaghan",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/O/OCalJo20.htm"
+      },
+      {
+        "name": "Jake O'Connell",
+        "yearsActive": "2009-2012",
+        "url": "https://www.pro-football-reference.com/players/O/OConJa00.htm"
+      },
+      {
+        "name": "Dan O'Leary",
+        "yearsActive": "2001-2002",
+        "url": "https://www.pro-football-reference.com/players/O/OLeaDa20.htm"
+      },
+      {
+        "name": "Nick O'Leary",
+        "yearsActive": "2015-2019",
+        "url": "https://www.pro-football-reference.com/players/O/OLeaNi00.htm"
+      },
+      {
+        "name": "Ryan O'Malley",
+        "yearsActive": "2016-2017",
+        "url": "https://www.pro-football-reference.com/players/O/OMalRy00.htm"
+      },
+      {
+        "name": "Ken O'Neal",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/O/ONeaKe20.htm"
+      },
+      {
+        "name": "James O'Shaughnessy",
+        "yearsActive": "2015-2021",
+        "url": "https://www.pro-football-reference.com/players/O/O'ShJa00.htm"
+      },
+      {
+        "name": "Terry O'Shea",
+        "yearsActive": "1989-1990",
+        "url": "https://www.pro-football-reference.com/players/O/OSheTe20.htm"
+      },
+      {
+        "name": "Jim Obradovich",
+        "yearsActive": "1975-1983",
+        "url": "https://www.pro-football-reference.com/players/O/ObraJi00.htm"
+      },
+      {
+        "name": "McDonald Oden",
+        "yearsActive": "1980-1982",
+        "url": "https://www.pro-football-reference.com/players/O/OdenMc20.htm"
+      },
+      {
+        "name": "Riley Odoms",
+        "yearsActive": "1972-1983",
+        "url": "https://www.pro-football-reference.com/players/O/OdomRi00.htm"
+      },
+      {
+        "name": "Thomas Odukoya",
+        "yearsActive": "2024-2024",
+        "url": "https://www.pro-football-reference.com/players/O/OdukTh00.htm"
+      },
+      {
+        "name": "A.J. Ofodile",
+        "yearsActive": "1997-1999",
+        "url": "https://www.pro-football-reference.com/players/O/OfodA.00.htm"
+      },
+      {
+        "name": "Ray Ogden",
+        "yearsActive": "1965-1971",
+        "url": "https://www.pro-football-reference.com/players/O/OgdeRa00.htm"
+      },
+      {
+        "name": "Andrew Ogletree",
+        "yearsActive": "2023-2025",
+        "url": "https://www.pro-football-reference.com/players/O/OgleAn00.htm"
+      },
+      {
+        "name": "Chigoziem Okonkwo",
+        "yearsActive": "2022-2025",
+        "url": "https://www.pro-football-reference.com/players/O/OkonCh00.htm"
+      },
+      {
+        "name": "Albert Okwuegbunam",
+        "yearsActive": "2020-2025",
+        "url": "https://www.pro-football-reference.com/players/O/OkwuAl00.htm"
+      },
+      {
+        "name": "Josh Oliver",
+        "yearsActive": "2019-2025",
+        "url": "https://www.pro-football-reference.com/players/O/OlivJo00.htm"
+      },
+      {
+        "name": "Greg Olsen",
+        "yearsActive": "2007-2020",
+        "url": "https://www.pro-football-reference.com/players/O/OlseGr00.htm"
+      },
+      {
+        "name": "Fendi Onobun",
+        "yearsActive": "2010-2011",
+        "url": "https://www.pro-football-reference.com/players/O/OnobFe00.htm"
+      },
+      {
+        "name": "Terry Orr",
+        "yearsActive": "1986-1993",
+        "url": "https://www.pro-football-reference.com/players/O/OrrxTe00.htm"
+      },
+      {
+        "name": "Buck Ortega",
+        "yearsActive": "2008-2009",
+        "url": "https://www.pro-football-reference.com/players/O/OrteBu00.htm"
+      },
+      {
+        "name": "Matthew Orzech",
+        "yearsActive": "2019-2025",
+        "url": "https://www.pro-football-reference.com/players/O/OrzeMa00.htm"
+      },
+      {
+        "name": "Richard Osborne",
+        "yearsActive": "1976-1979",
+        "url": "https://www.pro-football-reference.com/players/O/OsboRi00.htm"
+      },
+      {
+        "name": "Cade Otton",
+        "yearsActive": "2022-2025",
+        "url": "https://www.pro-football-reference.com/players/O/OttoCa00.htm"
+      },
+      {
+        "name": "Robbie Ouzts",
+        "yearsActive": "2025-2025",
+        "url": "https://www.pro-football-reference.com/players/O/OuztRo00.htm"
+      },
+      {
+        "name": "John Owens",
+        "yearsActive": "2002-2009",
+        "url": "https://www.pro-football-reference.com/players/O/OwenJo00.htm"
+      },
+      {
+        "name": "Richard Owens",
+        "yearsActive": "2004-2007",
+        "url": "https://www.pro-football-reference.com/players/O/OwenRi00.htm"
+      }
+    ]
+  },
+  "FB": {
+    "pos": "FB",
+    "players": [
+      {
+        "name": "Brian O'Neal",
+        "yearsActive": "1994-1995",
+        "url": "https://www.pro-football-reference.com/players/O/ONeaBr20.htm"
+      },
+      {
+        "name": "Oren O'Neal",
+        "yearsActive": "2007-2009",
+        "url": "https://www.pro-football-reference.com/players/O/ONeaOr00.htm"
+      },
+      {
+        "name": "Jamize Olawale",
+        "yearsActive": "2012-2019",
+        "url": "https://www.pro-football-reference.com/players/O/OlawJa00.htm"
+      },
+      {
+        "name": "Toben Opurum",
+        "yearsActive": "2015-2015",
+        "url": "https://www.pro-football-reference.com/players/O/OpurTo00.htm"
+      },
+      {
+        "name": "Ricky Ortiz",
+        "yearsActive": "2018-2019",
+        "url": "https://www.pro-football-reference.com/players/O/OrtiRi00.htm"
+      },
+      {
+        "name": "Bill Osmanski",
+        "yearsActive": "1939-1947",
+        "url": "https://www.pro-football-reference.com/players/O/OsmaBi20.htm"
+      },
+      {
+        "name": "Joe Osmanski",
+        "yearsActive": "1946-1949",
+        "url": "https://www.pro-football-reference.com/players/O/OsmaJo20.htm"
+      }
+    ]
+  },
+  "WR": {
+    "pos": "WR",
+    "players": [
+      {
+        "name": "Victor Oatis",
+        "yearsActive": "1983-1983",
+        "url": "https://www.pro-football-reference.com/players/O/OatiVi20.htm"
+      },
+      {
+        "name": "Terry Obee",
+        "yearsActive": "1991-1993",
+        "url": "https://www.pro-football-reference.com/players/O/ObeeTe00.htm"
+      },
+      {
+        "name": "Ben Obomanu",
+        "yearsActive": "2007-2013",
+        "url": "https://www.pro-football-reference.com/players/O/ObomBe00.htm"
+      },
+      {
+        "name": "Phil Odle",
+        "yearsActive": "1968-1970",
+        "url": "https://www.pro-football-reference.com/players/O/OdlePh00.htm"
+      },
+      {
+        "name": "Steve Odom",
+        "yearsActive": "1974-1979",
+        "url": "https://www.pro-football-reference.com/players/O/OdomSt00.htm"
+      },
+      {
+        "name": "Rome Odunze",
+        "yearsActive": "2024-2025",
+        "url": "https://www.pro-football-reference.com/players/O/OdunRo00.htm"
+      },
+      {
+        "name": "Jeff Ogden",
+        "yearsActive": "1998-2002",
+        "url": "https://www.pro-football-reference.com/players/O/OgdeJe00.htm"
+      },
+      {
+        "name": "Kevin Ogletree",
+        "yearsActive": "2009-2014",
+        "url": "https://www.pro-football-reference.com/players/O/OgleKe00.htm"
+      },
+      {
+        "name": "Chris Olave",
+        "yearsActive": "2022-2025",
+        "url": "https://www.pro-football-reference.com/players/O/OlavCh00.htm"
+      },
+      {
+        "name": "Bobby Olive",
+        "yearsActive": "1995-1996",
+        "url": "https://www.pro-football-reference.com/players/O/OlivBo20.htm"
+      },
+      {
+        "name": "Bryce Oliver",
+        "yearsActive": "2024-2025",
+        "url": "https://www.pro-football-reference.com/players/O/OlivBr02.htm"
+      },
+      {
+        "name": "Gunner Olszewski",
+        "yearsActive": "2019-2025",
+        "url": "https://www.pro-football-reference.com/players/O/OlszGu00.htm"
+      },
+      {
+        "name": "Keith Ortego",
+        "yearsActive": "1985-1987",
+        "url": "https://www.pro-football-reference.com/players/O/OrteKe00.htm"
+      },
+      {
+        "name": "K.J. Osborn",
+        "yearsActive": "2020-2024",
+        "url": "https://www.pro-football-reference.com/players/O/OsboKJ00.htm"
+      },
+      {
+        "name": "Tom Osborne",
+        "yearsActive": "1960-1961",
+        "url": "https://www.pro-football-reference.com/players/O/OsboTo00.htm"
+      },
+      {
+        "name": "Kassim Osgood",
+        "yearsActive": "2003-2014",
+        "url": "https://www.pro-football-reference.com/players/O/OsgoKa00.htm"
+      },
+      {
+        "name": "Coleman Owen",
+        "yearsActive": "2025-2025",
+        "url": "https://www.pro-football-reference.com/players/O/OwenCo00.htm"
+      },
+      {
+        "name": "Chad Owens",
+        "yearsActive": "2005-2007",
+        "url": "https://www.pro-football-reference.com/players/O/OwenCh00.htm"
+      },
+      {
+        "name": "Darrick Owens",
+        "yearsActive": "1992-1992",
+        "url": "https://www.pro-football-reference.com/players/O/OwenDa21.htm"
+      },
+      {
+        "name": "Marv Owens",
+        "yearsActive": "1973-1974",
+        "url": "https://www.pro-football-reference.com/players/O/OwenMa20.htm"
+      },
+      {
+        "name": "Morris Owens",
+        "yearsActive": "1975-1979",
+        "url": "https://www.pro-football-reference.com/players/O/OwenMo00.htm"
+      },
+      {
+        "name": "Terrell Owens",
+        "yearsActive": "1996-2010",
+        "url": "https://www.pro-football-reference.com/players/O/OwenTe00.htm"
+      },
+      {
+        "name": "Tinker Owens",
+        "yearsActive": "1976-1980",
+        "url": "https://www.pro-football-reference.com/players/O/OwenTi00.htm"
+      },
+      {
+        "name": "Chris Owusu",
+        "yearsActive": "2012-2015",
+        "url": "https://www.pro-football-reference.com/players/O/OwusCh00.htm"
+      }
+    ]
+  },
+  "RB": {
+    "pos": "RB",
+    "players": [
+      {
+        "name": "Henry Odom",
+        "yearsActive": "1983-1983",
+        "url": "https://www.pro-football-reference.com/players/O/OdomHe20.htm"
+      },
+      {
+        "name": "Chris Ogbonnaya",
+        "yearsActive": "2009-2014",
+        "url": "https://www.pro-football-reference.com/players/O/OgboCh00.htm"
+      },
+      {
+        "name": "Dare Ogunbowale",
+        "yearsActive": "2017-2025",
+        "url": "https://www.pro-football-reference.com/players/O/OgunDa00.htm"
+      },
+      {
+        "name": "Christian Okoye",
+        "yearsActive": "1987-1992",
+        "url": "https://www.pro-football-reference.com/players/O/OkoyCh00.htm"
+      },
+      {
+        "name": "Bill Olds",
+        "yearsActive": "1973-1976",
+        "url": "https://www.pro-football-reference.com/players/O/OldsBi00.htm"
+      },
+      {
+        "name": "Mike Oliphant",
+        "yearsActive": "1988-1991",
+        "url": "https://www.pro-football-reference.com/players/O/OlipMi00.htm"
+      },
+      {
+        "name": "Branden Oliver",
+        "yearsActive": "2014-2017",
+        "url": "https://www.pro-football-reference.com/players/O/OlivBr01.htm"
+      },
+      {
+        "name": "Darryl Oliver",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/O/OlivDa20.htm"
+      },
+      {
+        "name": "Greg Oliver",
+        "yearsActive": "1973-1974",
+        "url": "https://www.pro-football-reference.com/players/O/OlivGr00.htm"
+      },
+      {
+        "name": "Hubie Oliver",
+        "yearsActive": "1981-1986",
+        "url": "https://www.pro-football-reference.com/players/O/OlivHu00.htm"
+      },
+      {
+        "name": "Winslow Oliver",
+        "yearsActive": "1996-2000",
+        "url": "https://www.pro-football-reference.com/players/O/OlivWi00.htm"
+      },
+      {
+        "name": "Brock Olivo",
+        "yearsActive": "1998-2001",
+        "url": "https://www.pro-football-reference.com/players/O/OlivBr00.htm"
+      },
+      {
+        "name": "Qadree Ollison",
+        "yearsActive": "2019-2023",
+        "url": "https://www.pro-football-reference.com/players/O/OlliQa00.htm"
+      },
+      {
+        "name": "Sewo Olonilua",
+        "yearsActive": "2020-2020",
+        "url": "https://www.pro-football-reference.com/players/O/OlonSe01.htm"
+      },
+      {
+        "name": "Xavier Omon",
+        "yearsActive": "2008-2009",
+        "url": "https://www.pro-football-reference.com/players/O/OmonXa00.htm"
+      },
+      {
+        "name": "Joe Orduna",
+        "yearsActive": "1972-1974",
+        "url": "https://www.pro-football-reference.com/players/O/OrduJo00.htm"
+      },
+      {
+        "name": "Dave Osborn",
+        "yearsActive": "1965-1976",
+        "url": "https://www.pro-football-reference.com/players/O/OsboDa00.htm"
+      },
+      {
+        "name": "Jim Otis",
+        "yearsActive": "1970-1978",
+        "url": "https://www.pro-football-reference.com/players/O/OtisJi00.htm"
+      },
+      {
+        "name": "Wes Ours",
+        "yearsActive": "2001-2001",
+        "url": "https://www.pro-football-reference.com/players/O/OursWe00.htm"
+      },
+      {
+        "name": "David Overstreet",
+        "yearsActive": "1983-1983",
+        "url": "https://www.pro-football-reference.com/players/O/OverDa00.htm"
+      },
+      {
+        "name": "Don Overton",
+        "yearsActive": "1990-1992",
+        "url": "https://www.pro-football-reference.com/players/O/OverDo20.htm"
+      },
+      {
+        "name": "Montell Owens",
+        "yearsActive": "2006-2014",
+        "url": "https://www.pro-football-reference.com/players/O/OwenMo01.htm"
+      },
+      {
+        "name": "Steve Owens",
+        "yearsActive": "1970-1974",
+        "url": "https://www.pro-football-reference.com/players/O/OwenSt00.htm"
+      },
+      {
+        "name": "Ken Oxendine",
+        "yearsActive": "1998-1999",
+        "url": "https://www.pro-football-reference.com/players/O/OxenKe00.htm"
+      },
+      {
+        "name": "Devine Ozigbo",
+        "yearsActive": "2019-2023",
+        "url": "https://www.pro-football-reference.com/players/O/OzigDe01.htm"
+      }
+    ]
+  }
+}

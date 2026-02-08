@@ -1,0 +1,197 @@
+{
+  "RB": {
+    "pos": "RB",
+    "players": [
+      {
+        "name": "Mohamed Ibrahim",
+        "yearsActive": "2023-2023",
+        "url": "https://www.pro-football-reference.com/players/I/IbraMo00.htm"
+      },
+      {
+        "name": "Godwin Igwebuike",
+        "yearsActive": "2018-2023",
+        "url": "https://www.pro-football-reference.com/players/I/IgweGo00.htm"
+      },
+      {
+        "name": "Keaontay Ingram",
+        "yearsActive": "2022-2024",
+        "url": "https://www.pro-football-reference.com/players/I/IngrKe01.htm"
+      },
+      {
+        "name": "Mark Ingram",
+        "yearsActive": "2011-2022",
+        "url": "https://www.pro-football-reference.com/players/I/IngrMa01.htm"
+      },
+      {
+        "name": "Dou Innocent",
+        "yearsActive": "1996-1996",
+        "url": "https://www.pro-football-reference.com/players/I/InnoDo20.htm"
+      },
+      {
+        "name": "Sedrick Irvin",
+        "yearsActive": "1999-2000",
+        "url": "https://www.pro-football-reference.com/players/I/IrviSe00.htm"
+      },
+      {
+        "name": "Bucky Irving",
+        "yearsActive": "2024-2025",
+        "url": "https://www.pro-football-reference.com/players/I/IrviBu00.htm"
+      },
+      {
+        "name": "Rickey Isom",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/I/IsomRi20.htm"
+      },
+      {
+        "name": "Eddie Lee Ivery",
+        "yearsActive": "1979-1986",
+        "url": "https://www.pro-football-reference.com/players/I/IverEd00.htm"
+      },
+      {
+        "name": "John Ivlow",
+        "yearsActive": "1993-1993",
+        "url": "https://www.pro-football-reference.com/players/I/IvloJo20.htm"
+      },
+      {
+        "name": "Chris Ivory",
+        "yearsActive": "2010-2018",
+        "url": "https://www.pro-football-reference.com/players/I/IvorCh00.htm"
+      },
+      {
+        "name": "Horace Ivory",
+        "yearsActive": "1977-1982",
+        "url": "https://www.pro-football-reference.com/players/I/IvorHo00.htm"
+      }
+    ]
+  },
+  "WR": {
+    "pos": "WR",
+    "players": [
+      {
+        "name": "Juaquin Iglesias",
+        "yearsActive": "2009-2009",
+        "url": "https://www.pro-football-reference.com/players/I/IgleJu00.htm"
+      },
+      {
+        "name": "Mark Ingram",
+        "yearsActive": "1987-1996",
+        "url": "https://www.pro-football-reference.com/players/I/IngrMa00.htm"
+      },
+      {
+        "name": "Dontrelle Inman",
+        "yearsActive": "2014-2020",
+        "url": "https://www.pro-football-reference.com/players/I/InmaDo00.htm"
+      },
+      {
+        "name": "Trevor Insley",
+        "yearsActive": "2001-2001",
+        "url": "https://www.pro-football-reference.com/players/I/InslTr00.htm"
+      },
+      {
+        "name": "Andrei Iosivas",
+        "yearsActive": "2023-2025",
+        "url": "https://www.pro-football-reference.com/players/I/IosiAn00.htm"
+      },
+      {
+        "name": "Michael Irvin",
+        "yearsActive": "1988-1999",
+        "url": "https://www.pro-football-reference.com/players/I/IrviMi00.htm"
+      },
+      {
+        "name": "Trenton Irwin",
+        "yearsActive": "2019-2024",
+        "url": "https://www.pro-football-reference.com/players/I/IrwiTr00.htm"
+      },
+      {
+        "name": "Andy Isabella",
+        "yearsActive": "2019-2023",
+        "url": "https://www.pro-football-reference.com/players/I/IsabAn00.htm"
+      },
+      {
+        "name": "Qadry Ismail",
+        "yearsActive": "1993-2002",
+        "url": "https://www.pro-football-reference.com/players/I/IsmaQa00.htm"
+      },
+      {
+        "name": "Rocket Ismail",
+        "yearsActive": "1993-2001",
+        "url": "https://www.pro-football-reference.com/players/I/IsmaRa00.htm"
+      }
+    ]
+  },
+  "FB": {
+    "pos": "FB",
+    "players": [
+      {
+        "name": "Emil Igwenagu",
+        "yearsActive": "2012-2012",
+        "url": "https://www.pro-football-reference.com/players/I/IgweEm00.htm"
+      },
+      {
+        "name": "Alec Ingold",
+        "yearsActive": "2019-2025",
+        "url": "https://www.pro-football-reference.com/players/I/IngoAl01.htm"
+      },
+      {
+        "name": "Joey Iosefa",
+        "yearsActive": "2015-2015",
+        "url": "https://www.pro-football-reference.com/players/I/IoseJo00.htm"
+      },
+      {
+        "name": "Jim Irwin",
+        "yearsActive": "1921-1922",
+        "url": "https://www.pro-football-reference.com/players/I/IrwiJi20.htm"
+      },
+      {
+        "name": "Jasen Isom",
+        "yearsActive": "2003-2004",
+        "url": "https://www.pro-football-reference.com/players/I/IsomJa00.htm"
+      },
+      {
+        "name": "Jack Itzel",
+        "yearsActive": "1945-1945",
+        "url": "https://www.pro-football-reference.com/players/I/ItzeJa20.htm"
+      }
+    ]
+  },
+  "TE": {
+    "pos": "TE",
+    "players": [
+      {
+        "name": "Darryl Ingram",
+        "yearsActive": "1989-1993",
+        "url": "https://www.pro-football-reference.com/players/I/IngrDa00.htm"
+      },
+      {
+        "name": "Paul Irons",
+        "yearsActive": "2005-2005",
+        "url": "https://www.pro-football-reference.com/players/I/IronPa00.htm"
+      },
+      {
+        "name": "Mark Iwanowski",
+        "yearsActive": "1978-1978",
+        "url": "https://www.pro-football-reference.com/players/I/IwanMa20.htm"
+      },
+      {
+        "name": "Ryan Izzo",
+        "yearsActive": "2019-2021",
+        "url": "https://www.pro-football-reference.com/players/I/IzzoRy00.htm"
+      }
+    ]
+  },
+  "QB": {
+    "pos": "QB",
+    "players": [
+      {
+        "name": "Kevin Ingram",
+        "yearsActive": "1987-1987",
+        "url": "https://www.pro-football-reference.com/players/I/IngrKe20.htm"
+      },
+      {
+        "name": "George Izo",
+        "yearsActive": "1960-1966",
+        "url": "https://www.pro-football-reference.com/players/I/IzoxGe00.htm"
+      }
+    ]
+  }
+}
